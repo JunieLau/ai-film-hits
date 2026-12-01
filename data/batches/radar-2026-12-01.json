@@ -1,0 +1,239 @@
+{
+  "batch": "2026-12-01",
+  "scannedAt": "2026-12-01T08:57:54Z",
+  "timezone": "Asia/Shanghai",
+  "runScheduledAt": "2026-12-01T08:56:00Z",
+  "firstReleaseSince": "2026-11-24T08:56:00Z",
+  "recent72HoursSince": "2026-11-28T08:56:00Z",
+  "minimumPerLane": 5,
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 2,
+      "shortOfFive": 3,
+      "coverage": "limited",
+      "notes": "原生公开嵌入复核《守护天使》和 Bruno 炸鸡店。两条均为近七天补入；未抽查所有创作者。"
+    },
+    "x": {
+      "added": 0,
+      "shortOfFive": 5,
+      "coverage": "limited",
+      "notes": "复查 PJ Ace、apek、Teddy 及 Curieux 近公开原帖，核到 581/77/143/4 个点赞；不足以证明爆款或属于幕后而非新成片。需要拓展。"
+    },
+    "reddit": {
+      "added": 0,
+      "shortOfFive": 5,
+      "coverage": "limited",
+      "notes": "公开 new/周榜接口被限；从 11 个社区可读的档案与索引找线索，r/aivideo 候选档案分最高 1,612。原帖只返回验证页。高分 GTA6 短片画面署名 @LILDUVAL，与发帖账号不符，不能视为首发；其余样本未核完。"
+    },
+    "youtube": {
+      "added": 0,
+      "shortOfFive": 5,
+      "coverage": "limited",
+      "notes": "检查本周片单、旧卡和 8 条直接成片页。聚合 Added 不是上线时间；YouTube watch 样本 429，未同时核到高互动首发和原片横屏。"
+    },
+    "douyin": {
+      "added": 0,
+      "shortOfFive": 5,
+      "coverage": "limited",
+      "notes": "独立搜索 AI 短片、影像、电影、动画；公开页没有可读视频列表，旧营销视频不计，原生热度及首发未核到。"
+    },
+    "douyin_series": {
+      "added": 0,
+      "shortOfFive": null,
+      "coverage": "limited",
+      "notes": "独立检查 11/29–30 短剧日榜及红果官方热播榜。榜值不是抖音原片点赞；《穿越八零》非新发，《大唐憨婿》第六季需核抖音原帖首发与原生指标。"
+    },
+    "tiktok": {
+      "added": 0,
+      "shortOfFive": 5,
+      "coverage": "limited",
+      "notes": "原页网站访问受限；搜到《守护天使》搬运和低热度样本，未把跨站转发计为新作。"
+    },
+    "bilibili": {
+      "added": 1,
+      "shortOfFive": 4,
+      "coverage": "limited",
+      "notes": "公开视频页重核《癫佬外传2》第11集；8 组关键词原生搜索触发验证。另有 524.3万播放的《西游记》候选，没有核全封面与原片信息。"
+    },
+    "xhs": {
+      "added": 0,
+      "shortOfFive": 5,
+      "coverage": "limited",
+      "notes": "六组关键词主页只返回页面框架，未得到原生笔记卡片与点赞；无足够证据，不是确认没有爆款。"
+    },
+    "tutorials": {
+      "added": 1,
+      "shortOfFive": 4,
+      "coverage": "limited",
+      "notes": "雨夜时尚广告教程：当时的原始 YouTube 数据和截图证明制作流程、发布和热度；今天 watch 路径受限，指标保留原采样时间。另两条初筛教程仅 2,433/3,386 次播放。"
+    },
+    "filmmakers": {
+      "added": 0,
+      "shortOfFive": 5,
+      "coverage": "limited",
+      "notes": "复查 PJ Ace、Dor Brothers、Higgsfield 近期线索；热门作品与人物卡去重，未同时核到未收录创作者、合格首发新作及热度。"
+    }
+  },
+  "douyinCombined": {
+    "added": 0,
+    "shortOfFive": 5
+  },
+  "additions": {
+    "instagram": [
+      {
+        "id": "DgKUnp6RDye",
+        "handle": "theaicreatorcommunity",
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DgKUnp6RDye/",
+        "sourceUrl": "https://www.instagram.com/reel/DgKUnp6RDye/",
+        "coverSource": "https://www.instagram.com/reel/DgKUnp6RDye/embed/",
+        "cover": "src/img/ig_DgKUnp6RDye.jpg",
+        "publishedAt": "2026-11-25T10:31:53Z",
+        "date": "Nov 25, 2026",
+        "publicationEvidence": "Original embed media ID timestamp inference; independent first-release attribution: https://laughingsquid.com/guardian-angel-ai-film-grim-reaper-chess/ ; same-day later repost https://x.com/jshaliraqi/status/2125613204172616102 .",
+        "likes": "8,826,797",
+        "likesRaw": 8826797,
+        "comments": "106,991",
+        "commentsRaw": 106991,
+        "shares": null,
+        "sharesRaw": null,
+        "views": "48,168,573",
+        "viewsRaw": 48168573,
+        "note": "The Guardian Angel",
+        "noteZh": "《守护天使》：每晚只走一步棋",
+        "whyZh": "病房里，小女孩和死神约定每晚只下一步棋。相同棋局反复出现，用毕业、结婚、老去的跳切，把两分多钟连成一生。点赞、观看及评论来自该 Reel 的公开嵌入快照。",
+        "whyEn": "A girl plays one move at a time against the Grim Reaper. The recurring chessboard connects the milestones of an entire life. Counts come from the public Instagram embed.",
+        "metricsAt": "2026-12-01T08:57:54Z",
+        "metricsSrc": "Original Instagram public embed snapshot; Instagram embeds may use cached or different public counters. Shares not visible.",
+        "tags": [
+          "AI Film",
+          "Instagram",
+          "Near-7-day backfill"
+        ],
+        "addedAt": "2026-12-01T08:57:54Z",
+        "batch": "2026-12-01",
+        "windowType": "7-day-backfill",
+        "flagZh": "近七天补入",
+        "flag": "Seven-day backfill"
+      },
+      {
+        "id": "DgIgMp5gmy1",
+        "handle": "reelmint14",
+        "platform": "instagram",
+        "url": "https://www.instagram.com/reel/DgIgMp5gmy1/",
+        "sourceUrl": "https://www.instagram.com/reel/DgIgMp5gmy1/",
+        "coverSource": "https://www.instagram.com/reel/DgIgMp5gmy1/embed/",
+        "cover": "src/img/ig_DgIgMp5gmy1.jpg",
+        "publishedAt": "2026-11-24T17:34:35Z",
+        "date": "Nov 25, 2026",
+        "publicationEvidence": "Original embed media ID encoded creation time, Nov 25 01:34 Beijing; known earliest published post for this scan.",
+        "likes": "81,235",
+        "likesRaw": 81235,
+        "comments": "666",
+        "commentsRaw": 666,
+        "shares": null,
+        "sharesRaw": null,
+        "views": "774,020",
+        "viewsRaw": 774020,
+        "note": "Bruno KFC makes more sense than football",
+        "noteZh": "足球明星变成炸鸡店收银员：16 秒 AI 反差喜剧",
+        "whyZh": "从观众熟悉的足球明星形象切到炸鸡店收银，笑点来自身份反差与短节奏。只列公开原帖互动，未用创作者早期截图当现在的转发量。",
+        "whyEn": "A short AI football parody built around the switch from football star to fast-food cashier. Shares are not inferred from a different snapshot.",
+        "metricsAt": "2026-12-01T08:57:54Z",
+        "metricsSrc": "Original Instagram public embed snapshot; Instagram embeds may use cached or different public counters. Shares not visible.",
+        "tags": [
+          "AI Film",
+          "Instagram",
+          "Near-7-day backfill"
+        ],
+        "addedAt": "2026-12-01T08:57:54Z",
+        "batch": "2026-12-01",
+        "windowType": "7-day-backfill",
+        "flagZh": "近七天补入",
+        "flag": "Seven-day backfill"
+      }
+    ],
+    "bilibili": [
+      {
+        "id": "BV1onyqzbEiv",
+        "channel": "阿猫阿狗AIGC",
+        "handle": "@阿猫阿狗AIGC",
+        "platform": "bilibili",
+        "url": "https://www.bilibili.com/video/BV1onyqzbEiv/",
+        "sourceUrl": "https://www.bilibili.com/video/BV1onyqzbEiv/",
+        "cover": "src/img/bl_BV1onyqzbEiv.jpg",
+        "coverSource": "https://i2.hdslb.com/bfs/archive/36417b0e4f6a97027b6bda5fe2f510d5e1f7b52c.jpg",
+        "thumb": "https://i2.hdslb.com/bfs/archive/36417b0e4f6a97027b6bda5fe2f510d5e1f7b52c.jpg",
+        "date": "Nov 25, 2026",
+        "publishedAt": "2026-11-25T11:20:01+08:00",
+        "views": "1,410,932",
+        "viewsRaw": 1410932,
+        "likes": "35,468",
+        "likesRaw": 35468,
+        "shares": "804",
+        "sharesRaw": 804,
+        "comments": "630",
+        "commentsRaw": 630,
+        "danmaku": 714,
+        "favorites": "7,603",
+        "favoritesFmt": "7,603",
+        "duration": "9:04",
+        "titleZh": "《癫佬外传2》第十一集",
+        "title": "Dianlao Chronicles II · Episode 11",
+        "whyZh": "连载第十一集用一句绕口的「古话」延续系列荒诞喜剧；原帖为 AI 全民制作人投稿。",
+        "whyEn": "An absurdist serial comedy episode, published under Bilibili’s AI creator programme.",
+        "tags": [
+          "AI短剧",
+          "连载",
+          "喜剧"
+        ],
+        "metricsSrc": "Native Bilibili video page: https://www.bilibili.com/video/BV1onyqzbEiv/",
+        "batch": "2026-12-01",
+        "addedAt": "2026-12-01T08:57:54Z",
+        "metricsAt": "2026-12-01T08:57:54Z",
+        "windowType": "7-day-backfill",
+        "flagZh": "近七天补入",
+        "flag": "Seven-day backfill"
+      }
+    ],
+    "tutorials": [
+      {
+        "id": "yt_oNFgixrD9UI",
+        "creator": "AI WORLDWIDE",
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch?v=oNFgixrD9UI",
+        "sourceUrl": "https://www.youtube.com/watch?v=oNFgixrD9UI",
+        "cover": "src/img/tut_oNFgixrD9UI.jpg",
+        "coverSource": "https://i.ytimg.com/vi/oNFgixrD9UI/hqdefault.jpg",
+        "date": "Nov 24, 2026",
+        "publishedAt": "2026-11-24T10:20:56Z",
+        "views": "49,586",
+        "viewsRaw": 49586,
+        "likes": "1,468",
+        "likesRaw": 1468,
+        "comments": "N/A",
+        "duration": "8:23",
+        "title": "AI Video Editor & Video Editing Software: Create a Cinematic Fashion Ad | Dreamina × CapCut PC",
+        "titleZh": "雨夜时尚广告：从角色和单品连续性到声音剪辑",
+        "topicZh": "生成素材到广告剪辑",
+        "topicEn": "Generative footage to ad edit",
+        "learnZh": "用雨夜城市和防水风衣定主题，在 Dreamina 维持服装和角色一致，进 CapCut 逐轨调节镜头节奏、对白降噪和音效。创作者为品牌合作方。",
+        "learnEn": "Build a rainy-city windbreaker ad, lock wardrobe continuity, then shape pace and sound in a CapCut timeline. Brand collaboration.",
+        "tags": [
+          "Fashion film",
+          "Dreamina",
+          "CapCut"
+        ],
+        "metricsSrc": "Native YouTube published metadata and public engagement: https://www.youtube.com/watch?v=oNFgixrD9UI",
+        "level": "pro",
+        "batch": "2026-12-01",
+        "addedAt": "2026-12-01T08:57:54Z",
+        "metricsAt": "2026-11-28T02:14:21Z",
+        "windowType": "7-day-backfill",
+        "flagZh": "近七天补入",
+        "flag": "Seven-day backfill"
+      }
+    ]
+  }
+}
