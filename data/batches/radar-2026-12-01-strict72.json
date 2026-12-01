@@ -1,0 +1,308 @@
+{
+  "batch": "2026-12-01-strict72",
+  "scanStartedAt": "2026-12-01T14:27:00Z",
+  "scannedAt": "2026-12-01T14:35:59Z",
+  "firstReleaseSince": "2026-11-28T14:27:00Z",
+  "firstReleaseThrough": "2026-12-01T14:27:00Z",
+  "timezone": "Asia/Shanghai",
+  "regularLaneCount": 10,
+  "minimumPerLane": 5,
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 1,
+      "shortOfFive": 4,
+      "notes": "核实 Aldo Jones 原帖、原封面及公开嵌入点赞；其他候选未同时核实热度与首发。",
+      "detailEn": "Verified original embed, artwork and likes. Other candidates did not clear both the heat and date checks."
+    },
+    "x": {
+      "added": 1,
+      "shortOfFive": 4,
+      "notes": "核实《COPS》第三集原帖、作者归属与高互动；教程 PV 和跨站重复不在本栏重复计算。",
+      "detailEn": "Verified the original COPS episode and its engagement. No cross-listing as tutorials."
+    },
+    "reddit": {
+      "added": 1,
+      "shortOfFive": 4,
+      "notes": "核实原创者发布的《GTA 6》动漫混搭；社区周榜快照 752 分、70 条评论，未把高分搬运计入。",
+      "detailEn": "Creator-posted GTA 6 fan film; weekly community snapshot: 752 points and 70 comments. Reposts excluded."
+    },
+    "youtube": {
+      "added": 0,
+      "shortOfFive": 5,
+      "notes": "本轮未同时核实新发时间、热度和横屏；聚合站收录时间不算首发。",
+      "detailEn": "No candidate verified for release time, strong engagement and landscape format together."
+    },
+    "douyin": {
+      "added": 0,
+      "shortOfFive": 5,
+      "notes": "热门视频：公开可见原帖不完整，未核到同时满足首发与高互动的候选。",
+      "detailEn": "Trending videos: insufficient native date and engagement evidence."
+    },
+    "douyin_series": {
+      "added": 0,
+      "shortOfFive": null,
+      "notes": "AI 短剧：查了新剧线索和热榜；红果的榜值不能当抖音原帖数据。",
+      "detailEn": "AI series: release and ranking leads checked; Hongguo ranks are not Douyin post metrics."
+    },
+    "tiktok": {
+      "added": 0,
+      "shortOfFive": 5,
+      "notes": "可回查的热门样本大多首发超时，若干原帖数据不可见。",
+      "detailEn": "Most verifiable high-performing originals predate the window, and some public posts had incomplete data."
+    },
+    "bilibili": {
+      "added": 2,
+      "shortOfFive": 3,
+      "notes": "两条首发、原封面及原生互动均核实；剔除高赞但仅 26 转发的一条。",
+      "detailEn": "Two originals verified via native metadata; excluded a high-like candidate with only 26 shares."
+    },
+    "xhs": {
+      "added": 0,
+      "shortOfFive": 5,
+      "notes": "公开搜索及候选笔记未提供可核实的近期首发与过万点赞，不能判定为平台没有合格作品。",
+      "detailEn": "Public access was limited; could not verify first release and 10,000+ likes together."
+    },
+    "tutorials": {
+      "added": 1,
+      "shortOfFive": 4,
+      "notes": "核实 PJ Ace 制作复盘；同一作品的制作讲解与成片不跨栏重复。",
+      "detailEn": "Verified PJ Ace’s published production breakdown. No cross-listing with the film."
+    },
+    "filmmakers": {
+      "added": 0,
+      "shortOfFive": 5,
+      "notes": "未核实到未收录且以这 72 小时内的新爆款为证据的新人物。",
+      "detailEn": "No new profile independently verified with a distinct qualifying hit within the window."
+    }
+  },
+  "additions": {
+    "instagram": [
+      {
+        "id": "DgSv0udNV8n",
+        "platform": "instagram",
+        "publishedAt": "2026-11-28T17:03:32.115Z",
+        "date": "Nov 29, 2026",
+        "sourceUrl": "https://www.instagram.com/p/DgSv0udNV8n/",
+        "url": "https://www.instagram.com/p/DgSv0udNV8n/",
+        "cover": "src/img/ig_DgSv0udNV8n.jpg",
+        "coverSource": "https://www.instagram.com/p/DgSv0udNV8n/embed/",
+        "addedAt": "2026-12-01T14:35:59Z",
+        "metricsAt": "2026-12-01T14:35:59Z",
+        "batch": "2026-12-01-strict72",
+        "windowType": "strict-72-hours",
+        "flag": "72-hour first release",
+        "flagZh": "72 小时内首发",
+        "handle": "aldo.jones",
+        "note": "Predator (1987) Super Skinny Version",
+        "noteZh": "《铁血战士》：经典握手变成两根火柴",
+        "likes": "68,838",
+        "likesRaw": 68838,
+        "comments": null,
+        "reposts": null,
+        "views": null,
+        "whyZh": "Aldo Jones 把经典的硬汉握手拍成夸张的瘦骨版，原来威风凛凛的定格变成一个荒诞的反差笑点。",
+        "whyEn": "Aldo Jones turns an iconic action-film handshake into an absurd sight gag by recasting its two brawny leads.",
+        "tags": [
+          "Parody",
+          "AI Film"
+        ],
+        "metricsSrc": "Instagram public embed visible like counter; other metrics unavailable.",
+        "publicationEvidence": "Official embed media ID and same-day independently posted link."
+      }
+    ],
+    "x": [
+      {
+        "id": "2126707162491609489",
+        "platform": "x",
+        "publishedAt": "2026-11-28T15:57:54.503Z",
+        "date": "Nov 28, 2026",
+        "sourceUrl": "https://x.com/2xJaxon/status/2126707162491609489",
+        "url": "https://x.com/2xJaxon/status/2126707162491609489",
+        "cover": "src/img/x_2126707162491609489.jpg",
+        "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2126690330166628352/img/A6khOmWmsYjmtBMW.jpg",
+        "addedAt": "2026-12-01T14:35:59Z",
+        "metricsAt": "2026-12-01T14:35:59Z",
+        "batch": "2026-12-01-strict72",
+        "windowType": "strict-72-hours",
+        "flag": "72-hour first release",
+        "flagZh": "72 小时内首发",
+        "handle": "2xJaxon",
+        "followers": "—",
+        "views": "3.23M",
+        "likes": "17,659",
+        "likesRaw": 17659,
+        "reposts": "2,829",
+        "replies": "723",
+        "duration": "3:14",
+        "note": "COPS Episode 3: Game of Goons",
+        "noteZh": "《COPS》第三集：电影反派集体开会",
+        "whyZh": "把来自不同电影的反派拉进同一间指挥室，靠他们彼此的关系和对白制造冲突，不只是角色混剪。创作者标注 PixVerse。",
+        "whyEn": "A crossover parody that puts familiar movie villains in the same command room and lets their rivalries drive the scene. The creator credits PixVerse.",
+        "tags": [
+          "AI Series",
+          "Parody",
+          "PixVerse"
+        ],
+        "metricsSrc": "X public syndication: likes and conversation count. Public mirror snapshot: views and reposts (excluding quotes).",
+        "metricsMirror": "https://www.nitter.cf/rapulsmith"
+      }
+    ],
+    "reddit": [
+      {
+        "id": "1y8m73c",
+        "platform": "reddit",
+        "publishedAt": "2026-11-29T18:03:00Z",
+        "date": "Nov 30, 2026",
+        "sourceUrl": "https://www.reddit.com/r/aivideo/comments/1y8m73c/gta_6_anime_edition_one_piece_naruto_dragon_ball/",
+        "url": "https://www.reddit.com/r/aivideo/comments/1y8m73c/gta_6_anime_edition_one_piece_naruto_dragon_ball/",
+        "cover": "src/img/rd_1y8m73c.jpg",
+        "coverSource": "https://i.ytimg.com/vi/BdGpTc_VzJw/hqdefault.jpg",
+        "addedAt": "2026-12-01T14:35:59Z",
+        "metricsAt": "2026-12-01T14:35:59Z",
+        "batch": "2026-12-01-strict72",
+        "windowType": "strict-72-hours",
+        "flag": "72-hour first release",
+        "flagZh": "72 小时内首发",
+        "sub": "aivideo",
+        "author": "THEBLUEHORIZON_AI",
+        "score": "752",
+        "comments": "70",
+        "title": "GTA 6: Anime Edition",
+        "titleZh": "《GTA 6》动漫版：路飞、鸣人、悟空闯进同一款游戏",
+        "whyZh": "以《GTA 6》预告片的形式混搭三部漫画。高密度切换角色和场景，笑点在于把风格截然不同的角色塞进同一个游戏世界。原帖有 NSFW 标记。",
+        "whyEn": "A fan-made GTA 6 trailer recast with characters from three manga franchises. The Reddit source is tagged NSFW.",
+        "tags": [
+          "Fan Film",
+          "Crossover",
+          "Reddit"
+        ],
+        "metricsSrc": "Redlisten weekly community snapshot: ranking #9, 752 points and 70 comments (not live).",
+        "metricsUrl": "https://www.redlisten.com/r/aivideo",
+        "publicationEvidence": "Reddit native relative timestamp aligns with the Nov 29 creator cross-post. The stored time is the time of publication evidence, not an exact Reddit timestamp.",
+        "publicationUrl": "https://x.com/bluehorizon_ai/status/2127101235169751187"
+      }
+    ],
+    "bilibili": [
+      {
+        "id": "BV1Co1LzEEpU",
+        "platform": "bilibili",
+        "publishedAt": "2026-11-29T07:19:48Z",
+        "date": "Nov 29, 2026",
+        "sourceUrl": "https://www.bilibili.com/video/BV1Co1LzEEpU/",
+        "url": "https://www.bilibili.com/video/BV1Co1LzEEpU/",
+        "cover": "src/img/bl_BV1Co1LzEEpU.jpg",
+        "coverSource": "https://i2.hdslb.com/bfs/archive/4cfe1cc0a2715b5604a58aeb05573814d9b5eddf.jpg",
+        "addedAt": "2026-12-01T14:35:59Z",
+        "metricsAt": "2026-12-01T14:35:59Z",
+        "batch": "2026-12-01-strict72",
+        "windowType": "strict-72-hours",
+        "flag": "72-hour first release",
+        "flagZh": "72 小时内首发",
+        "thumb": "https://i2.hdslb.com/bfs/archive/4cfe1cc0a2715b5604a58aeb05573814d9b5eddf.jpg",
+        "channel": "星落落_oi",
+        "handle": "@星落落_oi",
+        "title": "Is Big Fat Fish actually a genius?",
+        "titleZh": "难道大肥鱼真是天才？",
+        "whyZh": "把「大肥鱼是不是天才」拍成两分多钟的虚构小故事。原帖明确标示含 AI 生成内容。",
+        "whyEn": "A two-minute fictional character short; the creator labels the upload as containing AI-generated material.",
+        "views": "994,288",
+        "viewsRaw": 994288,
+        "likes": "52,822",
+        "likesRaw": 52822,
+        "shares": "886",
+        "sharesRaw": 886,
+        "comments": "6,037",
+        "commentsRaw": 6037,
+        "danmaku": 860,
+        "favorites": "8,542",
+        "favoritesFmt": "8,542",
+        "duration": "2:28",
+        "tags": [
+          "AI Short",
+          "Bilibili"
+        ],
+        "metricsSrc": "Native Bilibili public video metadata",
+        "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Co1LzEEpU"
+      },
+      {
+        "id": "BV12B1uzTEk5",
+        "platform": "bilibili",
+        "publishedAt": "2026-11-29T01:30:00Z",
+        "date": "Nov 29, 2026",
+        "sourceUrl": "https://www.bilibili.com/video/BV12B1uzTEk5/",
+        "url": "https://www.bilibili.com/video/BV12B1uzTEk5/",
+        "cover": "src/img/bl_BV12B1uzTEk5.jpg",
+        "coverSource": "https://i0.hdslb.com/bfs/archive/d25ffbf96058734b93f3af674ba1f53fa9fceedf.jpg",
+        "addedAt": "2026-12-01T14:35:59Z",
+        "metricsAt": "2026-12-01T14:35:59Z",
+        "batch": "2026-12-01-strict72",
+        "windowType": "strict-72-hours",
+        "flag": "72-hour first release",
+        "flagZh": "72 小时内首发",
+        "thumb": "https://i0.hdslb.com/bfs/archive/d25ffbf96058734b93f3af674ba1f53fa9fceedf.jpg",
+        "channel": "BCE-I_曲率炸鸡",
+        "handle": "@BCE-I_曲率炸鸡",
+        "title": "Liang Wenfeng training DeepSeek v4.1 Pro (AI parody)",
+        "titleZh": "正在训练DeepSeek v4.1pro的梁文锋🐳🐳",
+        "whyZh": "用 AI 换角和二创动画，把「训练模型」变成一场网络恶搞。片名是玩梗，不是 DeepSeek 的产品发布。",
+        "whyEn": "An AI-assisted character-replacement parody, not a DeepSeek announcement.",
+        "views": "620,871",
+        "viewsRaw": 620871,
+        "likes": "64,172",
+        "likesRaw": 64172,
+        "shares": "4,682",
+        "sharesRaw": 4682,
+        "comments": "2,762",
+        "commentsRaw": 2762,
+        "danmaku": 369,
+        "favorites": "13,235",
+        "favoritesFmt": "13,235",
+        "duration": "1:17",
+        "tags": [
+          "AI Short",
+          "Bilibili"
+        ],
+        "metricsSrc": "Native Bilibili public video metadata",
+        "metricsUrl": "https://api.bilibili.com/x/web-interface/view?bvid=BV12B1uzTEk5"
+      }
+    ],
+    "tutorials": [
+      {
+        "id": "x2127429595117084877",
+        "platform": "X",
+        "publishedAt": "2026-11-30T15:48:35Z",
+        "date": "Nov 30, 2026",
+        "sourceUrl": "https://x.com/PJaccetturo/status/2127429595117084877",
+        "url": "https://x.com/PJaccetturo/status/2127429595117084877",
+        "cover": "src/img/tut_x2127429595117084877.jpg",
+        "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2127427991043276800/img/VxYU3t_PPDMy-jSK.jpg",
+        "addedAt": "2026-12-01T14:35:59Z",
+        "metricsAt": "2026-12-01T14:35:59Z",
+        "batch": "2026-12-01-strict72",
+        "windowType": "strict-72-hours",
+        "flag": "72-hour first release",
+        "flagZh": "72 小时内首发",
+        "creator": "PJ Ace",
+        "views": "—",
+        "likes": "1,179",
+        "likesRaw": 1179,
+        "comments": "94",
+        "duration": "17:18",
+        "title": "PJ Ace: Six lessons from making an AI film",
+        "titleZh": "PJ Ace 复盘 AI 电影制作：先剪出故事，再返工关键镜头",
+        "topicZh": "粗剪、镜头迭代与制作成本",
+        "topicEn": "Rough cuts, shot iteration and cost",
+        "learnZh": "17 分钟拆解六条制作教训。先用粗剪判断故事能否成立，再决定哪些镜头值得重做。片中的 3.5 万美元点数开支是作者自述。",
+        "learnEn": "A 17-minute production retrospective. Assemble a rough cut to test the story before spending on shot revisions. The $35K credit cost is the creator’s own account.",
+        "tags": [
+          "Workflow",
+          "Editing",
+          "Production"
+        ],
+        "level": "pro",
+        "metricsSrc": "X public syndication: 1,179 likes and 94 conversations."
+      }
+    ]
+  }
+}
