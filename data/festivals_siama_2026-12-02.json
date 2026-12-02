@@ -1,0 +1,42 @@
+{
+  "verified": "2026-12-02",
+  "festival": {
+    "id": "siama-seoul-2026",
+    "nameZh": "首尔国际 AI 影像奖（SIAMA）",
+    "nameEn": "Seoul International AI Media Awards 2026",
+    "deadline": "2026-12-06",
+    "openUntil": "2026-12-06",
+    "closeAt": "2026-12-06T23:59:00+09:00",
+    "deadlineLabelZh": "北京时间 2026/12/6 22:59",
+    "deadlineLabelEn": "Dec 6, 2026 at 23:59 KST",
+    "timezoneNote": "韩国时间 12/6 23:59（UTC+9），对应北京时间 12/6 22:59。",
+    "url": "https://kaifilm.org/siama",
+    "applyUrl": "https://filmfreeway.com/SIAMA",
+    "sourceUrl": "https://filmfreeway.com/SIAMA",
+    "runtimeZh": "所有类别最长 30 分钟",
+    "runtimeEn": "All categories up to 30 min",
+    "runtimeSource": "https://kaifilm.org/siama",
+    "feeNote": "US$30／作品／类别",
+    "whyZh": "韩国 AI 电影研究所主办，收 AI 参与的剧情、纪录、动画等作品。无首映要求，已公开也可投；非韩语或英语须附英文字幕，并说明 AI 用法。12/29 首尔线下放映，无线上展映。",
+    "whyEn": "Organised by the Korean AI Film Institute. Existing releases are accepted; no premiere requirement. English subtitles for films not in Korean or English; disclose AI use. In-person Seoul screening on Dec 29, no online screening.",
+    "tags": [
+      "AI专场",
+      "亚洲"
+    ],
+    "aiPolicy": "explicit",
+    "prestige": 2,
+    "status": "open-this-week",
+    "batch": "2026-12-02-siama",
+    "sourceChecked": "2026-12-02",
+    "poster": "data/covers/festival-visual-siama-2026.jpg",
+    "posterSource": "https://filmfreeway-production-storage-01-connector.filmfreeway.com/festivals/cover_photos/000/100/342/original/cover_photo.jpg?1793009145="
+  },
+  "chicagoCorrection": {
+    "closeAt": "2027-01-31T23:59:00-06:00",
+    "deadlineLabelZh": "芝加哥 2027/1/31 23:59（CST）",
+    "deadlineLabelEn": "Jan 31, 2027 at 23:59 CST",
+    "timezoneNote": "芝加哥时间 1/31 23:59（CST，UTC−6），对应北京时间 2/1 13:59。",
+    "whyZh": "常规档到 12/31 免费，延期档到 1/31。接受短片、长片组和微短剧。主办方条款包含活动放映与有限宣传授权。4/24 在芝加哥线下举办。 授权涵盖事先通知的线上完整影片直播；点播须另获许可。",
+    "whyEn": "Free regular window through Dec 31, extended window through Jan 31. Short, Long and Micro-Series tracks. Check limited screening and promotional licence in the rules. Live in Chicago Apr 24. Announced online prescreenings may livestream full films; on-demand replays require separate permission."
+  }
+}
