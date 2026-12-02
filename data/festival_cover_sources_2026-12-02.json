@@ -1,0 +1,33 @@
+{
+  "rain-2027": {
+    "image": "data/covers/festival-visual-rain-2027.jpg",
+    "source": "https://www.upf.edu/en/web/rainfilmfest/canal-rainstream",
+    "kind": "2025 官方现场",
+    "image_original": "https://i.ytimg.com/vi/wFjXFhaEkUc/hqdefault.jpg"
+  },
+  "turquoise-aiff-2027": {
+    "image": "data/covers/festival-visual-turquoise-aiff-2027.jpg",
+    "source": "https://turquoiseaiff.com/assets/images/social-media.jpg",
+    "kind": "官方活动视觉"
+  },
+  "florence-ai-festival-2027": {
+    "image": "data/covers/festival-visual-florence-ai-festival-2027.jpg",
+    "source": "https://www.florenceaifestival.com/og-faif-2027-feb6-lenzi-v3.jpg",
+    "kind": "2027 官方海报"
+  },
+  "jade-lens-awards-2026": {
+    "image": "data/covers/festival-visual-jade-lens-awards-2026.jpg",
+    "source": "https://zencreator.pro/images/landings/jade-lens-awards-hero-owner-v3-poster.jpg",
+    "kind": "官方征片主视觉"
+  },
+  "runway-aif-2027": {
+    "image": "data/covers/festival-visual-runway-aif-2027.jpg",
+    "source": "https://d3phaj0sisr2ct.cloudfront.net/site/assets/aif-2027-og.webp",
+    "kind": "2027 官方征片图"
+  },
+  "waiff-cannes-2027": {
+    "image": "data/covers/festival-visual-waiff-cannes-2027.jpg",
+    "source": "https://worldaifilmfestival.com/wp-content/uploads/2026/09/Affiche-Cannes-world-ai-film-festival.webp",
+    "kind": "官方活动照片"
+  }
+}
