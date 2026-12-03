@@ -10,11 +10,14 @@
 
 ## 文件
 
+> 新来的助理：先读 [SOURCING-STANDARDS.md](SOURCING-STANDARDS.md)，再按需查其余三份。
+
 | 文件 | 内容 |
 | --- | --- |
 | [WORK-LOG.md](WORK-LOG.md) | 按日工作日志：日期、做了什么、版本/提交、各栏新增数量、遇到的问题 |
 | [LESSONS-LEARNED.md](LESSONS-LEARNED.md) | 训练下来的经验教训：全量更新口径、质量门槛、热度门槛、犯过的错、以后怎么做 |
 | [SOURCES-GUIDE.md](SOURCES-GUIDE.md) | 资料来源准确度指南：各平台哪些来源可靠、哪些不可靠或已封锁、各自能证明什么、建议顺序 |
+| [SOURCING-STANDARDS.md](SOURCING-STANDARDS.md) | **零基础寻找与收录标准手册**：各栏门槛、新鲜度与窗口标签、min-5 规则、质检、数据诚实、来源路线与已知的墙、电影节规则、发布与验证流程、v59 完整示例、检查清单与模板。**新助理请先读这一份** |
 
 ## 仓库关系
 

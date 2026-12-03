@@ -22,6 +22,11 @@
 - 拿不到的数据显示为 **N/A**。
 - 计入爆款需要可计数的分享数 ≥ 100。Instagram 不公开分享数，因此 IG 条目标记为 **待验证 / unverified**。
 
+## 给接手助理的文档 / Docs for the next assistant
+
+- 📘 [`docs/SOURCING-STANDARDS.md`](docs/SOURCING-STANDARDS.md) — 零基础寻找与收录标准手册（各栏门槛、新鲜度、min-5、质检、数据诚实、发布验证流程、检查清单）。 / Beginner-proof sourcing & inclusion handbook (Chinese primary).
+- 其余：[`docs/README.md`](docs/README.md)（目录）· [`docs/LESSONS-LEARNED.md`](docs/LESSONS-LEARNED.md) · [`docs/SOURCES-GUIDE.md`](docs/SOURCES-GUIDE.md) · [`docs/WORK-LOG.md`](docs/WORK-LOG.md)
+
 ## 目录
 
 | 路径 | 说明 |
