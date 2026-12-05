@@ -21468,10 +21468,55 @@ function batchBadge(r){
   if(!isNewBatch(r)) return "";
   return `<span class="badge-new">本批新增 · New</span>`;
 }
+function publishTs(r){
+  if(!r||r.publishedAt==null||r.publishedAt==="") return null;
+  const t=Date.parse(r.publishedAt);
+  return Number.isFinite(t)?t:null;
+}
+function publishDateMD(r){
+  const t=publishTs(r);
+  if(t!=null){
+    const parts=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Shanghai",month:"numeric",day:"numeric"}).formatToParts(new Date(t));
+    const mo=parts.find(p=>p.type==="month")?.value, d=parts.find(p=>p.type==="day")?.value;
+    return (mo&&d)?(Number(mo)+"/"+Number(d)):null;
+  }
+  const s=(r.date||"").trim();
+  let m=s.match(/^([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2}),\s*(\d{4})$/);
+  if(m){
+    const months={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+    const mo=months[m[1].slice(0,3)];
+    return mo?(mo+"/"+Number(m[2])):null;
+  }
+  m=s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if(m) return Number(m[2])+"/"+Number(m[3]);
+  return null;
+}
+function relKind(r){
+  const zh=r&&r.flagZh||"", en=r&&r.flag||"";
+  if(zh==="72 小时内首发"||en==="72-hour first release") return "72h";
+  if(zh==="近七天补入"||en==="Seven-day backfill"||en==="7-day backfill") return "7d";
+  return null;
+}
+function resolvedTimeFlag(r, now){
+  const kind=relKind(r);
+  if(!kind) return null;
+  const n=(now==null)?Date.now():now;
+  const t=publishTs(r);
+  if(t!=null){
+    const age=n-t;
+    if(kind==="72h" && age<=72*3600*1000) return "72 小时内首发";
+    if(kind==="7d" && age<=7*24*3600*1000) return "近七天补入";
+  }
+  const d=publishDateMD(r);
+  if(!d) return "";
+  return d+" 发布 · Published "+d;
+}
 function flagHTML(r){
   const bits=[];
   if(isNewBatch(r)) bits.push("本批新增 · New");
-  if(r.flagZh||r.flag){
+  const time=resolvedTimeFlag(r);
+  if(time) bits.push(esc(time));
+  else if(relKind(r)==null && (r.flagZh||r.flag)){
     const f=(r.flagZh||r.flag);
     if(f && f!=="本批新增" && f!=="New this update" && f!=="本批新增 · New") bits.push(esc(f));
   }
