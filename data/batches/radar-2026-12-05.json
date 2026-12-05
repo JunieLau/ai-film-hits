@@ -1,0 +1,251 @@
+{
+  "batch": "2026-12-05-radar",
+  "scannedAt": "2026-12-05T02:37:16Z",
+  "firstReleaseSince": "2026-11-28T02:33:54Z",
+  "freshReleaseSince": "2026-12-02T02:33:54Z",
+  "firstReleaseThrough": "2026-12-05T02:33:54Z",
+  "timezone": "Asia/Shanghai",
+  "regularLaneCount": 10,
+  "minimumPerLane": 5,
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "查了 Aldo Jones、Rafael Franca 等账号和近期趋势线索。新候选未同时核实账号原帖、热度和原创首发；《铁血战士》版本不当新原创补位。",
+      "detailEn": "Reviewed creator profiles and recent trend leads; no post cleared native engagement, original authorship and date together."
+    },
+    "x": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "查 8 个创作者／工具账号媒体页及索引，媒体页受限。候选多为旧作、教程或转载，未核到同时过转发门槛和原创首发的成片。",
+      "detailEn": "Checked eight media profiles and indexed leads; access was partial. No new film cleared original-release and repost checks together."
+    },
+    "reddit": {
+      "added": 1,
+      "fresh72": 0,
+      "backfill7": 1,
+      "shortOfFive": 4,
+      "notes": "查 r/aivideo、r/aivideos 等的新帖、日榜、周榜及 8 个社区快照；补入作者首发 MV，快照 608 分、190 评论。若干原帖及封面有访问限制；旧片改造、转贴不计。",
+      "detailEn": "Checked native new/day/week views and eight community snapshots. Added one original MV (608 points, 190 comments); some native posts/covers were restricted."
+    },
+    "youtube": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "核对原片播放器元数据。近期《Life Choices》约 1,610 播放；高播放《Forever Inside》原发是 9 月，并非本周新片。其他候选热度或实际画幅未达标。",
+      "detailEn": "Checked original watch metadata. Life Choices had about 1,610 views; high-view Forever Inside was originally released in September. No candidate verified for heat and actual landscape frame together."
+    },
+    "douyin": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "热门视频：查公开热榜与 6 个词的站内检索；部分原帖只显示外壳，无法核实首发、互动和封面。",
+      "detailEn": "Trending lane: checked public hot list and six native search terms; some video detail pages exposed no usable original metrics or date."
+    },
+    "douyin_series": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": null,
+      "notes": "AI 短剧：单独查日榜和原帖候选；作品测试、教学和播放榜转载不能当原创首发或抖音互动。",
+      "detailEn": "Drama lane: checked dated chart leads and native candidates; test clips, tutorials, and third-party ranks were excluded."
+    },
+    "tiktok": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "查 AI 短片、动画与 Seedance 话题；高热候选原发早于窗口，其余未看到完整原帖互动。",
+      "detailEn": "Checked public AI film, animation and Seedance tags; high-heat leads predate the window or lack native metrics."
+    },
+    "bilibili": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "6 个关键词的站内搜索结果受验证影响；单片与其他索引候选多是旧片、教学或非 AI 原创，未核出合格新作。",
+      "detailEn": "Six native searches were gated; indexed leads were old, tutorial content or lacked proof of original AI filmmaking."
+    },
+    "xhs": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "查了 AI 短片、电影式 AIGC、即梦、可灵、漫剧等原站关键词；公开搜索未提供可同时确认的首发、点赞和封面，不能判定站内没有爆款。",
+      "detailEn": "Checked native RedNote search for AI shorts, AIGC, Jimeng, Kling and series. Public results did not verify date, native likes and artwork together."
+    },
+    "tutorials": {
+      "added": 3,
+      "fresh72": 2,
+      "backfill7": 1,
+      "shortOfFive": 2,
+      "notes": "新增两条 72 小时内的镜头流程、近七天补入一条 VFX 合成教程。另一个单帧换装热门贴链接的是 11 月 12 日旧教程，未重复计入。",
+      "detailEn": "Added two fresh workflows and one seven-day VFX tutorial. Excluded a resurfaced November 12 tutorial."
+    },
+    "filmmakers": {
+      "added": 0,
+      "fresh72": 0,
+      "backfill7": 0,
+      "shortOfFive": 5,
+      "notes": "按作者原作和既有名单核对；已计入 Reddit 或教程的同一作品不再算人物，未核到由另一条达标新作支持的未收录人选。",
+      "detailEn": "Checked creator credits against the roster. No additional profile was supported by a separate qualifying original."
+    }
+  },
+  "additions": {
+    "reddit": [
+      {
+        "id": "1y9s6ad",
+        "platform": "reddit",
+        "publishedAt": "2026-12-01T03:08:41Z",
+        "date": "Dec 01, 2026",
+        "url": "https://www.reddit.com/r/StableDiffusion/comments/1y9s6ad/minimax_h3_image_to_video_is_kinda_insane_imo/",
+        "sourceUrl": "https://www.reddit.com/r/StableDiffusion/comments/1y9s6ad/minimax_h3_image_to_video_is_kinda_insane_imo/",
+        "cover": "src/img/rd_1y9s6ad.jpg",
+        "coverSource": "https://i.ytimg.com/vi/wgdmE2b6SwU/maxresdefault.jpg",
+        "addedAt": "2026-12-05T02:37:16Z",
+        "batch": "2026-12-05-radar",
+        "windowType": "7-day-backfill",
+        "flagZh": "近七天补入",
+        "flag": "7-day backfill",
+        "sub": "StableDiffusion",
+        "author": "Cheap_Credit_3957",
+        "title": "We Are the Unknown — MiniMax H3 music video",
+        "titleZh": "《We Are the Unknown》：用树林仪式串起整支 AI MV",
+        "score": "608",
+        "comments": "190",
+        "metricsAt": "2026-12-04T21:57:01.887Z",
+        "metricsSrc": "Redlisten community snapshot; Reddit net score, not likes.",
+        "metricsUrl": "https://redlisten.com/r/StableDiffusion?format=json",
+        "publicationEvidence": "Earliest verified public post: creator’s Reddit release, with a linked YouTube upload of the same music video; public original date and narrative description corroborate the work.",
+        "publicationUrl": "https://www.youtube.com/watch?v=wgdmE2b6SwU",
+        "whyZh": "作者把舞蹈和夜间树林的仪式场面串成音乐短片，并分享了自己用 ComfyUI 串镜头的方法。值得看的是服装和灯光如何帮不同镜头维持同一股气氛。",
+        "whyEn": "A forest ritual ties the music video together. The creator shares their shot-building setup; recurring costumes and firelight unify the imagery.",
+        "tags": [
+          "Music Video",
+          "ComfyUI",
+          "MiniMax H3"
+        ]
+      }
+    ],
+    "tutorials": [
+      {
+        "id": "yt_CHH1zxaAsa0",
+        "platform": "YouTube",
+        "publishedAt": "2026-12-04T01:28:35-08:00",
+        "date": "Dec 04, 2026",
+        "url": "https://www.youtube.com/watch?v=CHH1zxaAsa0",
+        "sourceUrl": "https://www.youtube.com/watch?v=CHH1zxaAsa0",
+        "cover": "src/img/tut_yt_CHH1zxaAsa0.jpg",
+        "coverSource": "https://i.ytimg.com/vi/CHH1zxaAsa0/maxresdefault.jpg",
+        "addedAt": "2026-12-05T02:37:16Z",
+        "batch": "2026-12-05-radar",
+        "windowType": "strict-72-hours",
+        "flagZh": "72 小时内首发",
+        "flag": "72-hour first release",
+        "creator": "CG Pixel",
+        "title": "ComfyUI: Generate 15 Seconds of AI Video with HyperFlash",
+        "titleZh": "CG Pixel：用 ComfyUI 在低显存设备上做长一点的镜头",
+        "topicZh": "分开处理视频生成、长段衔接和放大。作者公布了节点和流程；6GB 笔记本的用时是个案，不是通用速度。",
+        "topicEn": "A documented local workflow with separate generation, clip continuation and upscaling stages. Runtime is the author’s machine-specific result.",
+        "learnZh": "分开处理视频生成、长段衔接和放大。作者公布了节点和流程；6GB 笔记本的用时是个案，不是通用速度。",
+        "learnEn": "A documented local workflow with separate generation, clip continuation and upscaling stages. Runtime is the author’s machine-specific result.",
+        "whyZh": "分开处理视频生成、长段衔接和放大。作者公布了节点和流程；6GB 笔记本的用时是个案，不是通用速度。",
+        "whyEn": "A documented local workflow with separate generation, clip continuation and upscaling stages. Runtime is the author’s machine-specific result.",
+        "views": "3,799",
+        "likes": "—",
+        "comments": "—",
+        "duration": "12:48",
+        "tags": [
+          "ComfyUI",
+          "Workflow",
+          "Video"
+        ],
+        "metricsAt": "2026-12-05T02:37:16Z",
+        "metricsSrc": "YouTube public watch metadata; views are plays, not discussion.",
+        "publicationEvidence": "Original YouTube watch metadata, Dec 4; workflow and node links in the author’s public post.",
+        "evidenceUrl": "https://www.reddit.com/r/comfyui/comments/1yck0rd/hyperflash_in_comfyui_15_seconds_of_ai_video_in/"
+      },
+      {
+        "id": "yt_mnSKw_LT3Ns",
+        "platform": "YouTube",
+        "publishedAt": "2026-12-02T15:04:16-08:00",
+        "date": "Dec 03, 2026",
+        "url": "https://www.youtube.com/watch?v=mnSKw_LT3Ns",
+        "sourceUrl": "https://www.youtube.com/watch?v=mnSKw_LT3Ns",
+        "cover": "src/img/tut_yt_mnSKw_LT3Ns.jpg",
+        "coverSource": "https://i.ytimg.com/vi/mnSKw_LT3Ns/maxresdefault.jpg",
+        "addedAt": "2026-12-05T02:37:16Z",
+        "batch": "2026-12-05-radar",
+        "windowType": "strict-72-hours",
+        "flagZh": "72 小时内首发",
+        "flag": "72-hour first release",
+        "creator": "NexcopeAI",
+        "title": "I Created a Cinematic Travel Film with AI",
+        "titleZh": "NexcopeAI：用多参考与关键帧拍出同一座虚构岛屿",
+        "topicZh": "用同一组环境参考统一度假村、海岸和瀑布，再用关键帧规划航拍镜头。视频由 Artlist 赞助，收录的是制作示例，不是独立评测。",
+        "topicEn": "Build visual continuity across a fictional island with shared environment references and plan camera moves with keyframes. Sponsored by Artlist; not an independent model test.",
+        "learnZh": "用同一组环境参考统一度假村、海岸和瀑布，再用关键帧规划航拍镜头。视频由 Artlist 赞助，收录的是制作示例，不是独立评测。",
+        "learnEn": "Build visual continuity across a fictional island with shared environment references and plan camera moves with keyframes. Sponsored by Artlist; not an independent model test.",
+        "whyZh": "用同一组环境参考统一度假村、海岸和瀑布，再用关键帧规划航拍镜头。视频由 Artlist 赞助，收录的是制作示例，不是独立评测。",
+        "whyEn": "Build visual continuity across a fictional island with shared environment references and plan camera moves with keyframes. Sponsored by Artlist; not an independent model test.",
+        "views": "9,881",
+        "likes": "—",
+        "comments": "—",
+        "duration": "10:27",
+        "tags": [
+          "Kling",
+          "Camera",
+          "Continuity"
+        ],
+        "metricsAt": "2026-12-05T02:37:16Z",
+        "metricsSrc": "YouTube public watch metadata; views are plays, not discussion.",
+        "publicationEvidence": "Original YouTube watch metadata and description; sponsorship disclosed.",
+        "evidenceUrl": "https://www.youtube.com/watch?v=mnSKw_LT3Ns"
+      },
+      {
+        "id": "yt_6uVHvw6gsC8",
+        "platform": "YouTube",
+        "publishedAt": "2026-11-28T06:02:59-08:00",
+        "date": "Nov 28, 2026",
+        "url": "https://www.youtube.com/watch?v=6uVHvw6gsC8",
+        "sourceUrl": "https://www.youtube.com/watch?v=6uVHvw6gsC8",
+        "cover": "src/img/tut_yt_6uVHvw6gsC8.jpg",
+        "coverSource": "https://i.ytimg.com/vi/6uVHvw6gsC8/maxresdefault.jpg",
+        "addedAt": "2026-12-05T02:37:16Z",
+        "batch": "2026-12-05-radar",
+        "windowType": "7-day-backfill",
+        "flagZh": "近七天补入",
+        "flag": "7-day backfill",
+        "creator": "AInVFX",
+        "title": "Paint a Plate: The Complete Guide",
+        "titleZh": "AInVFX：首帧画改动，再把遮罩和合成层导出",
+        "topicZh": "一小时教程从首帧补画讲到跟踪、EXR、遮罩和合成层导出。可以从 23:32 的机械臂镜头开始；物体出画再回来时，首帧方法不一定稳。",
+        "topicEn": "A one-hour reference for painting on the first frame, tracking, EXR, matte and layered compositing export. Start with the robotic-arm sequence at 23:32; the author notes problems with objects re-entering frame.",
+        "learnZh": "一小时教程从首帧补画讲到跟踪、EXR、遮罩和合成层导出。可以从 23:32 的机械臂镜头开始；物体出画再回来时，首帧方法不一定稳。",
+        "learnEn": "A one-hour reference for painting on the first frame, tracking, EXR, matte and layered compositing export. Start with the robotic-arm sequence at 23:32; the author notes problems with objects re-entering frame.",
+        "whyZh": "一小时教程从首帧补画讲到跟踪、EXR、遮罩和合成层导出。可以从 23:32 的机械臂镜头开始；物体出画再回来时，首帧方法不一定稳。",
+        "whyEn": "A one-hour reference for painting on the first frame, tracking, EXR, matte and layered compositing export. Start with the robotic-arm sequence at 23:32; the author notes problems with objects re-entering frame.",
+        "views": "11,915",
+        "likes": "—",
+        "comments": "—",
+        "duration": "1:02:59",
+        "tags": [
+          "VFX",
+          "ComfyUI",
+          "Compositing"
+        ],
+        "metricsAt": "2026-12-05T02:37:16Z",
+        "metricsSrc": "YouTube public watch metadata; views are plays, not discussion.",
+        "publicationEvidence": "Original YouTube watch metadata, Nov 28; author’s article supplies chapters, files and limitations.",
+        "evidenceUrl": "https://www.ainvfx.com/blog/ai-for-vfx-in-comfyui-paint-a-plate-1-12-and-its-one-hour-deep-dive/"
+      }
+    ]
+  }
+}
