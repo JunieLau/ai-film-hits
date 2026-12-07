@@ -1,91 +1,91 @@
 // Scan time is separate from card addition time.
 const LANE_SCAN_STATUS = Object.freeze({
   "instagram": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "查了 Aldo Jones、Rafael Franca 等账号和近期趋势线索。新候选未同时核实账号原帖、热度和原创首发；《铁血战士》版本不当新原创补位。",
-    "detailEn": "Reviewed creator profiles and recent trend leads; no post cleared native engagement, original authorship and date together."
+    "detailZh": "抽查 10 个创作者的原站 Reels 入口和索引。公开页面没有给出同时可核查的原发时间及原生互动。",
+    "detailEn": "Ten creator Reels pages and public indexes sampled; release date and native engagement could not both be verified."
   },
   "x": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "查 8 个创作者／工具账号媒体页及索引，媒体页受限。候选多为旧作、教程或转载，未核到同时过转发门槛和原创首发的成片。",
-    "detailEn": "Checked eight media profiles and indexed leads; access was partial. No new film cleared original-release and repost checks together."
+    "detailZh": "查 9 个创作者及工具账号的媒体页、近七天 AI 短片索引。公开访问受限，没有核到满足原发、封面及转发门槛的新作。",
+    "detailEn": "Nine accounts and recent searches sampled; access gaps prevented source, cover and repost checks."
   },
   "reddit": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "新增 1 条（72 小时 0；近七天补入 1）",
-    "labelEn": "1 added (0 within 72h, 1 seven-day backfill)",
-    "detailZh": "查 r/aivideo、r/aivideos 等的新帖、日榜、周榜及 8 个社区快照；补入作者首发 MV，快照 608 分、190 评论。若干原帖及封面有访问限制；旧片改造、转贴不计。",
-    "detailEn": "Checked native new/day/week views and eight community snapshots. Added one original MV (608 points, 190 comments); some native posts/covers were restricted."
+    "labelEn": "1 added (0 within 72h; 1 seven-day backfill)",
+    "detailZh": "查 r/aivideo、r/aivideos、r/aifilmmaking 的新帖、日榜、周榜及 8 个社区快照。《铁血战士》肌肉版用原作者 YouTube 首发时间与封面补入；《捉鬼敢死队》改编等候选的 Reddit 原封面无法读取。",
+    "detailEn": "Checked new, daily and weekly views plus eight community snapshots. Added Aldo Jones’s distinct cut using the earlier creator upload and its artwork; other Reddit artwork was restricted."
   },
   "youtube": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "核对原片播放器元数据。近期《Life Choices》约 1,610 播放；高播放《Forever Inside》原发是 9 月，并非本周新片。其他候选热度或实际画幅未达标。",
-    "detailEn": "Checked original watch metadata. Life Choices had about 1,610 views; high-view Forever Inside was originally released in September. No candidate verified for heat and actual landscape frame together."
+    "detailZh": "逐条回查近期聚合片单与原片流尺寸。数个高播放候选其实九至十一月就已发布；《SALT》第四集虽为近期横屏，核到约 3.8 万播放，未过 5 万；Aldo 的竖屏作品未计 YouTube 栏。",
+    "detailEn": "Checked original player dates and stream sizes. High-view catalog entries were older; fresh widescreen SALT Episode 4 was below 50K. Aldo’s vertical short is not counted here."
   },
   "douyin": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "热门视频：查公开热榜与 6 个词的站内检索；部分原帖只显示外壳，无法核实首发、互动和封面。",
-    "detailEn": "Trending lane: checked public hot list and six native search terms; some video detail pages exposed no usable original metrics or date."
+    "detailZh": "查热门页和《见徽拔剑》等原创候选，部分能核日期和作者自述，没拿到足够原生热度与封面的完整证据。",
+    "detailEn": "Checked hot/search pages and authored shorts including 见徽拔剑; native heat and artwork remained incomplete."
   },
   "douyin_series": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "AI 短剧：单独查日榜和原帖候选；作品测试、教学和播放榜转载不能当原创首发或抖音互动。",
-    "detailEn": "Drama lane: checked dated chart leads and native candidates; test clips, tutorials, and third-party ranks were excluded."
+    "detailZh": "单独查 12 月 6、7 日短剧榜和 AI 榜。榜单热度只作线索，尚未从原作核实首集、封面及制作质量。",
+    "detailEn": "Reviewed Dec 6 and 7 drama and AI charts separately; did not count chart heat as verification of the original series."
   },
   "tiktok": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "查 AI 短片、动画与 Seedance 话题；高热候选原发早于窗口，其余未看到完整原帖互动。",
-    "detailEn": "Checked public AI film, animation and Seedance tags; high-heat leads predate the window or lack native metrics."
+    "detailZh": "查 AI 短片公开话题和创作者索引；页面未提供完整的首发、点赞与原片封面。",
+    "detailEn": "Public AI-short tag and creator queries did not expose release, likes and artwork together."
   },
   "bilibili": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "6 个关键词的站内搜索结果受验证影响；单片与其他索引候选多是旧片、教学或非 AI 原创，未核出合格新作。",
-    "detailEn": "Six native searches were gated; indexed leads were old, tutorial content or lacked proof of original AI filmmaking."
+    "detailZh": "查近期热榜、站内关键词和《灵犀》《困境》等候选；站内搜索及视频详情接口触发验证，无法据聚合排名代替原片核验。",
+    "detailEn": "Checked dated hot charts, native searches and candidate video IDs. Native viewing and search were gated."
   },
   "xhs": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "查了 AI 短片、电影式 AIGC、即梦、可灵、漫剧等原站关键词；公开搜索未提供可同时确认的首发、点赞和封面，不能判定站内没有爆款。",
-    "detailEn": "Checked native RedNote search for AI shorts, AIGC, Jimeng, Kling and series. Public results did not verify date, native likes and artwork together."
+    "detailZh": "查小红书 AI 短片、AIGC 影像及即梦/可灵公开检索；没能同时确认原帖日期、过万点赞及封面，不等于站内没有爆款。",
+    "detailEn": "Native/public RedNote searches could not confirm original date, 10K+ likes and artwork together."
   },
   "tutorials": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
-    "labelZh": "新增 3 条（72 小时 2；近七天补入 1）",
-    "labelEn": "3 added (2 within 72h, 1 seven-day backfill)",
-    "detailZh": "新增两条 72 小时内的镜头流程、近七天补入一条 VFX 合成教程。另一个单帧换装热门贴链接的是 11 月 12 日旧教程，未重复计入。",
-    "detailEn": "Added two fresh workflows and one seven-day VFX tutorial. Excluded a resurfaced November 12 tutorial."
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
+    "labelZh": "新增 2 条（72 小时 2；近七天补入 0）",
+    "labelEn": "2 added (2 within 72h; 0 seven-day backfill)",
+    "detailZh": "验证两条原生视频与封面：动效工作流、香水广告的连续性与剪辑，均为 72 小时内首发。",
+    "detailEn": "Verified two native videos and artwork: motion design and a perfume-ad continuity and edit breakdown, both within 72 hours."
   },
   "filmmakers": {
-    "batch": "2026-12-05-radar",
-    "scannedAt": "2026-12-05T02:37:16Z",
+    "batch": "2026-12-07-manual-radar",
+    "scannedAt": "2026-12-07T07:49:45Z",
     "labelZh": "部分核验 · 未新增",
     "labelEn": "Partial scan · no additions",
-    "detailZh": "按作者原作和既有名单核对；已计入 Reddit 或教程的同一作品不再算人物，未核到由另一条达标新作支持的未收录人选。",
-    "detailEn": "Checked creator credits against the roster. No additional profile was supported by a separate qualifying original."
+    "detailZh": "抽查原作者和近期创作者栏目；没有找到还能用另一条达标原创支持的未收录人选。",
+    "detailEn": "Sampled creators and original work; no unlisted profile had a separate qualifying original for this batch."
   }
 });
