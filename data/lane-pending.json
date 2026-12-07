@@ -12,6 +12,15 @@
   ],
   "douyin": [
     {
+      "seenAt": "2026-12-07T16:48:00Z",
+      "validUntil": "2026-12-10T16:00:00Z",
+      "titleZh": "zahT3｜《月光下的中国》",
+      "titleEn": "zahT3 | China Under Moonlight",
+      "url": "https://www.douyin.com/video/7714350224546100603",
+      "noteZh": "已定位抖音原帖；原帖指标和正片待核。",
+      "noteEn": "Douyin original located; native metrics and full film not verified."
+    },
+    {
       "titleZh": "抖音｜女主打戏片段 ①",
       "titleEn": "Douyin | Woman-led action preview 1",
       "url": "https://www.douyin.com/video/7713394437711959138",
@@ -80,6 +89,18 @@
       "noteEn": "Work located; native posting date and likes are unverified.",
       "seenAt": "2026-12-07T10:28:19Z",
       "validUntil": "2026-12-10T16:00:00Z"
+    }
+  ],
+  "bilibili": [
+    {
+      "seenAt": "2026-12-07T16:48:00Z",
+      "validUntil": "2026-12-10T16:00:00Z",
+      "titleZh": "《孙悟空之食佛》",
+      "titleEn": "Sun Wukong: Eating the Buddha",
+      "url": "https://www.bilibili.com/video/BV1ew19z6Evg",
+      "cover": "https://i0.hdslb.com/bfs/archive/07b8ae61cecc6ed2561655fe717b50d43d7c473e.jpg",
+      "noteZh": "已定位 B 站作品与封面；原帖播放量及正片待核。",
+      "noteEn": "Bilibili post and cover located; native views and full film not verified."
     }
   ]
 }
