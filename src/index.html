@@ -12957,15 +12957,15 @@ function enrichFM(f){
 
 function renderFilmmakers(){
   const list=document.getElementById("fm-list"), st=document.getElementById("fm-stats");
-  if(!FILMMAKERS.some(f=>parseNum(f.followers)>=MIN_FOLLOWERS)){
+  if(!FILMMAKERS.some(f=>(f.followersRaw ?? parseNum(f.followers))>=MIN_FOLLOWERS)){
     st.innerHTML="";
     list.innerHTML=`<div class="soon"><div class="ic">🎬</div><h3>创作者名录 <em>即将上线</em><span class="en">Creator directory coming soon</span></h3>
       <p>We're profiling the AI filmmakers behind this week's biggest reels: follower counts, signature formats, tools and their top-performing reel. Check back after the next update.</p>
       <div class="ghosts">${'<div class="ghost"></div>'.repeat(4)}</div></div>`;
     return;
   }
-  const fs=FILMMAKERS.filter(f=>parseNum(f.followers)>=MIN_FOLLOWERS).sort((a,b)=>parseNum(b.followers)-parseNum(a.followers)).map(enrichFM);
-  const tot=fs.reduce((a,f)=>a+parseNum(f.followers),0);
+  const fs=FILMMAKERS.filter(f=>(f.followersRaw ?? parseNum(f.followers))>=MIN_FOLLOWERS).sort((a,b)=>(b.followersRaw ?? parseNum(b.followers))-(a.followersRaw ?? parseNum(a.followers))).map(enrichFM);
+  const tot=fs.reduce((a,f)=>a+(f.followersRaw ?? parseNum(f.followers)),0);
   st.innerHTML=`<div class="stat"><div class="n">${fs.length}</div><div class="l">位创作者<span class="en">Creators</span></div></div>
     <div class="stat"><div class="n">${fmt(tot)}</div><div class="l">总粉丝数<span class="en">Combined followers</span></div></div>
     <div class="stat"><div class="n">${new Set(fs.flatMap(f=>f.tags||[])).size}</div><div class="l">种风格标签<span class="en">Style tags</span></div></div>`;
