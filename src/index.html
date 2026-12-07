@@ -294,9 +294,9 @@ const YT_TREND_DATE = "2026-10-28 → 10-31";
 const YT_TREND_ZH = "窗口 10/28–31：只收上传日在窗内且播放≥5万的 AI 片，+10。长篇 AI 连续剧/长片（巴基斯坦言情、尼莱坞、国风玄幻漫剧）冲量最大，同人 IP（海贼王、哈利波特、Jailer 3 概念预告）紧随；赞助片、非 AI、教程与解说已拒。";
 const YT_TREND = "Window Oct 28–31: AI films uploaded in-window with ≥50k views only, +10. Long-form AI serials/features (Pakistani romance, Nollywood, xianxia anime) pull the most views, followed by fan-IP shorts (One Piece, Harry Potter, Jailer 3 concept trailer). Sponsored, non-AI, tutorials and commentary rejected.";
 
-const UPDATED = "Dec 5 (Beijing time) · 4 verified additions across 2 sections. Five per section not reached.";
-const UPDATED_ZH = "12 月 5 日（北京时间）· 2 栏核实新增 4 条，未达到每栏 5 条。";
-const LATEST_BATCH = "2026-12-05-radar"; /* badge "本批新增" when post.batch === LATEST_BATCH */
+const UPDATED = "Dec 7 (Beijing) · 3 verified additions across 2 sections. Five per section not reached.";
+const UPDATED_ZH = "12 月 7 日（北京时间）· 2 栏核实新增 3 条；尚未达到每栏 5 条。";
+const LATEST_BATCH = "2026-12-07-manual-radar"; /* badge "本批新增" when post.batch === LATEST_BATCH */
 /* IG rule: Instagram hides share counts logged-out, so a hit needs high views AND likes >= 10K AND comments >= 100. */
 const REELS = 
 [
@@ -3709,12 +3709,45 @@ const X_INSIGHTS = [
   { tZh:"关键词会漏无 AI 文案的帖", t:"Keyword search misses caption-less AI", pZh:"本轮再次证明：不写 AI 的爆款只能靠创作者主页扫到（如概念广告级动作片）。", p:"Again: hits that never say “AI” only show up via creator sweeps (e.g. spec-ad action cuts)." },
   { tZh:"只追加、不覆盖", t:"Append-only — never overwrite", pZh:"Oct 23 批次卡片全部保留；指标可原地刷新，行不删除。", p:"Oct 23 rows all kept; metrics may refresh in place, rows never deleted." }
 ]
-const REDDIT_UPDATED = "Dec 5 · 1 seven-day backfill.";
-const REDDIT_UPDATED_ZH = "12 月 5 日 · 近七天补入 1 条。";
+const REDDIT_UPDATED = "Dec 7 · 1 verified seven-day backfill.";
+const REDDIT_UPDATED_ZH = "12 月 7 日 · 核实近七天补入 1 条。";
 const REDDIT_NOTE_ZH = "窗口 10/28–10/31（北京时间），扫描 r/aivideo、r/ChatGPT、r/StableDiffusion 等 AI 版块的视频帖；Reddit 直连不可达，数据来自 arctic-shift；分数为归档抓取时数字。";
 const REDDIT_NOTE = "Window Oct 28–31 (China time): AI video posts from r/aivideo, r/ChatGPT, r/StableDiffusion and more; Reddit blocked, data from arctic-shift; scores as captured.";
 const REDDIT_POSTS = 
 [
+{
+  "id": "1yc0ili",
+  "platform": "reddit",
+  "date": "Dec 04, 2026",
+  "publishedAt": "2026-12-03T09:00:22-08:00",
+  "url": "https://www.reddit.com/r/aivideo/comments/1yc0ili/predator_1987_but_everyone_has_too_many_muscles/",
+  "sourceUrl": "https://www.reddit.com/r/aivideo/comments/1yc0ili/predator_1987_but_everyone_has_too_many_muscles/",
+  "cover": "img/rd_1yc0ili.jpg",
+  "coverSource": "https://i.ytimg.com/vi/ys66X0JKbJM/hqdefault.jpg",
+  "addedAt": "2026-12-07T07:49:45Z",
+  "batch": "2026-12-07-manual-radar",
+  "windowType": "7-day-backfill",
+  "flagZh": "近七天补入",
+  "flag": "7-day backfill",
+  "sub": "aivideo",
+  "author": "aldojoness",
+  "title": "Predator — Super Muscled Version",
+  "titleZh": "《铁血战士》：肌肉夸张版",
+  "score": "6,736",
+  "comments": "316",
+  "metricsAt": "2026-12-06T12:50:51.893Z",
+  "metricsSrc": "Redlisten weekly community snapshot: Reddit net score and comments, not likes.",
+  "metricsUrl": "https://redlisten.com/r/aivideo?format=json",
+  "publicationUrl": "https://www.youtube.com/watch?v=ys66X0JKbJM",
+  "publicationEvidence": "Creator’s verified public YouTube player metadata gives the earlier Dec 3 release; the creator links his own channel in the Reddit thread.",
+  "whyZh": "同一场握手戏，这版把肌肉和握手的反应做成不断升级的视觉笑话。和已收录的纤瘦版或零健身版不是同一次剪辑。",
+  "whyEn": "A parody that turns the handshake into an escalating visual gag with exaggerated muscles. This is the distinct super-muscled cut.",
+  "tags": [
+    "Parody",
+    "OpenArt",
+    "Aldo Jones"
+  ]
+},
 {"id":"1y9s6ad","platform":"reddit","publishedAt":"2026-12-01T03:08:41Z","date":"Dec 01, 2026","url":"https://www.reddit.com/r/StableDiffusion/comments/1y9s6ad/minimax_h3_image_to_video_is_kinda_insane_imo/","sourceUrl":"https://www.reddit.com/r/StableDiffusion/comments/1y9s6ad/minimax_h3_image_to_video_is_kinda_insane_imo/","cover":"img/rd_1y9s6ad.jpg","coverSource":"https://i.ytimg.com/vi/wgdmE2b6SwU/maxresdefault.jpg","addedAt":"2026-12-05T02:37:16Z","batch":"2026-12-05-radar","windowType":"7-day-backfill","flagZh":"近七天补入","flag":"7-day backfill","sub":"StableDiffusion","author":"Cheap_Credit_3957","title":"We Are the Unknown — MiniMax H3 music video","titleZh":"《We Are the Unknown》：用树林仪式串起整支 AI MV","score":"608","comments":"190","metricsAt":"2026-12-04T21:57:01.887Z","metricsSrc":"Redlisten community snapshot; Reddit net score, not likes.","metricsUrl":"https://redlisten.com/r/StableDiffusion?format=json","publicationEvidence":"Earliest verified public post: creator’s Reddit release, with a linked YouTube upload of the same music video; public original date and narrative description corroborate the work.","publicationUrl":"https://www.youtube.com/watch?v=wgdmE2b6SwU","whyZh":"作者把舞蹈和夜间树林的仪式场面串成音乐短片，并分享了自己用 ComfyUI 串镜头的方法。值得看的是服装和灯光如何帮不同镜头维持同一股气氛。","whyEn":"A forest ritual ties the music video together. The creator shares their shot-building setup; recurring costumes and firelight unify the imagery.","tags":["Music Video","ComfyUI","MiniMax H3"]},
 {"id": "1y8m73c", "platform": "reddit", "publishedAt": "2026-11-29T18:03:00Z", "date": "Nov 30, 2026", "sourceUrl": "https://www.reddit.com/r/aivideo/comments/1y8m73c/gta_6_anime_edition_one_piece_naruto_dragon_ball/", "url": "https://www.reddit.com/r/aivideo/comments/1y8m73c/gta_6_anime_edition_one_piece_naruto_dragon_ball/", "cover": "img/rd_1y8m73c.jpg", "coverSource": "https://i.ytimg.com/vi/BdGpTc_VzJw/hqdefault.jpg", "addedAt": "2026-12-01T14:35:59Z", "metricsAt": "2026-12-01T14:35:59Z", "batch": "2026-12-01-strict72", "windowType": "strict-72-hours", "flag": "72-hour first release", "flagZh": "72 小时内首发", "sub": "aivideo", "author": "THEBLUEHORIZON_AI", "score": "752", "comments": "70", "title": "GTA 6: Anime Edition", "titleZh": "《GTA 6》动漫版：路飞、鸣人、悟空闯进同一款游戏", "whyZh": "以《GTA 6》预告片的形式混搭三部漫画。高密度切换角色和场景，笑点在于把风格截然不同的角色塞进同一个游戏世界。原帖有 NSFW 标记。", "whyEn": "A fan-made GTA 6 trailer recast with characters from three manga franchises. The Reddit source is tagged NSFW.", "tags": ["Fan Film", "Crossover", "Reddit"], "metricsSrc": "Redlisten weekly community snapshot: ranking #9, 752 points and 70 comments (not live).", "metricsUrl": "https://www.redlisten.com/r/aivideo", "publicationEvidence": "Reddit native relative timestamp aligns with the Nov 29 creator cross-post. The stored time is the time of publication evidence, not an exact Reddit timestamp.", "publicationUrl": "https://x.com/bluehorizon_ai/status/2127101235169751187"},
   {
@@ -9499,14 +9532,86 @@ const FILMMAKERS =
 /* ===== AI TUTORIALS (v23) · APPEND ONLY: merge new tutorials by id, never delete rows.
    Each refresh: add ~10 most-viewed AI filmmaking / AI video-making tutorials (any platform),
    rewrite TREND_TUTORIAL*, set batch/addedAt. Covers: img/tut_<videoId>.jpg ===== */
-const TUT_UPDATED = "2026-11-26 (Asia/Shanghai; 2 added)";
-const TUT_UPDATED_ZH = "2026-11-26（北京时间，新增 2 条）";
-const TUT_LATEST_BATCH = "2026-11-26";
+const TUT_UPDATED = "Dec 7 · 2 verified first releases within 72 hours.";
+const TUT_UPDATED_ZH = "12 月 7 日 · 核实新增 2 条 72 小时内首发教程。";
+const TUT_LATEST_BATCH = "2026-12-07-manual-radar";
 const TREND_TUTORIAL_DATE = "2026-11-26";
 const TREND_TUTORIAL_ZH = "新增两条：Seedance 草稿与高清实测；Claude + Blender + Unreal 城市渲染（近七天补入）。";
 const TREND_TUTORIAL = "Two additions: a Seedance draft-to-final test and a Blender-to-Unreal city-rendering case (seven-day backfill).";
 const TUTORIALS = 
 [
+{
+  "id": "yt_uveKkeAwvYw",
+  "platform": "YouTube",
+  "date": "Dec 05, 2026",
+  "publishedAt": "2026-12-05T07:00:37-08:00",
+  "url": "https://www.youtube.com/watch?v=uveKkeAwvYw",
+  "sourceUrl": "https://www.youtube.com/watch?v=uveKkeAwvYw",
+  "cover": "img/tut_yt_uveKkeAwvYw.jpg",
+  "coverSource": "https://i.ytimg.com/vi/uveKkeAwvYw/hqdefault.jpg",
+  "addedAt": "2026-12-07T07:49:45Z",
+  "batch": "2026-12-07-manual-radar",
+  "windowType": "strict-72-hours",
+  "flagZh": "72 小时内首发",
+  "flag": "72-hour first release",
+  "creator": "Roboverse",
+  "title": "How to Start Making Professional AI Motion Graphics (Step by Step)",
+  "titleZh": "Roboverse：七个动效案例，什么时候该用视频，什么时候该用代码？",
+  "topicZh": "对照 Video 和 Coded 两条流程，用跑鞋发布、音乐标志开场和循环网页背景看各自的用法。含品牌赞助。",
+  "topicEn": "Seven worked motion-graphics examples compare generated video with coded motion, including a shoe launch, music-logo intro and looping background. Sponsored.",
+  "learnZh": "对照 Video 和 Coded 两条流程，用跑鞋发布、音乐标志开场和循环网页背景看各自的用法。含品牌赞助。",
+  "learnEn": "Seven worked motion-graphics examples compare generated video with coded motion, including a shoe launch, music-logo intro and looping background. Sponsored.",
+  "whyZh": "对照 Video 和 Coded 两条流程，用跑鞋发布、音乐标志开场和循环网页背景看各自的用法。含品牌赞助。",
+  "whyEn": "Seven worked motion-graphics examples compare generated video with coded motion, including a shoe launch, music-logo intro and looping background. Sponsored.",
+  "views": "12,438",
+  "likes": "—",
+  "comments": "—",
+  "duration": "9:59",
+  "tags": [
+    "Motion Graphics",
+    "Workflow",
+    "Seedance 2.5"
+  ],
+  "metricsAt": "2026-12-07T07:49:45Z",
+  "metricsSrc": "YouTube original watch page player metadata or indexed original watch page.",
+  "publicationEvidence": "Creator’s original YouTube watch page metadata."
+},
+{
+  "id": "yt_9OCjtX42iVs",
+  "platform": "YouTube",
+  "date": "Dec 05, 2026",
+  "publishedAt": "2026-12-05T06:46:03-08:00",
+  "url": "https://www.youtube.com/watch?v=9OCjtX42iVs",
+  "sourceUrl": "https://www.youtube.com/watch?v=9OCjtX42iVs",
+  "cover": "img/tut_yt_9OCjtX42iVs.jpg",
+  "coverSource": "https://i.ytimg.com/vi/9OCjtX42iVs/hqdefault.jpg",
+  "addedAt": "2026-12-07T07:49:45Z",
+  "batch": "2026-12-07-manual-radar",
+  "windowType": "strict-72-hours",
+  "flagZh": "72 小时内首发",
+  "flag": "72-hour first release",
+  "creator": "Higgsfield AI / Adil",
+  "title": "Master Higgsfield AI in 30 Minutes (Full Tutorial)",
+  "titleZh": "Higgsfield：从香水产品图到完整广告，怎么复用人物、场景和道具？",
+  "topicZh": "可以从 15:16 开始看如何把角色、场景和道具设为可复用元素；24:41 看怎么做跨镜连续，26:58 看最终剪辑。这是品牌自制教程。",
+  "topicEn": "Start at 15:16 for reusable cast, locations and props, 24:41 for continuity, and 26:58 for the final edit. An official brand tutorial.",
+  "learnZh": "可以从 15:16 开始看如何把角色、场景和道具设为可复用元素；24:41 看怎么做跨镜连续，26:58 看最终剪辑。这是品牌自制教程。",
+  "learnEn": "Start at 15:16 for reusable cast, locations and props, 24:41 for continuity, and 26:58 for the final edit. An official brand tutorial.",
+  "whyZh": "可以从 15:16 开始看如何把角色、场景和道具设为可复用元素；24:41 看怎么做跨镜连续，26:58 看最终剪辑。这是品牌自制教程。",
+  "whyEn": "Start at 15:16 for reusable cast, locations and props, 24:41 for continuity, and 26:58 for the final edit. An official brand tutorial.",
+  "views": "73,464",
+  "likes": "—",
+  "comments": "—",
+  "duration": "29:27",
+  "tags": [
+    "Spec Ad",
+    "Continuity",
+    "Seedance 2.5"
+  ],
+  "metricsAt": "2026-12-07T07:49:45Z",
+  "metricsSrc": "YouTube original watch page player metadata or indexed original watch page.",
+  "publicationEvidence": "Creator’s original YouTube watch page metadata."
+},
 {"id":"yt_CHH1zxaAsa0","platform":"YouTube","publishedAt":"2026-12-04T01:28:35-08:00","date":"Dec 04, 2026","url":"https://www.youtube.com/watch?v=CHH1zxaAsa0","sourceUrl":"https://www.youtube.com/watch?v=CHH1zxaAsa0","cover":"img/tut_yt_CHH1zxaAsa0.jpg","coverSource":"https://i.ytimg.com/vi/CHH1zxaAsa0/maxresdefault.jpg","addedAt":"2026-12-05T02:37:16Z","batch":"2026-12-05-radar","windowType":"strict-72-hours","flagZh":"72 小时内首发","flag":"72-hour first release","creator":"CG Pixel","title":"ComfyUI: Generate 15 Seconds of AI Video with HyperFlash","titleZh":"CG Pixel：用 ComfyUI 在低显存设备上做长一点的镜头","topicZh":"分开处理视频生成、长段衔接和放大。作者公布了节点和流程；6GB 笔记本的用时是个案，不是通用速度。","topicEn":"A documented local workflow with separate generation, clip continuation and upscaling stages. Runtime is the author’s machine-specific result.","learnZh":"分开处理视频生成、长段衔接和放大。作者公布了节点和流程；6GB 笔记本的用时是个案，不是通用速度。","learnEn":"A documented local workflow with separate generation, clip continuation and upscaling stages. Runtime is the author’s machine-specific result.","whyZh":"分开处理视频生成、长段衔接和放大。作者公布了节点和流程；6GB 笔记本的用时是个案，不是通用速度。","whyEn":"A documented local workflow with separate generation, clip continuation and upscaling stages. Runtime is the author’s machine-specific result.","views":"3,799","likes":"—","comments":"—","duration":"12:48","tags":["ComfyUI","Workflow","Video"],"metricsAt":"2026-12-05T02:37:16Z","metricsSrc":"YouTube public watch metadata; views are plays, not discussion.","publicationEvidence":"Original YouTube watch metadata, Dec 4; workflow and node links in the author’s public post.","evidenceUrl":"https://www.reddit.com/r/comfyui/comments/1yck0rd/hyperflash_in_comfyui_15_seconds_of_ai_video_in/"},
 {"id":"yt_mnSKw_LT3Ns","platform":"YouTube","publishedAt":"2026-12-02T15:04:16-08:00","date":"Dec 03, 2026","url":"https://www.youtube.com/watch?v=mnSKw_LT3Ns","sourceUrl":"https://www.youtube.com/watch?v=mnSKw_LT3Ns","cover":"img/tut_yt_mnSKw_LT3Ns.jpg","coverSource":"https://i.ytimg.com/vi/mnSKw_LT3Ns/maxresdefault.jpg","addedAt":"2026-12-05T02:37:16Z","batch":"2026-12-05-radar","windowType":"strict-72-hours","flagZh":"72 小时内首发","flag":"72-hour first release","creator":"NexcopeAI","title":"I Created a Cinematic Travel Film with AI","titleZh":"NexcopeAI：用多参考与关键帧拍出同一座虚构岛屿","topicZh":"用同一组环境参考统一度假村、海岸和瀑布，再用关键帧规划航拍镜头。视频由 Artlist 赞助，收录的是制作示例，不是独立评测。","topicEn":"Build visual continuity across a fictional island with shared environment references and plan camera moves with keyframes. Sponsored by Artlist; not an independent model test.","learnZh":"用同一组环境参考统一度假村、海岸和瀑布，再用关键帧规划航拍镜头。视频由 Artlist 赞助，收录的是制作示例，不是独立评测。","learnEn":"Build visual continuity across a fictional island with shared environment references and plan camera moves with keyframes. Sponsored by Artlist; not an independent model test.","whyZh":"用同一组环境参考统一度假村、海岸和瀑布，再用关键帧规划航拍镜头。视频由 Artlist 赞助，收录的是制作示例，不是独立评测。","whyEn":"Build visual continuity across a fictional island with shared environment references and plan camera moves with keyframes. Sponsored by Artlist; not an independent model test.","views":"9,881","likes":"—","comments":"—","duration":"10:27","tags":["Kling","Camera","Continuity"],"metricsAt":"2026-12-05T02:37:16Z","metricsSrc":"YouTube public watch metadata; views are plays, not discussion.","publicationEvidence":"Original YouTube watch metadata and description; sponsorship disclosed.","evidenceUrl":"https://www.youtube.com/watch?v=mnSKw_LT3Ns"},
 {"id":"yt_6uVHvw6gsC8","platform":"YouTube","publishedAt":"2026-11-28T06:02:59-08:00","date":"Nov 28, 2026","url":"https://www.youtube.com/watch?v=6uVHvw6gsC8","sourceUrl":"https://www.youtube.com/watch?v=6uVHvw6gsC8","cover":"img/tut_yt_6uVHvw6gsC8.jpg","coverSource":"https://i.ytimg.com/vi/6uVHvw6gsC8/maxresdefault.jpg","addedAt":"2026-12-05T02:37:16Z","batch":"2026-12-05-radar","windowType":"7-day-backfill","flagZh":"近七天补入","flag":"7-day backfill","creator":"AInVFX","title":"Paint a Plate: The Complete Guide","titleZh":"AInVFX：首帧画改动，再把遮罩和合成层导出","topicZh":"一小时教程从首帧补画讲到跟踪、EXR、遮罩和合成层导出。可以从 23:32 的机械臂镜头开始；物体出画再回来时，首帧方法不一定稳。","topicEn":"A one-hour reference for painting on the first frame, tracking, EXR, matte and layered compositing export. Start with the robotic-arm sequence at 23:32; the author notes problems with objects re-entering frame.","learnZh":"一小时教程从首帧补画讲到跟踪、EXR、遮罩和合成层导出。可以从 23:32 的机械臂镜头开始；物体出画再回来时，首帧方法不一定稳。","learnEn":"A one-hour reference for painting on the first frame, tracking, EXR, matte and layered compositing export. Start with the robotic-arm sequence at 23:32; the author notes problems with objects re-entering frame.","whyZh":"一小时教程从首帧补画讲到跟踪、EXR、遮罩和合成层导出。可以从 23:32 的机械臂镜头开始；物体出画再回来时，首帧方法不一定稳。","whyEn":"A one-hour reference for painting on the first frame, tracking, EXR, matte and layered compositing export. Start with the robotic-arm sequence at 23:32; the author notes problems with objects re-entering frame.","views":"11,915","likes":"—","comments":"—","duration":"1:02:59","tags":["VFX","ComfyUI","Compositing"],"metricsAt":"2026-12-05T02:37:16Z","metricsSrc":"YouTube public watch metadata; views are plays, not discussion.","publicationEvidence":"Original YouTube watch metadata, Nov 28; author’s article supplies chapters, files and limitations.","evidenceUrl":"https://www.ainvfx.com/blog/ai-for-vfx-in-comfyui-paint-a-plate-1-12-and-its-one-hour-deep-dive/"},
