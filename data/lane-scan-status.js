@@ -1,91 +1,91 @@
 // Scan time is separate from card addition time.
 const LANE_SCAN_STATUS = Object.freeze({
   "instagram": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "抽查 10 个创作者的原站 Reels 入口和索引。公开页面没有给出同时可核查的原发时间及原生互动。",
-    "detailEn": "Ten creator Reels pages and public indexes sampled; release date and native engagement could not both be verified."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "本次补查新增 5 条（72 小时 5；近七天补入 0）",
+    "labelEn": "5 added in rescan (72h 5; seven-day backfill 0)",
+    "detailZh": "复扫逾 40 个创作者公开嵌入，新增 5 条，均在 72 小时内。原帖点赞与封面可核。",
+    "detailEn": "Reviewed 40+ creator embeds; verified five fresh source cards and covers."
   },
   "x": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "查 9 个创作者及工具账号的媒体页、近七天 AI 短片索引。公开访问受限，没有核到满足原发、封面及转发门槛的新作。",
-    "detailEn": "Nine accounts and recent searches sampled; access gaps prevented source, cover and repost checks."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "补查未核到达标准的新作",
+    "labelEn": "Rescan · no additional verified entries",
+    "detailZh": "复查 25 个创作者和品牌账号、独立片发布线索。《Pinocchio #Verified》转发未过门槛，其他候选访问或转发数核验不足。",
+    "detailEn": "Checked 25 accounts and release leads; Pinocchio missed the repost floor."
   },
   "reddit": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "新增 1 条（72 小时 0；近七天补入 1）",
-    "labelEn": "1 added (0 within 72h; 1 seven-day backfill)",
-    "detailZh": "查 r/aivideo、r/aivideos、r/aifilmmaking 的新帖、日榜、周榜及 8 个社区快照。《铁血战士》肌肉版用原作者 YouTube 首发时间与封面补入；《捉鬼敢死队》改编等候选的 Reddit 原封面无法读取。",
-    "detailEn": "Checked new, daily and weekly views plus eight community snapshots. Added Aldo Jones’s distinct cut using the earlier creator upload and its artwork; other Reddit artwork was restricted."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "本次补查新增 1 条（72 小时 0；近七天补入 1）",
+    "labelEn": "1 added in rescan (72h 0; seven-day backfill 1)",
+    "detailZh": "复查 13 个社区周榜及可读原帖，补入一部 ComfyUI/MiniMax H3 本地成片；另有候选缺可下载原封面或是转发。",
+    "detailEn": "Checked thirteen community snapshots; one backfill with original linked cover."
   },
   "youtube": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "逐条回查近期聚合片单与原片流尺寸。数个高播放候选其实九至十一月就已发布；《SALT》第四集虽为近期横屏，核到约 3.8 万播放，未过 5 万；Aldo 的竖屏作品未计 YouTube 栏。",
-    "detailEn": "Checked original player dates and stream sizes. High-view catalog entries were older; fresh widescreen SALT Episode 4 was below 50K. Aldo’s vertical short is not counted here."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "本次补查新增 1 条（72 小时 0；近七天补入 1）",
+    "labelEn": "1 added in rescan (72h 0; seven-day backfill 1)",
+    "detailZh": "核对原始发布和视频流，《REVIVER》原始 4K 横屏、本次核到超过 10 万观看，按近七天补入。",
+    "detailEn": "Backfilled REVIVER: original 4K landscape stream and over 100K native views."
   },
   "douyin": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "查热门页和《见徽拔剑》等原创候选，部分能核日期和作者自述，没拿到足够原生热度与封面的完整证据。",
-    "detailEn": "Checked hot/search pages and authored shorts including 见徽拔剑; native heat and artwork remained incomplete."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "补查未核到达标准的新作",
+    "labelEn": "Rescan · no additional verified entries",
+    "detailZh": "复查 5 个公开检索入口及原创候选，未同时核实原生互动和封面。",
+    "detailEn": "Five public searches and original leads did not yield complete native evidence."
   },
   "douyin_series": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "单独查 12 月 6、7 日短剧榜和 AI 榜。榜单热度只作线索，尚未从原作核实首集、封面及制作质量。",
-    "detailEn": "Reviewed Dec 6 and 7 drama and AI charts separately; did not count chart heat as verification of the original series."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "补查未核到达标准的新作",
+    "labelEn": "Rescan · no additional verified entries",
+    "detailZh": "复查 12 月 7 日榜、短剧列表和原始首集。《一昭成名》首集早于本轮时间窗。其他榜单候选缺原始首集或完整封面。",
+    "detailEn": "Checked December 7 charts and episode-one leads separately; 一昭成名 is too old."
   },
   "tiktok": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "查 AI 短片公开话题和创作者索引；页面未提供完整的首发、点赞与原片封面。",
-    "detailEn": "Public AI-short tag and creator queries did not expose release, likes and artwork together."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "补查未核到达标准的新作",
+    "labelEn": "Rescan · no additional verified entries",
+    "detailZh": "复查 5 个 AI 影像关键词的公开视频页，未同时核实新作原帖、首发和互动。",
+    "detailEn": "Checked five topic pages; originals, dates and engagement could not all be verified."
   },
   "bilibili": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "查近期热榜、站内关键词和《灵犀》《困境》等候选；站内搜索及视频详情接口触发验证，无法据聚合排名代替原片核验。",
-    "detailEn": "Checked dated hot charts, native searches and candidate video IDs. Native viewing and search were gated."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "补查未核到达标准的新作",
+    "labelEn": "Rescan · no additional verified entries",
+    "detailZh": "复查 5 个站内词、当日热榜和原站索引，站内检索触发验证码，能核实的高热原作早于窗口。",
+    "detailEn": "Five searches, dated charts and indexed leads; native search gated or outside window."
   },
   "xhs": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "查小红书 AI 短片、AIGC 影像及即梦/可灵公开检索；没能同时确认原帖日期、过万点赞及封面，不等于站内没有爆款。",
-    "detailEn": "Native/public RedNote searches could not confirm original date, 10K+ likes and artwork together."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "补查未核到达标准的新作",
+    "labelEn": "Rescan · no additional verified entries",
+    "detailZh": "复查 5 个原站关键词，公开页面未同时显示原帖日期、原始封面和互动。",
+    "detailEn": "Five native searches could not expose date, artwork and engagement together."
   },
   "tutorials": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "新增 2 条（72 小时 2；近七天补入 0）",
-    "labelEn": "2 added (2 within 72h; 0 seven-day backfill)",
-    "detailZh": "验证两条原生视频与封面：动效工作流、香水广告的连续性与剪辑，均为 72 小时内首发。",
-    "detailEn": "Verified two native videos and artwork: motion design and a perfume-ad continuity and edit breakdown, both within 72 hours."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "本次补查新增 2 条（72 小时 0；近七天补入 2）",
+    "labelEn": "2 added in rescan (72h 0; seven-day backfill 2)",
+    "detailZh": "补进 Runway 片头和 Roboverse 分镜剪辑两条原始教程。",
+    "detailEn": "Two tutorial backfills from the original Runway and Roboverse uploads."
   },
   "filmmakers": {
-    "batch": "2026-12-07-manual-radar",
-    "scannedAt": "2026-12-07T07:49:45Z",
-    "labelZh": "部分核验 · 未新增",
-    "labelEn": "Partial scan · no additions",
-    "detailZh": "抽查原作者和近期创作者栏目；没有找到还能用另一条达标原创支持的未收录人选。",
-    "detailEn": "Sampled creators and original work; no unlisted profile had a separate qualifying original for this batch."
+    "batch": "2026-12-07-recheck",
+    "scannedAt": "2026-12-07T09:27:32Z",
+    "labelZh": "补查未核到达标准的新作",
+    "labelEn": "Rescan · no additional verified entries",
+    "detailZh": "复查新增作品原作者和 80 人旧名单，暂无另一部达标、未被其他栏计入且未列名单的作者。",
+    "detailEn": "Compared recent credited creators with the roster and avoided cross-lane duplication."
   }
 });
