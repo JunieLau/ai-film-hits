@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:27:32Z",
+  "updatedAt": "2026-12-07T10:28:19Z",
   "latestBatch": "2026-12-07-recheck",
   "note": "Append-only v35b 2026-11-01: Bilibili floor raise (4 soft 52k–203k kept in archive as removed_engagement; +4 craft); Douyin views+covers from jingxuan (18.1M / 10.8M / 7.8M). Prior hits kept. v35c 2026-11-01c: TikTok +3 (7682921175172828423, 7689674827648535839, 7684077290174598418) inaugural widen Sep 8–Nov 1; floors unchanged; covers src/img/tt_*.jpg. v36 2026-11-01d: Douyin subsection 最火AI短剧系列 TOP10 (DataEye Sep deltas + covers); craft DOUYIN_POSTS unchanged; series kept out of craft floor.",
   "instagram": [
@@ -9629,6 +9629,36 @@
       ],
       "followersRaw": 100272,
       "followersAt": "2026-10-31"
+    },
+    {
+      "id": "marcelgrauu",
+      "handle": "marcelgrauu",
+      "name": "Marcel Grau",
+      "followers": "129,142",
+      "followersRaw": 129142,
+      "followersAt": "2026-12-07",
+      "metricsAt": "2026-12-07T10:28:19Z",
+      "metricsSrc": "Follower count and reel likes from the original Instagram creator embed.",
+      "metricsUrl": "https://www.instagram.com/marcelgrauu/embed/",
+      "profileUrl": "https://www.instagram.com/marcelgrauu/",
+      "topReelUrl": "https://www.instagram.com/reel/DghlEOkg81K/",
+      "topReelLikes": "315,079",
+      "topReelLikesRaw": 315079,
+      "hitPublishedAt": "2026-12-04T11:19:34Z",
+      "workCover": "src/img/ig_DghlEOkg81K.jpg",
+      "coverCredit": "Original Instagram reel cover, not a portrait.",
+      "addedAt": "2026-12-07T10:28:19Z",
+      "batch": "2026-12-07-platforms",
+      "knownForZh": "用高概念设定拍很日常的喜剧。",
+      "knownFor": "High-concept comic shorts grounded in ordinary situations.",
+      "strengthZh": "用表演和道具做反转；不靠台词解释整个设定。",
+      "strength": "Uses performance and props to land the reversal without explaining the premise.",
+      "hitNoteZh": "《The Reaper Came for Grandma》获 315,079 赞。这条短片已收录在 Instagram 栏，这里只新增导演档案。",
+      "hitNote": "The Reaper Came for Grandma drew 315,079 likes. The film is already on the Instagram shelf; this is a new profile, not another video entry.",
+      "tags": [
+        "Comedy",
+        "Seedance 2.5"
+      ]
     }
   ],
   "youtube_history": [

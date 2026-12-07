@@ -9,12 +9,12 @@ const LANE_SCAN_STATUS = Object.freeze({
     "detailEn": "Reviewed 40+ creator embeds; verified five fresh source cards and covers."
   },
   "x": {
-    "batch": "2026-12-07-recheck",
-    "scannedAt": "2026-12-07T09:27:32Z",
-    "labelZh": "补查未核到达标准的新作",
-    "labelEn": "Rescan · no additional verified entries",
-    "detailZh": "复查 25 个创作者和品牌账号、独立片发布线索。《Pinocchio #Verified》转发未过门槛，其他候选访问或转发数核验不足。",
-    "detailEn": "Checked 25 accounts and release leads; Pinocchio missed the repost floor."
+    "batch": "2026-12-07-platforms",
+    "scannedAt": "2026-12-07T10:28:19Z",
+    "labelZh": "X 原帖转发量待核验",
+    "labelEn": "Repost count unverified",
+    "detailZh": "Horror Skunx 的圣诞恐怖短片有原帖线索；可读资料只给点赞和播放，未核到转发＋引用，未上榜。",
+    "detailEn": "Horror Skunx’s Christmas short has an original post lead; we could not verify reposts plus quotes."
   },
   "reddit": {
     "batch": "2026-12-07-recheck",
@@ -33,44 +33,44 @@ const LANE_SCAN_STATUS = Object.freeze({
     "detailEn": "Backfilled REVIVER: original 4K landscape stream and over 100K native views."
   },
   "douyin": {
-    "batch": "2026-12-07-recheck",
-    "scannedAt": "2026-12-07T09:27:32Z",
-    "labelZh": "补查未核到达标准的新作",
-    "labelEn": "Rescan · no additional verified entries",
-    "detailZh": "复查 5 个公开检索入口及原创候选，未同时核实原生互动和封面。",
-    "detailEn": "Five public searches and original leads did not yield complete native evidence."
+    "batch": "2026-12-07-platforms",
+    "scannedAt": "2026-12-07T10:28:19Z",
+    "labelZh": "抖音热门候选待核验",
+    "labelEn": "Douyin hits pending verification",
+    "detailZh": "梅子笺、马铃薯的两支女主打戏有波及面，但公开原页未能核实播放；都是预告或片段，不当完整短片。",
+    "detailEn": "Two woman-led action previews were identified. Native plays could not be confirmed, and the clips are previews, not completed films."
   },
   "douyin_series": {
-    "batch": "2026-12-07-recheck",
-    "scannedAt": "2026-12-07T09:27:32Z",
-    "labelZh": "补查未核到达标准的新作",
-    "labelEn": "Rescan · no additional verified entries",
-    "detailZh": "复查 12 月 7 日榜、短剧列表和原始首集。《一昭成名》首集早于本轮时间窗。其他榜单候选缺原始首集或完整封面。",
-    "detailEn": "Checked December 7 charts and episode-one leads separately; 一昭成名 is too old."
+    "batch": "2026-12-07-platforms",
+    "scannedAt": "2026-12-07T10:28:19Z",
+    "labelZh": "抖音 AI 短剧候选待核验",
+    "labelEn": "Douyin AI dramas pending verification",
+    "detailZh": "交叉查了 12 月 6–7 日榜单和抖音原页。《满满小红娘》缺可核实的抖音首集、官方海报；高热旧剧回榜不算新作。",
+    "detailEn": "Checked Dec 6–7 charts and native pages. The original episode one and cover for Manman were not verified; older returns were excluded."
   },
   "tiktok": {
-    "batch": "2026-12-07-recheck",
-    "scannedAt": "2026-12-07T09:27:32Z",
-    "labelZh": "补查未核到达标准的新作",
-    "labelEn": "Rescan · no additional verified entries",
-    "detailZh": "复查 5 个 AI 影像关键词的公开视频页，未同时核实新作原帖、首发和互动。",
-    "detailEn": "Checked five topic pages; originals, dates and engagement could not all be verified."
+    "batch": "2026-12-07-platforms",
+    "scannedAt": "2026-12-07T10:28:19Z",
+    "labelZh": "已核原帖指标，成片待复核",
+    "labelEn": "Native counts verified; film review pending",
+    "detailZh": "3 条水果剧情候选可核原帖封面、日期和数据；《She Was Banished from the Palace》原帖约 110 万播放、6.39 万赞。网页播放器未播出成片，暂不上榜。",
+    "detailEn": "Three fruit drama leads have native art, dates and counts. The palace episode had 1.1M plays and 63.9K likes. The browser player did not play the full film."
   },
   "bilibili": {
-    "batch": "2026-12-07-recheck",
-    "scannedAt": "2026-12-07T09:27:32Z",
-    "labelZh": "补查未核到达标准的新作",
-    "labelEn": "Rescan · no additional verified entries",
-    "detailZh": "复查 5 个站内词、当日热榜和原站索引，站内检索触发验证码，能核实的高热原作早于窗口。",
-    "detailEn": "Five searches, dated charts and indexed leads; native search gated or outside window."
+    "batch": "2026-12-07-platforms",
+    "scannedAt": "2026-12-07T10:28:19Z",
+    "labelZh": "已核部分原帖，未新增",
+    "labelEn": "Some native posts checked; no new entry",
+    "detailZh": "《胀相无伤宿傩》是游戏展示；《非凡之爱，但是末日世界》核到数据和封面，未完成成片复核。《来生缘》《孙悟空之食佛》原页在当前访问环境无法打开。",
+    "detailEn": "The Jujutsu Kaisen clip showcases a game. The apocalypse remix had native metrics and art, but the film was not fully reviewed. Two other source pages did not open."
   },
   "xhs": {
-    "batch": "2026-12-07-recheck",
-    "scannedAt": "2026-12-07T09:27:32Z",
-    "labelZh": "补查未核到达标准的新作",
-    "labelEn": "Rescan · no additional verified entries",
-    "detailZh": "复查 5 个原站关键词，公开页面未同时显示原帖日期、原始封面和互动。",
-    "detailEn": "Five native searches could not expose date, artwork and engagement together."
+    "batch": "2026-12-07-platforms",
+    "scannedAt": "2026-12-07T10:28:19Z",
+    "labelZh": "小红书原帖数据待核验",
+    "labelEn": "RedNote native data pending",
+    "detailZh": "找到野渡的第一人称《狮驼岭》，但原帖未返回可核实的发布时间和点赞，第三方数字不代替原生。",
+    "detailEn": "Located Yedu’s first-person Journey to the West note; native publication time and likes were not readable."
   },
   "tutorials": {
     "batch": "2026-12-07-recheck",
@@ -81,11 +81,11 @@ const LANE_SCAN_STATUS = Object.freeze({
     "detailEn": "Two tutorial backfills from the original Runway and Roboverse uploads."
   },
   "filmmakers": {
-    "batch": "2026-12-07-recheck",
-    "scannedAt": "2026-12-07T09:27:32Z",
-    "labelZh": "补查未核到达标准的新作",
-    "labelEn": "Rescan · no additional verified entries",
-    "detailZh": "复查新增作品原作者和 80 人旧名单，暂无另一部达标、未被其他栏计入且未列名单的作者。",
-    "detailEn": "Compared recent credited creators with the roster and avoided cross-lane duplication."
+    "batch": "2026-12-07-platforms",
+    "scannedAt": "2026-12-07T10:28:19Z",
+    "labelZh": "新增 1 位电影人",
+    "labelEn": "One filmmaker added",
+    "detailZh": "新增 Marcel Grau。Instagram 原生公开资料核到 129,142 粉丝；代表作 315,079 赞，不在爆款总数里重复计算。",
+    "detailEn": "Added Marcel Grau, with 129,142 followers and 315,079 source reel likes. The reel itself is not double-counted."
   }
 });

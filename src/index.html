@@ -260,7 +260,7 @@
 <header>
   <div class="kicker">创作者名录 · Directory · for @junielaux</div>
   <h1>顶尖 AI <em>电影人</em><span class="en">Top AI Filmmakers</span></h1>
-  <p class="sub">截至 <b>2026 年 10 月 31 日</b>（本批窗口 10/28–31 刷新粉丝数）的 Instagram AI 电影人目录：全部 10 万粉以上，并尽量标注核实过的爆款 / 代表作；风格涵盖电影剧情、喜剧梗片、恐怖、科幻、动画、萌宠、音乐 MV、时尚艺术、伪纪录片和商业广告。按粉丝数排序，每位卡片标：粉丝数、做什么、优势、爆款笔记。按粉丝从多到少。<span class="en">The top AI filmmakers on Instagram as of <b>Oct 31, 2026</b> (followers refreshed for the Oct 28–31 window): every one has 100K+ followers. Each card shows followers, what they make, their strength, and a hit note. Ranked by followers high→low.</span></p>
+  <p class="sub">按粉丝数排序。12 月 7 日新增 Marcel Grau。其他创作者保留各自最近核实的数据。<span class="en">Sorted by followers. Marcel Grau was added Dec 7. Existing profiles keep their last verified counts.</span></p>
   <div class="stats" id="fm-stats"></div>
 </header>
 <main><div id="fm-list"></div></main>
@@ -8111,6 +8111,36 @@ const YT_INSIGHTS = [
 const MIN_FOLLOWERS = 100000;
 const FILMMAKERS = 
 [
+{
+  "id": "marcelgrauu",
+  "handle": "marcelgrauu",
+  "name": "Marcel Grau",
+  "followers": "129,142",
+  "followersRaw": 129142,
+  "followersAt": "2026-12-07",
+  "metricsAt": "2026-12-07T10:28:19Z",
+  "metricsSrc": "Follower count and reel likes from the original Instagram creator embed.",
+  "metricsUrl": "https://www.instagram.com/marcelgrauu/embed/",
+  "profileUrl": "https://www.instagram.com/marcelgrauu/",
+  "topReelUrl": "https://www.instagram.com/reel/DghlEOkg81K/",
+  "topReelLikes": "315,079",
+  "topReelLikesRaw": 315079,
+  "hitPublishedAt": "2026-12-04T11:19:34Z",
+  "workCover": "img/ig_DghlEOkg81K.jpg",
+  "coverCredit": "Original Instagram reel cover, not a portrait.",
+  "addedAt": "2026-12-07T10:28:19Z",
+  "batch": "2026-12-07-platforms",
+  "knownForZh": "用高概念设定拍很日常的喜剧。",
+  "knownFor": "High-concept comic shorts grounded in ordinary situations.",
+  "strengthZh": "用表演和道具做反转；不靠台词解释整个设定。",
+  "strength": "Uses performance and props to land the reversal without explaining the premise.",
+  "hitNoteZh": "《The Reaper Came for Grandma》获 315,079 赞。这条短片已收录在 Instagram 栏，这里只新增导演档案。",
+  "hitNote": "The Reaper Came for Grandma drew 315,079 likes. The film is already on the Instagram shelf; this is a new profile, not another video entry.",
+  "tags": [
+    "Comedy",
+    "Seedance 2.5"
+  ]
+},
   {
     "handle": "voidstomper",
     "name": "voidstomper",
@@ -12927,22 +12957,22 @@ function enrichFM(f){
 
 function renderFilmmakers(){
   const list=document.getElementById("fm-list"), st=document.getElementById("fm-stats");
-  if(!FILMMAKERS.some(f=>parseNum(f.followers)>=MIN_FOLLOWERS)){
+  if(!FILMMAKERS.some(f=>(f.followersRaw ?? parseNum(f.followers))>=MIN_FOLLOWERS)){
     st.innerHTML="";
     list.innerHTML=`<div class="soon"><div class="ic">🎬</div><h3>创作者名录 <em>即将上线</em><span class="en">Creator directory coming soon</span></h3>
       <p>We're profiling the AI filmmakers behind this week's biggest reels: follower counts, signature formats, tools and their top-performing reel. Check back after the next update.</p>
       <div class="ghosts">${'<div class="ghost"></div>'.repeat(4)}</div></div>`;
     return;
   }
-  const fs=FILMMAKERS.filter(f=>parseNum(f.followers)>=MIN_FOLLOWERS).sort((a,b)=>parseNum(b.followers)-parseNum(a.followers)).map(enrichFM);
-  const tot=fs.reduce((a,f)=>a+parseNum(f.followers),0);
+  const fs=FILMMAKERS.filter(f=>(f.followersRaw ?? parseNum(f.followers))>=MIN_FOLLOWERS).sort((a,b)=>(b.followersRaw ?? parseNum(b.followers))-(a.followersRaw ?? parseNum(a.followers))).map(enrichFM);
+  const tot=fs.reduce((a,f)=>a+(f.followersRaw ?? parseNum(f.followers)),0);
   st.innerHTML=`<div class="stat"><div class="n">${fs.length}</div><div class="l">位创作者<span class="en">Creators</span></div></div>
     <div class="stat"><div class="n">${fmt(tot)}</div><div class="l">总粉丝数<span class="en">Combined followers</span></div></div>
     <div class="stat"><div class="n">${new Set(fs.flatMap(f=>f.tags||[])).size}</div><div class="l">种风格标签<span class="en">Style tags</span></div></div>`;
   list.innerHTML=`<div class="fm-grid">${fs.map((f,i)=>{
     const prof=f.profileUrl||`https://www.instagram.com/${encodeURIComponent(f.handle||"")}/`;
     const init=esc(((f.name||f.handle||"?").trim()[0]||"?").toUpperCase());
-    const av=f.avatar?`<img class="fm-av" src="${esc(f.avatar)}" alt="${esc(f.handle)}" onerror="this.outerHTML='<div class=&quot;fm-av ph&quot;>${init}</div>'">`:`<div class="fm-av ph">${init}</div>`;
+    const av=f.avatar?`<img class="fm-av" src="${esc(f.avatar)}" alt="${esc(f.handle)}" onerror="this.outerHTML='<div class=&quot;fm-av ph&quot;>${init}</div>'">`:f.workCover?`<img class="fm-av" src="${esc(f.workCover)}" alt="代表作封面 · Film cover" title="代表作封面，不是头像 · Film cover, not a portrait">`:`<div class="fm-av ph">${init}</div>`;
     return `<div class="fm">
       <div class="fm-head">${av}<div>
         <div class="fm-rank">#${String(i+1).padStart(2,"0")}</div>
@@ -12952,7 +12982,7 @@ function renderFilmmakers(){
       <div class="fm-block"><div class="fm-label">做什么 · Makes</div><div class="fm-known">${f.makesZh?`${esc(f.makesZh)}<span class="en">${na(f.makes)}</span>`:na(f.makes)}</div></div>
       <div class="fm-block"><div class="fm-label">优势 · Strength</div><div class="fm-known">${f.strengthZh?`${esc(f.strengthZh)}<span class="en">${na(f.strength)}</span>`:na(f.strength)}</div></div>
       <div class="fm-block"><div class="fm-label">爆款笔记 · Hit note</div><div class="fm-known">${f.hitNoteZh?`${esc(f.hitNoteZh)}<span class="en">${na(f.hitNote)}</span>`:na(f.hitNote)}</div></div>
-      ${f.topReelUrl?`<a class="fm-top" href="${esc(f.topReelUrl)}" target="_blank" rel="noopener"><span>▶ 打开代表作 · Open hit ↗</span><b>${na(f.topReelViews)} 播放${f.viewsSrc?` · ${esc(f.viewsSrc)}`:""}</b></a>`:`<div class="fm-top"><span>代表作 · Top reel</span><span>n/a</span></div>`}
+      ${f.topReelUrl?`<a class="fm-top" href="${esc(f.topReelUrl)}" target="_blank" rel="noopener"><span>▶ 打开代表作 · Open hit ↗</span><b>${f.topReelLikes?`${na(f.topReelLikes)} 赞 · likes`:`${na(f.topReelViews)} 播放${f.viewsSrc?` · ${esc(f.viewsSrc)}`:""}`}</b></a>`:`<div class="fm-top"><span>代表作 · Top reel</span><span>n/a</span></div>`}
       ${(f.tags||[]).length?`<div class="tags">${f.tags.map(t=>`${tagHTML(t)}`).join("")}</div>`:""}
     </div>`;}).join("")}</div>`;
 }
