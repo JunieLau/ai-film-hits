@@ -89,3 +89,111 @@ const LANE_SCAN_STATUS = Object.freeze({
     "detailEn": "Added Marcel Grau, with 129,142 followers and 315,079 source reel likes. The reel itself is not double-counted."
   }
 });
+
+// BEGIN RADAR_PENDING_VIEW — preserve this independent view when editing LANE_SCAN_STATUS.
+(() => {
+  const script = document.currentScript;
+  if (!script?.src) return;
+
+  const targets = {
+    instagram: "#page-hits .sortbar",
+    x: "#page-x .sortbar",
+    reddit: "#page-reddit .sortbar",
+    youtube: "#page-youtube .sortbar",
+    douyin: '#page-douyin .dy-sub[data-sub="hits"] .sortbar',
+    douyin_series: '#page-douyin .dy-sub[data-sub="series"] .sortbar',
+    tiktok: "#page-tiktok .sortbar",
+    bilibili: "#page-bilibili .sortbar",
+    xhs: "#page-xiaohongshu .sortbar",
+    tutorials: "#page-tutorials .sortbar",
+    filmmakers: "#page-filmmakers #fm-list",
+  };
+
+  function bilingual(el, zh, en) {
+    el.textContent = zh;
+    if (en) {
+      const translation = document.createElement("span");
+      translation.className = "en";
+      translation.textContent = en;
+      el.append(translation);
+    }
+    return el;
+  }
+
+  function publicUrl(value) {
+    if (typeof value !== "string") return null;
+    try {
+      const parsed = new URL(value);
+      return parsed.protocol === "https:" && !parsed.username && !parsed.password
+        ? parsed.href : null;
+    } catch (_) { return null; }
+  }
+
+  function render(payload) {
+    if (!payload || typeof payload !== "object") return;
+    for (const [lane, selector] of Object.entries(targets)) {
+      const anchor = document.querySelector(selector);
+      if (!anchor || document.getElementById("pending-radar-" + lane)
+          || !Array.isArray(payload[lane])) continue;
+      const known = new Set();
+      const active = payload[lane].filter(row => {
+        const url = publicUrl(row?.url);
+        const expires = Date.parse(row?.validUntil);
+        const seen = Date.parse(row?.seenAt);
+        if (!url || !row?.titleZh || !row?.noteZh || known.has(url)
+            || !Number.isFinite(seen) || !Number.isFinite(expires)
+            || seen > Date.now() || expires <= Date.now() || expires - seen > 7 * 86400000) return false;
+        known.add(url);
+        return true;
+      }).sort((a, b) => Date.parse(b.seenAt) - Date.parse(a.seenAt)).slice(0, 12);
+      if (!active.length) continue;
+
+      const box = document.createElement("details");
+      box.id = "pending-radar-" + lane;
+      box.className = "rd-empty";
+      box.open = true;
+      box.style.cssText = "box-sizing:border-box;width:min(96%,1800px);margin:0 auto 18px;padding:16px;text-align:left";
+      const summary = bilingual(document.createElement("summary"),
+        "最新线索 · 待核验（" + active.length + "）", "Recent leads · verification pending");
+      summary.style.cursor = "pointer";
+      box.append(summary, bilingual(document.createElement("p"),
+        "先看作品。原帖数据、完整正片或其他缺项见下方，不计入已核实榜单。",
+        "Explore these leads now. Missing evidence is listed below; these do not count toward the verified ranking."));
+      const list = document.createElement("ul");
+      list.style.cssText = "list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px";
+      for (const row of active) {
+        const item = document.createElement("li");
+        item.style.cssText = "border:1px solid rgba(150,150,150,.32);padding:12px;border-radius:8px;overflow-wrap:anywhere";
+        const link = bilingual(document.createElement("a"), row.titleZh, row.titleEn);
+        link.href = publicUrl(row.url);
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        const cover = publicUrl(row.cover);
+        if (cover) {
+          const image = document.createElement("img");
+          image.src = cover;
+          image.loading = "lazy";
+          image.alt = row.titleZh;
+          image.referrerPolicy = "no-referrer";
+          image.style.cssText = "display:block;width:100%;height:130px;object-fit:contain;margin:0 0 8px";
+          image.addEventListener("error", () => image.remove(), {once:true});
+          link.prepend(image);
+        }
+        item.append(link, bilingual(document.createElement("p"), row.noteZh, row.noteEn));
+        list.append(item);
+      }
+      box.append(list);
+      anchor.before(box);
+    }
+  }
+
+  function boot() {
+    fetch(new URL("lane-pending.json", script.src), {cache: "no-cache"})
+      .then(response => response.ok ? response.json() : null)
+      .then(render)
+      .catch(() => {}); // A missing shelf must not affect the main site.
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot, {once:true});
+  else boot();
+})();
+// END RADAR_PENDING_VIEW
