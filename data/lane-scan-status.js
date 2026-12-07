@@ -183,7 +183,13 @@ const LANE_SCAN_STATUS = Object.freeze({
         list.append(item);
       }
       box.append(list);
-      anchor.before(box);
+      // Put new material before historical statistics and trend cards.
+      const section = anchor.closest(".dy-sub") || anchor.closest(".page");
+      const heading = lane === "douyin_series"
+        ? section?.querySelector(".sec-head")
+        : section?.querySelector("header");
+      if (heading) heading.after(box);
+      else anchor.before(box);
     }
   }
 
