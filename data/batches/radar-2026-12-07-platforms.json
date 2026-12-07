@@ -1,0 +1,118 @@
+{
+  "batch": "2026-12-07-platforms",
+  "scannedAt": "2026-12-07T10:28:19Z",
+  "timezone": "Asia/Shanghai",
+  "targeted": true,
+  "status": "partial",
+  "sections": {
+    "x": {
+      "added": 0,
+      "batch": "2026-12-07-platforms",
+      "scannedAt": "2026-12-07T10:28:19Z",
+      "labelZh": "X 原帖转发量待核验",
+      "labelEn": "Repost count unverified",
+      "detailZh": "Horror Skunx 的圣诞恐怖短片有原帖线索；可读资料只给点赞和播放，未核到转发＋引用，未上榜。",
+      "detailEn": "Horror Skunx’s Christmas short has an original post lead; we could not verify reposts plus quotes."
+    },
+    "douyin": {
+      "added": 0,
+      "batch": "2026-12-07-platforms",
+      "scannedAt": "2026-12-07T10:28:19Z",
+      "labelZh": "抖音热门候选待核验",
+      "labelEn": "Douyin hits pending verification",
+      "detailZh": "梅子笺、马铃薯的两支女主打戏有波及面，但公开原页未能核实播放；都是预告或片段，不当完整短片。",
+      "detailEn": "Two woman-led action previews were identified. Native plays could not be confirmed, and the clips are previews, not completed films."
+    },
+    "douyin_series": {
+      "added": 0,
+      "batch": "2026-12-07-platforms",
+      "scannedAt": "2026-12-07T10:28:19Z",
+      "labelZh": "抖音 AI 短剧候选待核验",
+      "labelEn": "Douyin AI dramas pending verification",
+      "detailZh": "交叉查了 12 月 6–7 日榜单和抖音原页。《满满小红娘》缺可核实的抖音首集、官方海报；高热旧剧回榜不算新作。",
+      "detailEn": "Checked Dec 6–7 charts and native pages. The original episode one and cover for Manman were not verified; older returns were excluded."
+    },
+    "tiktok": {
+      "added": 0,
+      "batch": "2026-12-07-platforms",
+      "scannedAt": "2026-12-07T10:28:19Z",
+      "labelZh": "已核原帖指标，成片待复核",
+      "labelEn": "Native counts verified; film review pending",
+      "detailZh": "3 条水果剧情候选可核原帖封面、日期和数据；《She Was Banished from the Palace》原帖约 110 万播放、6.39 万赞。网页播放器未播出成片，暂不上榜。",
+      "detailEn": "Three fruit drama leads have native art, dates and counts. The palace episode had 1.1M plays and 63.9K likes. The browser player did not play the full film."
+    },
+    "bilibili": {
+      "added": 0,
+      "batch": "2026-12-07-platforms",
+      "scannedAt": "2026-12-07T10:28:19Z",
+      "labelZh": "已核部分原帖，未新增",
+      "labelEn": "Some native posts checked; no new entry",
+      "detailZh": "《胀相无伤宿傩》是游戏展示；《非凡之爱，但是末日世界》核到数据和封面，未完成成片复核。《来生缘》《孙悟空之食佛》原页在当前访问环境无法打开。",
+      "detailEn": "The Jujutsu Kaisen clip showcases a game. The apocalypse remix had native metrics and art, but the film was not fully reviewed. Two other source pages did not open."
+    },
+    "xhs": {
+      "added": 0,
+      "batch": "2026-12-07-platforms",
+      "scannedAt": "2026-12-07T10:28:19Z",
+      "labelZh": "小红书原帖数据待核验",
+      "labelEn": "RedNote native data pending",
+      "detailZh": "找到野渡的第一人称《狮驼岭》，但原帖未返回可核实的发布时间和点赞，第三方数字不代替原生。",
+      "detailEn": "Located Yedu’s first-person Journey to the West note; native publication time and likes were not readable."
+    },
+    "filmmakers": {
+      "added": 1,
+      "batch": "2026-12-07-platforms",
+      "scannedAt": "2026-12-07T10:28:19Z",
+      "labelZh": "新增 1 位电影人",
+      "labelEn": "One filmmaker added",
+      "detailZh": "新增 Marcel Grau。Instagram 原生公开资料核到 129,142 粉丝；代表作 315,079 赞，不在爆款总数里重复计算。",
+      "detailEn": "Added Marcel Grau, with 129,142 followers and 315,079 source reel likes. The reel itself is not double-counted."
+    }
+  },
+  "additions": {
+    "filmmakers": [
+      {
+        "id": "marcelgrauu",
+        "handle": "marcelgrauu",
+        "name": "Marcel Grau",
+        "followers": "129,142",
+        "followersRaw": 129142,
+        "followersAt": "2026-12-07",
+        "metricsAt": "2026-12-07T10:28:19Z",
+        "metricsSrc": "Follower count and reel likes from the original Instagram creator embed.",
+        "metricsUrl": "https://www.instagram.com/marcelgrauu/embed/",
+        "profileUrl": "https://www.instagram.com/marcelgrauu/",
+        "topReelUrl": "https://www.instagram.com/reel/DghlEOkg81K/",
+        "topReelLikes": "315,079",
+        "topReelLikesRaw": 315079,
+        "hitPublishedAt": "2026-12-04T11:19:34Z",
+        "workCover": "src/img/ig_DghlEOkg81K.jpg",
+        "coverCredit": "Original Instagram reel cover, not a portrait.",
+        "addedAt": "2026-12-07T10:28:19Z",
+        "batch": "2026-12-07-platforms",
+        "knownForZh": "用高概念设定拍很日常的喜剧。",
+        "knownFor": "High-concept comic shorts grounded in ordinary situations.",
+        "strengthZh": "用表演和道具做反转；不靠台词解释整个设定。",
+        "strength": "Uses performance and props to land the reversal without explaining the premise.",
+        "hitNoteZh": "《The Reaper Came for Grandma》获 315,079 赞。这条短片已收录在 Instagram 栏，这里只新增导演档案。",
+        "hitNote": "The Reaper Came for Grandma drew 315,079 likes. The film is already on the Instagram shelf; this is a new profile, not another video entry.",
+        "tags": [
+          "Comedy",
+          "Seedance 2.5"
+        ]
+      }
+    ]
+  },
+  "sourceUrls": [
+    "https://x.com/Horror_Skunx/status/2128974961679511863",
+    "https://www.douyin.com/video/7713394437711959138",
+    "https://www.douyin.com/video/7714008154182389034",
+    "https://novelcatch.com/drama/douyin/7714596699796146219",
+    "https://www.tiktok.com/@angry.meal/video/7714740439357656334",
+    "https://www.tiktok.com/@frostfactory.ai/video/7714029434906463510",
+    "https://www.tiktok.com/@fruits_novels0/video/7714525954508410126",
+    "https://www.bilibili.com/video/BV1Hgk1zHEgx/",
+    "https://www.bilibili.com/video/BV1t7kWzTEGk/",
+    "https://www.xiaohongshu.com/explore/6b0ac799000000001b01ffa9"
+  ]
+}
