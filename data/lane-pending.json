@@ -4,7 +4,7 @@
       "titleZh": "Horror Skunx｜圣诞恐怖短片",
       "titleEn": "Horror Skunx | Christmas horror short",
       "url": "https://x.com/Horror_Skunx/status/2128974961679511863",
-      "noteZh": "转发和引用数未核实。",
+      "noteZh": "暂无可引用的具体数值；转发和引用数未核实。",
       "noteEn": "Repost and quote counts are unverified.",
       "seenAt": "2026-12-07T10:28:19Z",
       "validUntil": "2026-12-10T16:00:00Z"
@@ -17,26 +17,50 @@
       "titleZh": "zahT3｜《月光下的中国》",
       "titleEn": "zahT3 | China Under Moonlight",
       "url": "https://www.douyin.com/video/7714350224546100603",
-      "noteZh": "已定位抖音原帖；原帖指标和正片待核。",
-      "noteEn": "Douyin original located; native metrics and full film not verified."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 5.8  万 赞。已定位抖音原帖；原帖指标和正片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 58,000 likes. Douyin original located; native metrics and full film not verified.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "likes": 58000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/74765b3471d703c1.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/74765b3471d703c1.jpg"
     },
     {
       "titleZh": "抖音｜女主打戏片段 ①",
       "titleEn": "Douyin | Woman-led action preview 1",
       "url": "https://www.douyin.com/video/7713394437711959138",
-      "noteZh": "片段／预告，不是完整短片；播放量待核。",
-      "noteEn": "Preview, not a completed film; play count pending.",
+      "noteZh": "第三方快照 12/05（Gary AI 情报站）：约 24.1  万 赞。片段／预告，不是完整短片；播放量待核。",
+      "noteEn": "Third-party snapshot, Dec 5 (Gary's AI Video Radar): about 241,000 likes. Preview, not a completed film; play count pending.",
       "seenAt": "2026-12-07T10:28:19Z",
-      "validUntil": "2026-12-10T16:00:00Z"
+      "validUntil": "2026-12-10T16:00:00Z",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-05/",
+        "observedDate": "2026-12-05",
+        "likes": 241000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-05/b699abe659396133.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-05/b699abe659396133.jpg"
     },
     {
       "titleZh": "抖音｜女主打戏片段 ②",
       "titleEn": "Douyin | Woman-led action preview 2",
       "url": "https://www.douyin.com/video/7714008154182389034",
-      "noteZh": "片段／预告，不是完整短片；播放量待核。",
-      "noteEn": "Preview, not a completed film; play count pending.",
+      "noteZh": "第三方快照 12/05（Gary AI 情报站）：约 11.9  万 赞。片段／预告，不是完整短片；播放量待核。",
+      "noteEn": "Third-party snapshot, Dec 5 (Gary's AI Video Radar): about 119,000 likes. Preview, not a completed film; play count pending.",
       "seenAt": "2026-12-07T10:28:19Z",
-      "validUntil": "2026-12-10T16:00:00Z"
+      "validUntil": "2026-12-10T16:00:00Z",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-05/",
+        "observedDate": "2026-12-05",
+        "likes": 119000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-05/3a2454d7f3e22ebd.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-05/3a2454d7f3e22ebd.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -44,8 +68,16 @@
       "titleZh": "风象和水象的情侣小故事",
       "titleEn": "Air and Water: a couple’s story",
       "url": "https://www.douyin.com/video/7714690846888561974",
-      "noteZh": "AI 情侣动画；原帖数据和全片待核。",
-      "noteEn": "AI animation; native metrics and the full short are pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 16.6  万 赞。AI 情侣动画；原帖数据和全片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 166,000 likes. AI animation; native metrics and the full short are pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "likes": 166000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/f59b53b69a257dae.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/f59b53b69a257dae.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -53,8 +85,16 @@
       "titleZh": "水象和土象的情侣小故事",
       "titleEn": "Water and Earth: a couple’s story",
       "url": "https://www.douyin.com/video/7715712976548056361",
-      "noteZh": "AI 情侣动画；原帖数据和全片待核。",
-      "noteEn": "AI animation; native metrics and the full short are pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 2.3  万 赞。AI 情侣动画；原帖数据和全片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 23,000 likes. AI animation; native metrics and the full short are pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "likes": 23000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/a304060906ef4889.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/a304060906ef4889.jpg"
     }
   ],
   "douyin_series": [
@@ -62,11 +102,18 @@
       "titleZh": "《满满小红娘》",
       "titleEn": "Manman the Little Matchmaker",
       "url": "https://hongguoduanju.com/detail?series_id=7714166009917099033",
-      "noteZh": "红果官方剧页；抖音首发与完整正片待核。",
-      "noteEn": "Official Hongguo series page; Douyin premiere and full episode are unverified.",
+      "noteZh": "红果官方新剧榜 12/7：4198 万热度（不是播放量）。抖音首发与片源待核。",
+      "noteEn": "Hongguo's official Dec 7 chart: 41.98M heat points (not views). Douyin premiere and full cut unverified.",
       "seenAt": "2026-12-07T10:28:19Z",
       "validUntil": "2026-12-10T16:00:00Z",
-      "cover": "https://p3-novel.byteimg.com/novel-pic/e8a87ca8d6b69929a67c2ca5071a1942~tplv-shrink%3A640%3A0.image"
+      "cover": "https://p3-novel.byteimg.com/novel-pic/e8a87ca8d6b69929a67c2ca5071a1942~tplv-shrink:640:0.image",
+      "metricsEvidence": {
+        "source": "Hongguo's official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama?page=4",
+        "observedDate": "2026-12-07",
+        "heat": 41980000
+      },
+      "coverSource": "https://p3-novel.byteimg.com/novel-pic/e8a87ca8d6b69929a67c2ca5071a1942~tplv-shrink:640:0.image"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -74,9 +121,16 @@
       "titleZh": "《风马旗吹散了我们许下的诺言》",
       "titleEn": "Promises Scattered by Prayer Flags",
       "url": "https://hongguoduanju.com/detail?series_id=7713629650475289625",
-      "noteZh": "12 月 7 日红果 AI 新剧榜；抖音首发及片源待核。",
-      "noteEn": "Hongguo's Dec 7 new AI drama chart; Douyin premiere and video pending.",
-      "cover": "https://p3-novel.byteimg.com/novel-pic/df87b77f2c323dd5f122ac673ece9be8~tplv-shrink:640:0.image"
+      "noteZh": "红果官方新剧榜 12/7：4277 万热度（不是播放量）。抖音首发与片源待核。",
+      "noteEn": "Hongguo's official Dec 7 chart: 42.77M heat points (not views). Douyin premiere and full cut unverified.",
+      "cover": "https://p3-novel.byteimg.com/novel-pic/df87b77f2c323dd5f122ac673ece9be8~tplv-shrink:640:0.image",
+      "metricsEvidence": {
+        "source": "Hongguo's official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama?page=4",
+        "observedDate": "2026-12-07",
+        "heat": 42770000
+      },
+      "coverSource": "https://p3-novel.byteimg.com/novel-pic/df87b77f2c323dd5f122ac673ece9be8~tplv-shrink:640:0.image"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -84,9 +138,16 @@
       "titleZh": "《我妹天生自带BGM》",
       "titleEn": "My Sister Comes with Her Own Soundtrack",
       "url": "https://hongguoduanju.com/detail?series_id=7714621013073349657",
-      "noteZh": "12 月 7 日红果 AI 新剧榜；抖音首发及片源待核。",
-      "noteEn": "Hongguo's Dec 7 new AI drama chart; Douyin premiere and video pending.",
-      "cover": "https://p6-novel.byteimg.com/novel-pic/6a7ee0ac040d5fb78190d78707ea2062~tplv-shrink:640:0.image"
+      "noteZh": "红果官方新剧榜 12/7：4178 万热度（不是播放量）。抖音首发与片源待核。",
+      "noteEn": "Hongguo's official Dec 7 chart: 41.78M heat points (not views). Douyin premiere and full cut unverified.",
+      "cover": "https://p6-novel.byteimg.com/novel-pic/6a7ee0ac040d5fb78190d78707ea2062~tplv-shrink:640:0.image",
+      "metricsEvidence": {
+        "source": "Hongguo's official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama?page=4",
+        "observedDate": "2026-12-07",
+        "heat": 41780000
+      },
+      "coverSource": "https://p6-novel.byteimg.com/novel-pic/6a7ee0ac040d5fb78190d78707ea2062~tplv-shrink:640:0.image"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -94,9 +155,16 @@
       "titleZh": "《看得见的人》",
       "titleEn": "The One Who Can See",
       "url": "https://hongguoduanju.com/detail?series_id=7712415001981488190",
-      "noteZh": "12 月 7 日红果 AI 新剧榜；抖音首发及片源待核。",
-      "noteEn": "Hongguo's Dec 7 new AI drama chart; Douyin premiere and video pending.",
-      "cover": "https://p3-novel.byteimg.com/novel-pic/429c994804af168d5217e8011e2ca797~tplv-shrink:640:0.image"
+      "noteZh": "红果官方新剧榜 12/7：4165 万热度（不是播放量）。抖音首发与片源待核。",
+      "noteEn": "Hongguo's official Dec 7 chart: 41.65M heat points (not views). Douyin premiere and full cut unverified.",
+      "cover": "https://p3-novel.byteimg.com/novel-pic/429c994804af168d5217e8011e2ca797~tplv-shrink:640:0.image",
+      "metricsEvidence": {
+        "source": "Hongguo's official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama?page=4",
+        "observedDate": "2026-12-07",
+        "heat": 41650000
+      },
+      "coverSource": "https://p3-novel.byteimg.com/novel-pic/429c994804af168d5217e8011e2ca797~tplv-shrink:640:0.image"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -104,9 +172,16 @@
       "titleZh": "《十二点后的新身份》",
       "titleEn": "A New Identity After Midnight",
       "url": "https://hongguoduanju.com/detail?series_id=7711295439835761689",
-      "noteZh": "12 月 7 日红果 AI 新剧榜；抖音首发及片源待核。",
-      "noteEn": "Hongguo's Dec 7 new AI drama chart; Douyin premiere and video pending.",
-      "cover": "https://p6-novel.byteimg.com/novel-pic/509814c1b96b4187e568f60b082c88b2~tplv-shrink:640:0.image"
+      "noteZh": "红果官方新剧榜 12/7：3958 万热度（不是播放量）。抖音首发与片源待核。",
+      "noteEn": "Hongguo's official Dec 7 chart: 39.58M heat points (not views). Douyin premiere and full cut unverified.",
+      "cover": "https://p6-novel.byteimg.com/novel-pic/509814c1b96b4187e568f60b082c88b2~tplv-shrink:640:0.image",
+      "metricsEvidence": {
+        "source": "Hongguo's official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama?page=5",
+        "observedDate": "2026-12-07",
+        "heat": 39580000
+      },
+      "coverSource": "https://p6-novel.byteimg.com/novel-pic/509814c1b96b4187e568f60b082c88b2~tplv-shrink:640:0.image"
     }
   ],
   "tiktok": [
@@ -114,28 +189,61 @@
       "titleZh": "@angry.meal｜水果剧情短片",
       "titleEn": "@angry.meal | Fruit drama",
       "url": "https://www.tiktok.com/@angry.meal/video/7714740439357656334",
-      "noteZh": "有原帖；未完成正片复核。",
-      "noteEn": "Original post located; full-film review pending.",
+      "noteZh": "TikTok 原帖 12/7：1,100,000 播放 · 63,900 赞 · 283 评论 · 1,210 分享。正片仍待复核。",
+      "noteEn": "TikTok original, Dec 7: 1,100,000 views · 63,900 likes · 283 comments · 1,210 shares. Full film pending review.",
       "seenAt": "2026-12-07T10:28:19Z",
-      "validUntil": "2026-12-10T16:00:00Z"
+      "validUntil": "2026-12-10T16:00:00Z",
+      "metricsEvidence": {
+        "source": "TikTok original post",
+        "url": "https://www.tiktok.com/@angry.meal/video/7714740439357656334",
+        "observedDate": "2026-12-07",
+        "views": 1100000,
+        "likes": 63900,
+        "comments": 283,
+        "shares": 1210
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/093b6b58310fd242.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/093b6b58310fd242.jpg"
     },
     {
       "titleZh": "@frostfactory.ai｜水果剧情短片",
       "titleEn": "@frostfactory.ai | Fruit drama",
       "url": "https://www.tiktok.com/@frostfactory.ai/video/7714029434906463510",
-      "noteZh": "有原帖；未完成正片复核。",
-      "noteEn": "Original post located; full-film review pending.",
+      "noteZh": "TikTok 原帖 12/7：1,900,000 播放 · 171,600 赞 · 623 评论 · 5,059 分享。正片仍待复核。",
+      "noteEn": "TikTok original, Dec 7: 1,900,000 views · 171,600 likes · 623 comments · 5,059 shares. Full film pending review.",
       "seenAt": "2026-12-07T10:28:19Z",
-      "validUntil": "2026-12-10T16:00:00Z"
+      "validUntil": "2026-12-10T16:00:00Z",
+      "metricsEvidence": {
+        "source": "TikTok original post",
+        "url": "https://www.tiktok.com/@frostfactory.ai/video/7714029434906463510",
+        "observedDate": "2026-12-07",
+        "views": 1900000,
+        "likes": 171600,
+        "comments": 623,
+        "shares": 5059
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-02/8fb72ac12a8549e6.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-02/8fb72ac12a8549e6.jpg"
     },
     {
       "titleZh": "@fruits_novels0｜水果剧情短片",
       "titleEn": "@fruits_novels0 | Fruit drama",
       "url": "https://www.tiktok.com/@fruits_novels0/video/7714525954508410126",
-      "noteZh": "有原帖；未完成正片复核。",
-      "noteEn": "Original post located; full-film review pending.",
+      "noteZh": "TikTok 原帖 12/7：1,200,000 播放 · 99,000 赞 · 384 评论 · 1,198 分享。正片仍待复核。",
+      "noteEn": "TikTok original, Dec 7: 1,200,000 views · 99,000 likes · 384 comments · 1,198 shares. Full film pending review.",
       "seenAt": "2026-12-07T10:28:19Z",
-      "validUntil": "2026-12-10T16:00:00Z"
+      "validUntil": "2026-12-10T16:00:00Z",
+      "metricsEvidence": {
+        "source": "TikTok original post",
+        "url": "https://www.tiktok.com/@fruits_novels0/video/7714525954508410126",
+        "observedDate": "2026-12-07",
+        "views": 1200000,
+        "likes": 99000,
+        "comments": 384,
+        "shares": 1198
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/93d5a056987f9696.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/93d5a056987f9696.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -143,8 +251,16 @@
       "titleZh": "@ddailydoze｜水果剧情动画",
       "titleEn": "@ddailydoze | Fruit drama",
       "url": "https://www.tiktok.com/@ddailydoze/video/7715472938119466270",
-      "noteZh": "已定位单条作品；原始标题、数据与全片待核。",
-      "noteEn": "Source post found; title, metrics and full cut pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 39.7  万 播放。已定位单条作品；原始标题、数据与全片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 397,000 views. Source post found; title, metrics and full cut pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "views": 397000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/b73df4d5f96f23c6.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/b73df4d5f96f23c6.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -152,8 +268,16 @@
       "titleZh": "@tahiraitoons｜Sheru 的哥哥（第 1 集）",
       "titleEn": "Tahir AI Toons | Sheru's Big Brother, Part 1",
       "url": "https://www.tiktok.com/@tahiraitoons/video/7712378347333963021",
-      "noteZh": "AI 动画连载第 1 集；原帖数据和正片待核。",
-      "noteEn": "AI animated serial, episode one; native stats and full episode pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 881.7  万 播放。AI 动画连载第 1 集；原帖数据和正片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 8,817,000 views. AI animated serial, episode one; native stats and full episode pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "views": 8817000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-02/e7a1ab8599ce33fd.jpg",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-02/e7a1ab8599ce33fd.jpg"
     }
   ],
   "xhs": [
@@ -161,10 +285,16 @@
       "titleZh": "野渡｜第一人称《狮驼岭》",
       "titleEn": "Yedu | Lion Camel Ridge, first person",
       "url": "https://www.xiaohongshu.com/explore/6b0ac799000000001b01ffa9",
-      "noteZh": "已定位作品；原帖日期和点赞未核实。",
-      "noteEn": "Work located; native posting date and likes are unverified.",
+      "noteZh": "第三方快照 12/05（Gary AI 情报站）：约 1.8  万 赞。已定位作品；原帖日期和点赞未核实。",
+      "noteEn": "Third-party snapshot, Dec 5 (Gary's AI Video Radar): about 18,000 likes. Work located; native posting date and likes are unverified.",
       "seenAt": "2026-12-07T10:28:19Z",
-      "validUntil": "2026-12-10T16:00:00Z"
+      "validUntil": "2026-12-10T16:00:00Z",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-05/",
+        "observedDate": "2026-12-05",
+        "likes": 18000
+      }
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -172,8 +302,16 @@
       "titleZh": "《紫罗兰之色》第一集",
       "titleEn": "Violet, Episode 1",
       "url": "https://www.xiaohongshu.com/explore/6b12bd77000000000d031999",
-      "noteZh": "连载第 1 集；原帖日期、点赞与正片待核。",
-      "noteEn": "Serial, episode one; native date, likes, and full episode pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 2.3  万 赞。连载第 1 集；原帖日期、点赞与正片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 23,000 likes. Serial, episode one; native date, likes, and full episode pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "likes": 23000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/997693803a9953ed.webp",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/997693803a9953ed.webp"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -181,8 +319,16 @@
       "titleZh": "《紫罗兰之色》第三集",
       "titleEn": "Violet, Episode 3",
       "url": "https://www.xiaohongshu.com/explore/6b141751000000002503849e",
-      "noteZh": "连载第 3 集；原帖日期、点赞与正片待核。",
-      "noteEn": "Serial, episode three; native date, likes, and full episode pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 1.7  万 赞。连载第 3 集；原帖日期、点赞与正片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 17,000 likes. Serial, episode three; native date, likes, and full episode pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "likes": 17000
+      },
+      "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/7559aff8f7e3395c.webp",
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-07/7559aff8f7e3395c.webp"
     }
   ],
   "bilibili": [
@@ -193,8 +339,15 @@
       "titleEn": "Sun Wukong: Eating the Buddha",
       "url": "https://www.bilibili.com/video/BV1ew19z6Evg",
       "cover": "https://i0.hdslb.com/bfs/archive/07b8ae61cecc6ed2561655fe717b50d43d7c473e.jpg",
-      "noteZh": "已定位 B 站作品与封面；原帖播放量及正片待核。",
-      "noteEn": "Bilibili post and cover located; native views and full film not verified."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 514.5  万 播放。已定位 B 站作品与封面；原帖播放量及正片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 5,145,000 views. Bilibili post and cover located; native views and full film not verified.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "views": 5145000
+      },
+      "coverSource": "https://i0.hdslb.com/bfs/archive/07b8ae61cecc6ed2561655fe717b50d43d7c473e.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -202,9 +355,16 @@
       "titleZh": "带着 2026 年的 AI 穿越回 2008，它能帮我抓到凶手吗",
       "titleEn": "Can AI from 2026 solve a murder in 2008?",
       "url": "https://www.bilibili.com/video/BV1hMkWzVEXW",
-      "noteZh": "科幻悬疑短片线索；原帖数据和全片待核。",
-      "noteEn": "Sci-fi mystery lead; native metrics and full film pending.",
-      "cover": "https://i0.hdslb.com/bfs/archive/f8b71be38a93c60d45d1c89e082f2db5e5997311.jpg"
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 248.8  万 播放。科幻悬疑短片线索；原帖数据和全片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 2,488,000 views. Sci-fi mystery lead; native metrics and full film pending.",
+      "cover": "https://i0.hdslb.com/bfs/archive/f8b71be38a93c60d45d1c89e082f2db5e5997311.jpg",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "views": 2488000
+      },
+      "coverSource": "https://i0.hdslb.com/bfs/archive/f8b71be38a93c60d45d1c89e082f2db5e5997311.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -212,8 +372,16 @@
       "titleZh": "《来生缘》中式志怪故事",
       "titleEn": "Fate in the Next Life",
       "url": "https://www.bilibili.com/video/BV13q1izXEA1",
-      "noteZh": "中式志怪短剧线索；原帖日期、数据和正片待核。",
-      "noteEn": "Chinese supernatural drama lead; date, native stats and full cut pending."
+      "noteZh": "第三方快照 12/05（Gary AI 情报站）：约 88.9  万 播放。中式志怪短剧线索；原帖日期、数据和正片待核。",
+      "noteEn": "Third-party snapshot, Dec 5 (Gary's AI Video Radar): about 889,000 views. Chinese supernatural drama lead; date, native stats and full cut pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-05/",
+        "observedDate": "2026-12-05",
+        "views": 889000
+      },
+      "cover": "https://i2.hdslb.com/bfs/archive/be70f0aa12eb874bc3bd3a8aa574231206c105fd.jpg",
+      "coverSource": "https://i2.hdslb.com/bfs/archive/be70f0aa12eb874bc3bd3a8aa574231206c105fd.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -221,8 +389,16 @@
       "titleZh": "《非凡之爱，但是末日世界》",
       "titleEn": "No Ordinary Love, but at the End of the World",
       "url": "https://www.bilibili.com/video/BV1Hgk1zHEgx",
-      "noteZh": "二创；原帖有作品线索，尚未完整复核。",
-      "noteEn": "Fan remix; source located, full review pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 319  万 播放。二创；原帖有作品线索，尚未完整复核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 3,190,000 views. Fan remix; source located, full review pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "views": 3190000
+      },
+      "cover": "https://i2.hdslb.com/bfs/archive/6ce39aabd972496dad518887bdc33a1aad480ea4.jpg",
+      "coverSource": "https://i2.hdslb.com/bfs/archive/6ce39aabd972496dad518887bdc33a1aad480ea4.jpg"
     },
     {
       "seenAt": "2026-12-07T16:54:00Z",
@@ -230,8 +406,16 @@
       "titleZh": "第一人称：一出生就有超能力是什么体验？",
       "titleEn": "First person: Born with Superpowers",
       "url": "https://www.bilibili.com/video/BV18e1RzqEKy",
-      "noteZh": "AI 全民制作人投稿线索；原帖指标和正片待核。",
-      "noteEn": "AI creator contest entry lead; native metrics and full cut pending."
+      "noteZh": "第三方快照 12/07（Gary AI 情报站）：约 106.8  万 播放。AI 全民制作人投稿线索；原帖指标和正片待核。",
+      "noteEn": "Third-party snapshot, Dec 7 (Gary's AI Video Radar): about 1,068,000 views. AI creator contest entry lead; native metrics and full cut pending.",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary's AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-07/",
+        "observedDate": "2026-12-07",
+        "views": 1068000
+      },
+      "cover": "https://i2.hdslb.com/bfs/archive/d0fbc1c9c792c0bc4337d3c3d0aafdfcf3680bc8.jpg",
+      "coverSource": "https://i2.hdslb.com/bfs/archive/d0fbc1c9c792c0bc4337d3c3d0aafdfcf3680bc8.jpg"
     }
   ]
 }
