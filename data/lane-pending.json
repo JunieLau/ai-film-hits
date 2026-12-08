@@ -1,6 +1,18 @@
 {
   "x": [
     {
+      "id": "2128920465670549914",
+      "url": "https://x.com/lindohabie/status/2128920465670549914",
+      "titleZh": "Lindo Habie｜《Hands Are Funny Little Things》",
+      "titleEn": "Lindo Habie | Hands Are Funny Little Things",
+      "noteZh": "导演发布的作品消息；点击 X 原帖。作品首映日期、X 实时计数与全片待核。 X 原帖为北京时间 12/05，非作品首映。",
+      "noteEn": "Work shared by its filmmaker; open the original X post. Premiere date, live counts and full playback pending. X post Dec 5 (China time); not a premiere date. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://teapawt.net/lindohabie/status/2128920465670549914",
+      "publishedAt": "2026-12-04T18:32:00Z"
+    },
+    {
       "titleZh": "Horror Skunx｜圣诞恐怖短片",
       "titleEn": "Horror Skunx | Christmas horror short",
       "url": "https://x.com/Horror_Skunx/status/2128974961679511863",
@@ -11,6 +23,53 @@
     }
   ],
   "douyin": [
+    {
+      "id": "7716283978579283250",
+      "url": "https://www.douyin.com/video/7716283978579283250",
+      "titleZh": "她在雪中迷路了",
+      "titleEn": "She Got Lost in the Snow",
+      "noteZh": "定位到抖音作品；原帖数字、封面和正片待核。 首发 12/07。",
+      "noteEn": "A specific Douyin post was identified; native metrics, cover and full video pending. Posted 12/07 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.douyin.com/video/7716283978579283250",
+      "publishedAt": "2026-12-07T04:31:00+08:00"
+    },
+    {
+      "id": "7715327807509200576",
+      "url": "https://www.douyin.com/video/7715327807509200576",
+      "titleZh": "踏浪登岸，自有锋芒",
+      "titleEn": "Coming Ashore Through the Waves",
+      "noteZh": "定位到抖音作品；原帖数字、封面和正片待核。 近七天补入 · 首发 12/04。",
+      "noteEn": "A specific Douyin post was identified; native metrics, cover and full video pending. Seven-day backfill. Posted 12/04 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.douyin.com/video/7715327807509200576",
+      "publishedAt": "2026-12-04T14:12:00+08:00"
+    },
+    {
+      "id": "7715620264118332132",
+      "url": "https://www.douyin.com/video/7715620264118332132",
+      "titleZh": "粮票时代的故事",
+      "titleEn": "A Story from the Food Coupon Era",
+      "noteZh": "定位到抖音作品；原帖数字、封面和正片待核。 近七天补入 · 首发 12/05。",
+      "noteEn": "A specific Douyin post was identified; native metrics, cover and full video pending. Seven-day backfill. Posted 12/05 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.douyin.com/video/7715620264118332132",
+      "publishedAt": "2026-12-05T09:07:00+08:00"
+    },
+    {
+      "id": "7716155539155188598",
+      "url": "https://www.douyin.com/video/7716155539155188598",
+      "titleZh": "Asun 剧场｜《大明坎下城》",
+      "titleEn": "Asun Theater | The Ming Story of Kanxia",
+      "noteZh": "定位到抖音作品；原帖数字、封面和正片待核。 原始发布日期待核。",
+      "noteEn": "A specific Douyin post was identified; native metrics, cover and full video pending. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.douyin.com/video/7716155539155188598"
+    },
     {
       "seenAt": "2026-12-07T16:48:00Z",
       "validUntil": "2026-12-10T16:00:00Z",
@@ -99,6 +158,101 @@
   ],
   "douyin_series": [
     {
+      "id": "7712747464637287448",
+      "url": "https://hongguoduanju.com/detail?series_id=7712747464637287448",
+      "titleZh": "七零：西水有佳彦第三季",
+      "titleEn": "Jia Yan, Season 3",
+      "noteZh": "红果 AI 新剧榜 12/08：6721 万热度（非抖音播放）。年代亲情续季；榜单对应的是这一季，非系列总数据。 原始发布日期待核。",
+      "noteEn": "Hongguo new AI drama chart, Dec 8: 67,210,000 heat, not Douyin views. Period family drama, Season 3; figures are for this listing. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+      "metricsEvidence": {
+        "source": "Hongguo official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama",
+        "observedDate": "2026-12-08",
+        "heat": 67210000
+      },
+      "coverSource": "https://p3-novel.byteimg.com/novel-pic/babd33169d51a90a9411beb9b5276ee8~tplv-shrink:640:0.image",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7712747464637287448.jpg"
+    },
+    {
+      "id": "7711953701363010622",
+      "url": "https://hongguoduanju.com/detail?series_id=7711953701363010622",
+      "titleZh": "荣耀归来，这个保镖不好惹第四季",
+      "titleEn": "The Bodyguard Returns, Season 4",
+      "noteZh": "红果 AI 新剧榜 12/08：6368 万热度（非抖音播放）。都市故事续季；红果首集入口可见，尚未完整审片。 原始发布日期待核。",
+      "noteEn": "Hongguo new AI drama chart, Dec 8: 63,680,000 heat, not Douyin views. Urban serial, Season 4; episode listing checked, full review pending. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+      "metricsEvidence": {
+        "source": "Hongguo official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama",
+        "observedDate": "2026-12-08",
+        "heat": 63680000
+      },
+      "coverSource": "https://p6-novel.byteimg.com/novel-pic/7fcd9026622576744f9cb05661cdacb7~tplv-shrink:640:0.image",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7711953701363010622.jpg"
+    },
+    {
+      "id": "7714901876327599128",
+      "url": "https://hongguoduanju.com/detail?series_id=7714901876327599128",
+      "titleZh": "七零漂亮小媳妇不追了",
+      "titleEn": "The Seventies Bride Stops Chasing",
+      "noteZh": "红果 AI 新剧榜 12/08：4791 万热度（非抖音播放）。年代故事；红果剧页和对应海报已定位。 原始发布日期待核。",
+      "noteEn": "Hongguo new AI drama chart, Dec 8: 47,910,000 heat, not Douyin views. Period drama; Hongguo listing and matching poster found. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+      "metricsEvidence": {
+        "source": "Hongguo official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama",
+        "observedDate": "2026-12-08",
+        "heat": 47910000
+      },
+      "coverSource": "https://p6-novel.byteimg.com/novel-pic/b48f37ec8ccff503cce6db448d43fb87~tplv-shrink:640:0.image",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7714901876327599128.jpg"
+    },
+    {
+      "id": "7712783534783482905",
+      "url": "https://hongguoduanju.com/detail?series_id=7712783534783482905",
+      "titleZh": "没有免费的下午茶",
+      "titleEn": "No Free Afternoon Tea",
+      "noteZh": "红果 AI 新剧榜 12/08：4552 万热度（非抖音播放）。通过红果新剧榜发现；首集完整看片待核。 原始发布日期待核。",
+      "noteEn": "Hongguo new AI drama chart, Dec 8: 45,520,000 heat, not Douyin views. Discovered on the Hongguo new-drama chart; full episode review pending. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama?page=2",
+      "metricsEvidence": {
+        "source": "Hongguo official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama?page=2",
+        "observedDate": "2026-12-08",
+        "heat": 45520000
+      },
+      "coverSource": "https://p6-novel.byteimg.com/novel-pic/6f596fd221d2c78ec68f843075c5856d~tplv-shrink:640:0.image",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7712783534783482905.jpg"
+    },
+    {
+      "id": "7713828843819109400",
+      "url": "https://hongguoduanju.com/detail?series_id=7713828843819109400",
+      "titleZh": "一席家宴，半盏锋芒",
+      "titleEn": "A Family Banquet, a Hidden Edge",
+      "noteZh": "红果 AI 新剧榜 12/08：4299 万热度（非抖音播放）。家宴题材；抖音对应页面尚未确认。 原始发布日期待核。",
+      "noteEn": "Hongguo new AI drama chart, Dec 8: 42,990,000 heat, not Douyin views. Family banquet premise; corresponding Douyin post unverified. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+      "metricsEvidence": {
+        "source": "Hongguo official new AI drama chart",
+        "url": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+        "observedDate": "2026-12-08",
+        "heat": 42990000
+      },
+      "coverSource": "https://p3-novel.byteimg.com/novel-pic/f2dcad4f9f10e6b38e7df8dbbb4be731~tplv-shrink:640:0.image",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7713828843819109400.jpg"
+    },
+    {
       "titleZh": "《满满小红娘》",
       "titleEn": "Manman the Little Matchmaker",
       "url": "https://hongguoduanju.com/detail?series_id=7714166009917099033",
@@ -185,6 +339,44 @@
     }
   ],
   "tiktok": [
+    {
+      "id": "7716135481347509535",
+      "url": "https://www.tiktok.com/@ai.english.hub/video/7716135481347509535",
+      "titleZh": "草莓角色短剧片段",
+      "titleEn": "Strawberry character episode",
+      "noteZh": "第三方快照 12/08（Gary）：约 89.7 万播放，原帖计数、首发及全片待核。 原始发布日期待核。",
+      "noteEn": "Gary third-party snapshot, Dec 8: about 897,000 views. Native counts, first date and full review pending. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-08/",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-08/",
+        "observedDate": "2026-12-08",
+        "views": 897000
+      },
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-08/c5aebbea66e67af7.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7716135481347509535.jpg"
+    },
+    {
+      "id": "7716003155695242526",
+      "url": "https://www.tiktok.com/@ai.english.hub/video/7716003155695242526",
+      "titleZh": "草莓和小驴短篇",
+      "titleEn": "Strawberry and Donkey short",
+      "noteZh": "第三方快照 12/08（Gary）：约 64.7 万播放，原帖计数、首发及全片待核。 原始发布日期待核。",
+      "noteEn": "Gary third-party snapshot, Dec 8: about 647,000 views. Native counts, first date and full review pending. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-08/",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-08/",
+        "observedDate": "2026-12-08",
+        "views": 647000
+      },
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-08/881582141bac1c5c.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7716003155695242526.jpg"
+    },
     {
       "titleZh": "@angry.meal｜水果剧情短片",
       "titleEn": "@angry.meal | Fruit drama",
@@ -333,6 +525,93 @@
   ],
   "bilibili": [
     {
+      "id": "BV1EoCMzEECX",
+      "url": "https://www.bilibili.com/video/BV1EoCMzEECX/",
+      "titleZh": "静候嘉音｜一条禁令如何变成圣代的发明故事",
+      "titleEn": "How a Ban Became a Sundae Origin Story",
+      "noteZh": "原帖 708,395 播放、2,054 赞、33 评论（12/08）。片中把一条限制当作因果反转的起点；不是史实核验。 完整看片待复核。 首发 12/06。",
+      "noteEn": "Native Dec 8: 708,395 views, 2,054 likes, 33 comments. An origin-story short structured around a constraint; not a verified history lesson. Full review pending. Posted 12/06 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-06T09:40:13Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.bilibili.com/video/BV1EoCMzEECX/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 708395,
+        "likes": 2054,
+        "comments": 33,
+        "shares": 8
+      },
+      "coverSource": "https://i2.hdslb.com/bfs/archive/f0012b2fd540ec84bf97aa60e38f2b94b7422385.jpg"
+    },
+    {
+      "id": "BV1bWCwz2ENy",
+      "url": "https://www.bilibili.com/video/BV1bWCwz2ENy/",
+      "titleZh": "空气Tair｜《人民的 40K：奸奇篇》",
+      "titleEn": "The People’s 40K: Tzeentch",
+      "noteZh": "原帖 1,242,916 播放、67,949 赞、1,965 评论（12/08）。同人再创作，适合观察原设定如何改写成本地表达。 完整看片待复核。 首发 12/06。",
+      "noteEn": "Native Dec 8: 1,242,916 views, 67,949 likes, 1,965 comments. Fan reinterpretation of a science-fiction setting. Full review pending. Posted 12/06 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-06T03:30:00Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.bilibili.com/video/BV1bWCwz2ENy/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 1242916,
+        "likes": 67949,
+        "comments": 1965,
+        "shares": 3694
+      },
+      "coverSource": "https://i2.hdslb.com/bfs/archive/32c1cae4d1991ba748b02d7fd65bfb584f103516.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-BV1bWCwz2ENy.jpg"
+    },
+    {
+      "id": "BV1tRkyzaEgi",
+      "url": "https://www.bilibili.com/video/BV1tRkyzaEgi/",
+      "titleZh": "伊洛Zero｜非凡之爱，但是人人都献出一点爱",
+      "titleEn": "Extraordinary Love: Everyone Gives a Little",
+      "noteZh": "原帖 4,305,225 播放、299,134 赞、3,030 评论（12/08）。音乐二创；可留意画面变化与重复段落之间的关系。 完整看片待复核。 近七天补入 · 首发 12/04。",
+      "noteEn": "Native Dec 8: 4,305,225 views, 299,134 likes, 3,030 comments. A musical remix with recurring visual beats. Full review pending. Seven-day backfill. Posted 12/04 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-04T02:35:00Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.bilibili.com/video/BV1tRkyzaEgi/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 4305225,
+        "likes": 299134,
+        "comments": 3030,
+        "shares": 2529
+      },
+      "coverSource": "https://i2.hdslb.com/bfs/archive/26ac38fdea15b7d1686df3e6bc03eb571971177a.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-BV1tRkyzaEgi.jpg"
+    },
+    {
+      "id": "BV1DhkpzBEo3",
+      "url": "https://www.bilibili.com/video/BV1DhkpzBEo3/",
+      "titleZh": "古卷奇谈｜鸡肉卷的故事",
+      "titleEn": "The Story of the Chicken Wrap",
+      "noteZh": "原帖 515,326 播放、17,067 赞、128 评论（12/08）。用材料、价格和改良前后对照搭叙事；不把戏剧化内容当真实史料。 完整看片待复核。 近七天补入 · 首发 12/04。",
+      "noteEn": "Native Dec 8: 515,326 views, 17,067 likes, 128 comments. A dramatized origin story built around ingredients and price contrasts. Full review pending. Seven-day backfill. Posted 12/04 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-04T08:38:33Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.bilibili.com/video/BV1DhkpzBEo3/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 515326,
+        "likes": 17067,
+        "comments": 128,
+        "shares": 74
+      },
+      "coverSource": "https://i2.hdslb.com/bfs/archive/d34aa827e1a8be68b45de22c2f15e2291775db75.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-BV1DhkpzBEo3.jpg"
+    },
+    {
       "seenAt": "2026-12-07T16:48:00Z",
       "validUntil": "2026-12-10T16:00:00Z",
       "titleZh": "《孙悟空之食佛》",
@@ -416,6 +695,424 @@
       },
       "cover": "https://junielau.com/ai-film-hits/data/pending-covers/bilibili-BV18e1RzqEKy.jpg",
       "coverSource": "https://i2.hdslb.com/bfs/archive/d0fbc1c9c792c0bc4337d3c3d0aafdfcf3680bc8.jpg"
+    }
+  ],
+  "instagram": [
+    {
+      "id": "DgnDYvFIAq9",
+      "url": "https://www.instagram.com/reel/DgnDYvFIAq9/",
+      "titleZh": "Dreamfall｜《The New Girl》第二集",
+      "titleEn": "Dreamfall | The New Girl, Ep. 2",
+      "noteZh": "原帖 69,304 赞、590,164 播放（12/08）。连续剧段落，观察旧角色与新人物的关系怎么推进。全片与分享数未核。 首发 12/06。",
+      "noteEn": "Instagram snapshot Dec 8: 69,304 likes, 590,164 views. An episodic story about changing character dynamics. Full review and shares pending. Posted 12/06 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-06T14:21:46Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.instagram.com/reel/DgnDYvFIAq9/embed/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "likes": 69304,
+        "views": 590164
+      },
+      "coverSource": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/944439665_17960206476344175_2333450781510710285_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA0NjIxNzY4NDE3NDUwNjY4NTE3OTYwMjA2NDczMzQ0MTc1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=acq5XmYTW0EQ7kNvwGDc-zU&_nc_oc=AdpXaiYpPdJieMWXHXb5q1Mn0WpNoE44VvVMdIuxtxedCuBt_yvTmD_aHz25XAgMCTGIDoEsnh2CM27MEVdZWOl9&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=sIsouK_L8tBofpIjEo4H2A&_nc_ss=7f70f&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQWESQp06vAB39HV7SVQsx2IFx7f-Zi2hi3zbkUdz21rzA&oe=6B1C6283",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-DgnDYvFIAq9.jpg"
+    },
+    {
+      "id": "Dgh6jZEIE6a",
+      "url": "https://www.instagram.com/reel/Dgh6jZEIE6a/",
+      "titleZh": "Dreamfall｜《Across the Street》第二季第二段",
+      "titleEn": "Dreamfall | Across the Street, S2 Part 2",
+      "noteZh": "原帖 16,674 赞、520,667 播放（12/08）。连载段落，适合对照同一空间怎样承载关系变化。全片与分享数未核。 近七天补入 · 首发 12/04。",
+      "noteEn": "Instagram snapshot Dec 8: 16,674 likes, 520,667 views. An episodic reference for staging relationships in a recurring location. Full review and shares pending. Seven-day backfill. Posted 12/04 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-04T14:28:25Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.instagram.com/reel/Dgh6jZEIE6a/embed/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "likes": 16674,
+        "views": 520667
+      },
+      "coverSource": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943731109_17959968108344175_5967734973407657115_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDc3MTQ1OTE0NzUxNzU5NDE3OTU5OTY4MTA1MzQ0MTc1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=tmBqoB92lWEQ7kNvwHxAjOf&_nc_oc=AdqJnhC_6VMTw9rsNlIFTrY6re_T48SWPpJ1UI0kuLew_vYffivizPB8ArX0DYjG5RNxd30PrNbux8Vy1sLAuz4y&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=sIsouK_L8tBofpIjEo4H2A&_nc_ss=7f70f&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQVJze9HJSwdiLrTz5_L4eh3j0hcEpna3cEdW1hxBKdvvw&oe=6B1C6396",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-Dgh6jZEIE6a.jpg"
+    },
+    {
+      "id": "DgnIEkYRsT0",
+      "url": "https://www.instagram.com/reel/DgnIEkYRsT0/",
+      "titleZh": "Julien AI Art｜《The Iron Monk》",
+      "titleEn": "Julien AI Art | The Iron Monk",
+      "noteZh": "原帖 3,097 赞、28,605 播放（12/08）。以角色轮廓与水域环境构成的奇幻段落。全片与分享数未核。 首发 12/06。",
+      "noteEn": "Instagram snapshot Dec 8: 3,097 likes, 28,605 views. A fantasy scene framed around a character silhouette and water. Full review and shares pending. Posted 12/06 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-06T15:04:00Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.instagram.com/reel/DgnIEkYRsT0/embed/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "likes": 3097,
+        "views": 28605
+      },
+      "coverSource": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/945399730_18069999218796978_2120515430895314247_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjIzODI4ODUyNzY3MjU2NDE4MDY5OTk5MjEyNzk2OTc4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=zwdIcaxief4Q7kNvwEvlVB4&_nc_oc=AdrrFX-WLCAWZVZOTMO_rJifF7ouox3VT0kQjdUMwuikgHHvFxtGLfpq-dkEvBTUNg4GiKmyJ3x22uc301-oIu-a&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=JpYaasYhLjnqkR2zwVL_og&_nc_ss=7f70f&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQXM-GaDPgQYyv9GXauVrwM8aBPpy2BOeco7klyRtST6LQ&oe=6B1C3765",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-DgnIEkYRsT0.jpg"
+    },
+    {
+      "id": "DgowiXINQSk",
+      "url": "https://www.instagram.com/reel/DgowiXINQSk/",
+      "titleZh": "AI Art MY｜冬天里没有礼物",
+      "titleEn": "AI Art MY | He Had Nothing to Give Her This Winter",
+      "noteZh": "原帖 2,017 赞、15,084 播放（12/08）。用一个冬日情境做情绪短叙事，体量小而明确。全片与分享数未核。 首发 12/07。",
+      "noteEn": "Instagram snapshot Dec 8: 2,017 likes, 15,084 views. A small winter story built around one emotional situation. Full review and shares pending. Posted 12/07 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-07T06:14:30Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.instagram.com/reel/DgowiXINQSk/embed/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "likes": 2017,
+        "views": 15084
+      },
+      "coverSource": "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/940948607_1344391337772754_3819313962872418870_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjY5NzczMjcyMDg4Njk0ODI5NDcyNzkxMDU2Mjg0Njg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=jQbaZRuyOmIQ7kNvwGaOO81&_nc_oc=Adowar-gb2ArFe6SMJVVnqMlJACNkBmLCZYqBxdpGQzMvMuI10G6FhH5AmKyX76FhXkRHWCW1tz0PSTHSfaClr2j&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=wFpM9dIS5nLDriOxw8AaVw&_nc_ss=7f70f&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQW4FHjbVE08TKe4vBIJAc3xQ0jaO-2xKGZNdgzFhqBKpg&oe=6B1C336F",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-DgowiXINQSk.jpg"
+    },
+    {
+      "id": "Dgmp2LYRDhT",
+      "url": "https://www.instagram.com/reel/Dgmp2LYRDhT/",
+      "titleZh": "The AI Creator Community｜哥哥给妹妹的圣诞故事",
+      "titleEn": "The AI Creator Community | A Brother’s Christmas Story",
+      "noteZh": "原帖 3,102 赞、18,872 播放（12/08）。以兄妹关系做节日钩子，值得留意开场如何交代人物动机。全片与分享数未核。 首发 12/06。",
+      "noteEn": "Instagram snapshot Dec 8: 3,102 likes, 18,872 views. A holiday story that uses a sibling bond as its hook. Full review and shares pending. Posted 12/06 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "publishedAt": "2026-12-06T10:41:36Z",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.instagram.com/reel/Dgmp2LYRDhT/embed/",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "likes": 3102,
+        "views": 18872
+      },
+      "coverSource": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/943568092_18141945478682533_2579393605667442392_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjEwNTM1ODIxNTk1MjQ2NzE4MTQxOTQ1NDc1NjgyNTMz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuYiJ9&_nc_ohc=KI6txsESmRgQ7kNvwFivqeP&_nc_oc=Adr51iVCmNbOeD35ImyMp8-vQtszX8SZcid70tsT4SAXfRlPUCdAYd3hmxTq8OfIKjGvAsadnFV3HrTRsPHcPP6V&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=vC_A1gzqFHvOVzdceObGaA&_nc_ss=7f70f&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQVn3rd14sQvqAJWsfluRTqIEBUMk4UbevDVIx0pqbu3Bw&oe=6B1C5947",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-Dgmp2LYRDhT.jpg"
+    }
+  ],
+  "youtube": [
+    {
+      "id": "Ooffg6S_DkI",
+      "url": "https://youtu.be/Ooffg6S_DkI",
+      "titleZh": "Kelly Boesch｜圣诞驯鹿的故事",
+      "titleEn": "Kelly Boesch | A Reindeer Christmas Story",
+      "noteZh": "原帖 2,947 播放（12/08）；视频流 3840×2160。独立作者 4K 圣诞故事；播放量尚未过爆款线，先作创作观察。 首发 12/08。",
+      "noteEn": "Native Dec 8: 2,947 views; landscape stream 3840×2160. Independent 4K Christmas short. Still below the hit threshold. Posted 12/08 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.youtube.com/watch?v=Ooffg6S_DkI",
+      "publishedAt": "2026-12-07T12:17:35-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=Ooffg6S_DkI",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 2947
+      },
+      "coverSource": "https://i.ytimg.com/vi/Ooffg6S_DkI/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-Ooffg6S_DkI.jpg"
+    },
+    {
+      "id": "XZHerU_FREw",
+      "url": "https://youtu.be/XZHerU_FREw",
+      "titleZh": "AI Hungama｜Sheru 兄弟：学校财富反转篇",
+      "titleEn": "AI Hungama | Sheru’s School Reversal",
+      "noteZh": "原帖 1,174,896 播放（12/08）；视频流 1920×1080。连续动画单集，按该集原帖计数，不是系列总播放；全片待复核。 近七天补入 · 首发 12/02。",
+      "noteEn": "Native Dec 8: 1,174,896 views; landscape stream 1920×1080. One serial animation episode, not aggregate views. Full review pending. Seven-day backfill. Posted 12/02 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-09T03:47:56-08:00",
+      "sourceEvidence": "https://www.youtube.com/watch?v=XZHerU_FREw",
+      "publishedAt": "2026-12-02T03:47:56-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=XZHerU_FREw",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 1174896
+      },
+      "coverSource": "https://i.ytimg.com/vi/XZHerU_FREw/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-XZHerU_FREw.jpg"
+    },
+    {
+      "id": "g9wa0tbt1SI",
+      "url": "https://youtu.be/g9wa0tbt1SI",
+      "titleZh": "Qissa Point｜家庭关系短剧：迟来的反转",
+      "titleEn": "Qissa Point | A Family Reversal",
+      "noteZh": "原帖 1,732,191 播放（12/08）；视频流 1920×1080。乌尔都语 AI 叙事案例，单条横屏；全片与语言细节待复核。 首发 12/05。",
+      "noteEn": "Native Dec 8: 1,732,191 views; landscape stream 1920×1080. Urdu-language AI narrative. Landscape stream; full review and dialogue pending. Posted 12/05 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.youtube.com/watch?v=g9wa0tbt1SI",
+      "publishedAt": "2026-12-04T21:35:41-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=g9wa0tbt1SI",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 1732191
+      },
+      "coverSource": "https://i.ytimg.com/vi/g9wa0tbt1SI/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-g9wa0tbt1SI.jpg"
+    },
+    {
+      "id": "ftDOX0vcO90",
+      "url": "https://youtu.be/ftDOX0vcO90",
+      "titleZh": "Mayar Pakhi｜河边失踪谜案 第五集",
+      "titleEn": "Mayar Pakhi | The Riverside Mystery, Episode 5",
+      "noteZh": "原帖 381,501 播放（12/08）；视频流 3840×2160。孟加拉语连续剧，作为不同语言市场的连载样本；全片待复核。 近七天补入 · 首发 12/04。",
+      "noteEn": "Native Dec 8: 381,501 views; landscape stream 3840×2160. Bengali serial storytelling case; full review pending. Seven-day backfill. Posted 12/04 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.youtube.com/watch?v=ftDOX0vcO90",
+      "publishedAt": "2026-12-03T18:42:46-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=ftDOX0vcO90",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 381501
+      },
+      "coverSource": "https://i.ytimg.com/vi/ftDOX0vcO90/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-ftDOX0vcO90.jpg"
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "VbkmCPlJaps",
+      "url": "https://youtu.be/VbkmCPlJaps",
+      "titleZh": "从测试镜头到完整短片：AI 电影流程",
+      "titleEn": "The Only AI Filmmaking Workflow You’ll Ever Need",
+      "noteZh": "原帖 11,563 播放（12/08）；视频流 1920×1080。流程讨论涵盖前期设计与镜头生产；先看它如何组织参考，而不是抄工具清单。 首发 12/07。",
+      "noteEn": "Native Dec 8: 11,563 views; landscape stream 1920×1080. A production workflow: look at how the references are organized, not just the tools. Posted 12/07 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.youtube.com/watch?v=VbkmCPlJaps",
+      "publishedAt": "2026-12-06T08:36:17-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=VbkmCPlJaps",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 11563
+      },
+      "coverSource": "https://i.ytimg.com/vi/VbkmCPlJaps/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-VbkmCPlJaps.jpg"
+    },
+    {
+      "id": "-AxAfFTR44o",
+      "url": "https://youtu.be/-AxAfFTR44o",
+      "titleZh": "fal Agent × Seedance：从素材参考到电影短片",
+      "titleEn": "Making a Cinematic Short with fal Agent and Seedance",
+      "noteZh": "原帖 7,907 播放（12/08）；视频流 1920×1080。记录一次短片制作及工具调用；商业工具不能替代导演判断。 首发 12/05。",
+      "noteEn": "Native Dec 8: 7,907 views; landscape stream 1920×1080. A documented short-film workflow using an agent and reference-led generation. Posted 12/05 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.youtube.com/watch?v=-AxAfFTR44o",
+      "publishedAt": "2026-12-05T03:47:13-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=-AxAfFTR44o",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 7907
+      },
+      "coverSource": "https://i.ytimg.com/vi/-AxAfFTR44o/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08--AxAfFTR44o.jpg"
+    },
+    {
+      "id": "1WYKFDjBg-Y",
+      "url": "https://youtu.be/1WYKFDjBg-Y",
+      "titleZh": "用深度图控制 AI 镜头的空间运动",
+      "titleEn": "Depth Maps for Controlling AI Camera Movement",
+      "noteZh": "原帖 612 播放（12/08）；视频流 1920×1080。实操示例聚焦用深度参考限制运动和空间关系。 近七天补入 · 首发 12/05。",
+      "noteEn": "Native Dec 8: 612 views; landscape stream 1920×1080. A practical example of using depth to constrain spatial movement. Seven-day backfill. Posted 12/05 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.youtube.com/watch?v=1WYKFDjBg-Y",
+      "publishedAt": "2026-12-04T14:17:09-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=1WYKFDjBg-Y",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 612
+      },
+      "coverSource": "https://i.ytimg.com/vi/1WYKFDjBg-Y/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-1WYKFDjBg-Y.jpg"
+    },
+    {
+      "id": "p6ieQXvH-bw",
+      "url": "https://youtu.be/p6ieQXvH-bw",
+      "titleZh": "Claude＋Blender：先锁三维机位再做 AI 影像",
+      "titleEn": "Claude and Blender for AI Video Previsualization",
+      "noteZh": "原帖 94,651 播放（12/08）；视频流 3840×2160。关注先做三维预演、再传入生成环节的顺序。 近七天补入 · 首发 12/05。",
+      "noteEn": "Native Dec 8: 94,651 views; landscape stream 3840×2160. Start with a 3D previs and then use it to steer generation. Seven-day backfill. Posted 12/05 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.youtube.com/watch?v=p6ieQXvH-bw",
+      "publishedAt": "2026-12-04T09:24:24-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=p6ieQXvH-bw",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 94651
+      },
+      "coverSource": "https://i.ytimg.com/vi/p6ieQXvH-bw/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-p6ieQXvH-bw.jpg"
+    },
+    {
+      "id": "K_aeD9PK-aA",
+      "url": "https://youtu.be/K_aeD9PK-aA",
+      "titleZh": "AI 短剧全流程：把剧本拆成连续镜头",
+      "titleEn": "How to Make Short Dramas with AI",
+      "noteZh": "原帖 23,014 播放（12/08）；视频流 1920×1080。分镜与角色参考的连续制作实例。 近七天补入 · 首发 12/04。",
+      "noteEn": "Native Dec 8: 23,014 views; landscape stream 1920×1080. A serial-production example with shot and character references. Seven-day backfill. Posted 12/04 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-10T08:59:55-08:00",
+      "sourceEvidence": "https://www.youtube.com/watch?v=K_aeD9PK-aA",
+      "publishedAt": "2026-12-03T08:59:55-08:00",
+      "metricsEvidence": {
+        "source": "Native public post",
+        "url": "https://www.youtube.com/watch?v=K_aeD9PK-aA",
+        "observedAt": "2026-12-08T02:30:40Z",
+        "views": 23014
+      },
+      "coverSource": "https://i.ytimg.com/vi/K_aeD9PK-aA/maxresdefault.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-K_aeD9PK-aA.jpg"
+    },
+    {
+      "id": "7714976023742463099",
+      "url": "https://www.douyin.com/video/7714976023742463099",
+      "titleZh": "zahT3｜《China》宣传片的制作过程",
+      "titleEn": "zahT3 | Making the film China",
+      "noteZh": "第三方快照 12/08（Gary）：约 2.7 万赞，原帖计数、首发及全片待核。 原始发布日期待核。",
+      "noteEn": "Gary third-party snapshot, Dec 8: about 27,000 likes. Native counts, first date and full review pending. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-08/",
+      "metricsEvidence": {
+        "source": "Third-party snapshot: Gary AI Video Radar",
+        "url": "https://lab.ytdeepsea.com/radar/2026-12-08/",
+        "observedDate": "2026-12-08",
+        "likes": 27000
+      },
+      "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-08/c11ed3a974f4b853.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-7714976023742463099.jpg"
+    }
+  ],
+  "reddit": [
+    {
+      "id": "1ydrjwg",
+      "url": "https://www.reddit.com/r/aivideo/comments/1ydrjwg/",
+      "titleZh": "《捉鬼敢死队》AI 同人短片",
+      "titleEn": "Ghostbusters AI fan short",
+      "noteZh": "Redlisten 社区公开快照（12/07）：821 分、58 条评论。完整播放及 Reddit 实时计数待核。 原帖发布 12/06。",
+      "noteEn": "Redlisten public snapshot, Dec 7: 821 score, 58 comments. Full playback and live counts not verified. Posted 12/06 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://www.reddit.com/r/aivideo/comments/1ydrjwg/",
+      "publishedAt": "2026-12-05T20:35:10Z",
+      "metricsEvidence": {
+        "source": "Redlisten public snapshot",
+        "url": "https://www.redlisten.com/r/aivideo",
+        "score": 821,
+        "comments": 58,
+        "observedAt": "2026-12-07T09:22:33Z"
+      }
+    },
+    {
+      "id": "1yal7wm",
+      "url": "https://www.reddit.com/r/aivideo/comments/1yal7wm/",
+      "titleZh": "《What the Pho!》",
+      "titleEn": "What the Pho!",
+      "noteZh": "Redlisten 社区公开快照（12/07）：818 分、74 条评论。完整播放及 Reddit 实时计数待核。 近七天补入 · 原帖发布 12/02。",
+      "noteEn": "Redlisten public snapshot, Dec 7: 818 score, 74 comments. Full playback and live counts not verified. Seven-day backfill. Posted 12/02 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-09T01:21:18Z",
+      "sourceEvidence": "https://www.reddit.com/r/aivideo/comments/1yal7wm/",
+      "publishedAt": "2026-12-02T01:21:18Z",
+      "metricsEvidence": {
+        "source": "Redlisten public snapshot",
+        "url": "https://www.redlisten.com/r/aivideo",
+        "score": 818,
+        "comments": 74,
+        "observedAt": "2026-12-07T09:22:33Z"
+      }
+    },
+    {
+      "id": "1ya3f29",
+      "url": "https://www.reddit.com/r/aivideo/comments/1ya3f29/",
+      "titleZh": "《侏罗纪公园》遇上《玩具总动员》",
+      "titleEn": "Jurassic Park x Toy Story fan remix",
+      "noteZh": "Redlisten 社区公开快照（12/07）：1,069 分、20 条评论。完整播放及 Reddit 实时计数待核。 近七天补入 · 原帖发布 12/01。",
+      "noteEn": "Redlisten public snapshot, Dec 7: 1,069 score, 20 comments. Full playback and live counts not verified. Seven-day backfill. Posted 12/01 (China time). ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-08T13:33:45Z",
+      "sourceEvidence": "https://www.reddit.com/r/aivideo/comments/1ya3f29/",
+      "publishedAt": "2026-12-01T13:33:45Z",
+      "metricsEvidence": {
+        "source": "Redlisten public snapshot",
+        "url": "https://www.redlisten.com/r/aivideo",
+        "score": 1069,
+        "comments": 20,
+        "observedAt": "2026-12-07T09:22:33Z"
+      }
+    }
+  ],
+  "filmmakers": [
+    {
+      "id": "profile-kasheev",
+      "url": "https://higgsfield.ai/@kasheev/projects/anthropy",
+      "titleZh": "kasheev｜《Anthropy》",
+      "titleEn": "kasheev | Anthropy",
+      "noteZh": "Higgsfield 官方大赛页收录的创作者与代表作。未核平台粉丝量；不是对代表作首发日期或人气的判断。 原始发布日期待核。",
+      "noteEn": "Creator and work from the official Higgsfield contest page. Native follower count and the film’s premiere date are unverified. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://higgsfield.ai/contests/talent-contest",
+      "coverSource": "https://d2ol7oe51mr4n9.cloudfront.net/user_3M6IPXkXhyiEHn9YEnhUWFn94nP/f7ed20ed-2929-49ee-9731-265dda979c5e.jpg",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-profile-kasheev.jpg"
+    },
+    {
+      "id": "profile-machinamachina",
+      "url": "https://higgsfield.ai/@machinamachina/projects/googly",
+      "titleZh": "machinamachina｜《Googly》",
+      "titleEn": "machinamachina | Googly",
+      "noteZh": "Higgsfield 官方大赛页收录的创作者与代表作。未核平台粉丝量；不是对代表作首发日期或人气的判断。 原始发布日期待核。",
+      "noteEn": "Creator and work from the official Higgsfield contest page. Native follower count and the film’s premiere date are unverified. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://higgsfield.ai/contests/talent-contest",
+      "coverSource": "https://d2ol7oe51mr4n9.cloudfront.net/user_37YdnMYaV1Kps2Cb2T5v6DiFDNW/05648a03-7c0b-4bc3-9cf7-7f0417a018e3.png",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-profile-machinamachina.jpg"
+    },
+    {
+      "id": "profile-swannyoann",
+      "url": "https://higgsfield.ai/@swannyoann/projects/cardboard-kingdom",
+      "titleZh": "swannyoann｜《Cardboard Kingdom》",
+      "titleEn": "swannyoann | Cardboard Kingdom",
+      "noteZh": "Higgsfield 官方大赛页收录的创作者与代表作。未核平台粉丝量；不是对代表作首发日期或人气的判断。 原始发布日期待核。",
+      "noteEn": "Creator and work from the official Higgsfield contest page. Native follower count and the film’s premiere date are unverified. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://higgsfield.ai/contests/talent-contest",
+      "coverSource": "https://d2ol7oe51mr4n9.cloudfront.net/user_361WlFkSJy5W8ThQEs9WbcMXjZN/c06df6f5-7f23-4f08-90aa-eaefb5dea312.png",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-profile-swannyoann.jpg"
+    },
+    {
+      "id": "profile-seeyousoonx",
+      "url": "https://higgsfield.ai/@seeyousoonx/projects/flores-la-candela",
+      "titleZh": "seeyousoonx｜《Flores La Candela》",
+      "titleEn": "seeyousoonx | Flores La Candela",
+      "noteZh": "Higgsfield 官方大赛页收录的创作者与代表作。未核平台粉丝量；不是对代表作首发日期或人气的判断。 原始发布日期待核。",
+      "noteEn": "Creator and work from the official Higgsfield contest page. Native follower count and the film’s premiere date are unverified. Original publication date unverified. ",
+      "seenAt": "2026-12-08T02:30:40Z",
+      "validUntil": "2026-12-11T02:30:40Z",
+      "sourceEvidence": "https://higgsfield.ai/contests/talent-contest",
+      "coverSource": "https://d2ol7oe51mr4n9.cloudfront.net/user_2vazcpIaHtTR6Zky17mP5qaAvdj/49ebf9df-857a-457a-8e4c-7d5a1f7e08b5.png",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/dec08-profile-seeyousoonx.jpg"
     }
   ]
 }
