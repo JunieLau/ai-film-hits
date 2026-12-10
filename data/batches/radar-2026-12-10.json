@@ -1,0 +1,651 @@
+{
+  "batch": "2026-12-10",
+  "scannedAt": "2026-12-10T02:58:08Z",
+  "timezone": "Asia/Shanghai",
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "blocked",
+      "visibleGapToFive": 5,
+      "gapReason": "公开索引及创作者主页未找到本轮可核的新 Reel 原帖。",
+      "routes": [
+        {
+          "url": "https://www.instagram.com/dreamfallai/",
+          "result": "Creator profile could not be read through public search."
+        },
+        {
+          "url": "https://www.instagram.com/explore/tags/aifilm/",
+          "result": "Public search for recent film reels surfaced profile summaries, not verified new works."
+        }
+      ]
+    },
+    "x": {
+      "added": 0,
+      "visiblePendingAdded": 1,
+      "newCoverCount": 1,
+      "coverage": "limited",
+      "visibleGapToFive": 4,
+      "gapReason": "已定位新作品；多数候选缺原作者、转发和引用数据。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "result": "Located One Punch Baby and a dated view snapshot."
+        },
+        {
+          "url": "https://x.com/xmliisu/status/2129525628324254183",
+          "result": "Original post unavailable in the public reader."
+        }
+      ]
+    },
+    "reddit": {
+      "added": 0,
+      "visiblePendingAdded": 4,
+      "newCoverCount": 4,
+      "coverage": "limited",
+      "visibleGapToFive": 1,
+      "gapReason": "对照 r/aivideo 原帖和 Redlisten 快照；完整播放、首发仍待核，剔除重复与移除帖。",
+      "routes": [
+        {
+          "url": "https://www.redlisten.com/r/aivideo",
+          "result": "Weekly snapshot identified candidates and communities’ score/comment totals."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideo/comments/1yerf4g/the_ai_apocalypse/",
+          "result": "Original Reddit post exposed video poster, transcript and discussion."
+        }
+      ]
+    },
+    "youtube": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "核到多支横屏短片的实际视频流尺寸，但原页播放量明显低于爆款门槛；排除竖屏和重复。",
+      "routes": [
+        {
+          "url": "https://www.youtube.com/watch?v=hiqgwY5cu1o",
+          "result": "Native player lists 1920×1080 streams, 47 views at check."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=weYpDjYuFHY",
+          "result": "Native player lists 1280×720 streams, 87 views at check."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "result": "Excluded Shorts and previously listed work."
+        }
+      ]
+    },
+    "douyin": {
+      "added": 0,
+      "visiblePendingAdded": 3,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 2,
+      "gapReason": "取得带发布时间的原帖索引；原页未读取播放、原图和完整正片。",
+      "routes": [
+        {
+          "url": "https://www.douyin.com/video/7716798167664803050",
+          "result": "Public index had original title and upload date; direct post yielded no readable data."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "result": "Cross-checked alert list; previous elemental-couple stories were not counted again."
+        }
+      ]
+    },
+    "douyin_series": {
+      "added": 0,
+      "visiblePendingAdded": 3,
+      "newCoverCount": 1,
+      "coverage": "limited",
+      "visibleGapToFive": 2,
+      "gapReason": "另查红果官方 AI 新剧榜及剧页；榜单数字是红果，不冒充抖音，完整播放待核。",
+      "routes": [
+        {
+          "url": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+          "result": "Dec 10 official chart listed title-specific heat and engagement."
+        },
+        {
+          "url": "https://hongguoduanju.com/detail?series_id=7715287640165059608",
+          "result": "Official show page identifies the series and its poster."
+        }
+      ]
+    },
+    "tiktok": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 4,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "有具体原帖和 12/09 第三方单条播放快照；原帖未能读出实时数字、首发或完整播放。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "result": "Located distinct posts and the Dec 9 single-post play counts."
+        },
+        {
+          "url": "https://www.tiktok.com/@junjun_ranran/video/7716871760213282068",
+          "result": "Exact original link identified but did not supply readable native data in this check."
+        }
+      ]
+    },
+    "bilibili": {
+      "added": 0,
+      "visiblePendingAdded": 1,
+      "newCoverCount": 1,
+      "coverage": "limited",
+      "visibleGapToFive": 4,
+      "gapReason": "保留有单条播放证据的新线索，排除早期旧作、串集与重复候选；部分原页要求验证。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "result": "Secondary chart linked a specific Bilibili work and view snapshot."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1VeaP6EE6D/",
+          "result": "Native page confirmed the frequently surfaced work is September, outside the window."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1vz1kz1Efe/",
+          "result": "An original post could not be verified due to a verification page."
+        }
+      ]
+    },
+    "xhs": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "blocked",
+      "visibleGapToFive": 5,
+      "gapReason": "公开搜索未取得可归属的近窗原帖、日期和封面；没有把别的平台作品搬到小红书栏。",
+      "routes": [
+        {
+          "url": "https://www.xiaohongshu.com/search_result?keyword=AI%E7%9F%AD%E7%89%87",
+          "result": "Attempted public discovery; original post results were unavailable."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "result": "Cross-platform discovery did not give a reliable new RedNote post for this lane."
+        }
+      ]
+    },
+    "tutorials": {
+      "added": 0,
+      "visiblePendingAdded": 2,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 3,
+      "gapReason": "有创作者制作说明和镜头拆解线索；完整流程和封面未核。",
+      "routes": [
+        {
+          "url": "https://www.reddit.com/r/OpenArtOfficial/comments/1yglg3i/how_i_use_ai_as_a_filmmaker_creating_a_cinematic/",
+          "result": "Creator explains presenting workflow through the finished scene."
+        },
+        {
+          "url": "https://www.douyin.com/video/7716775091421433142",
+          "result": "Indexed tutorial describes lighting transitions, prompts and shot notes."
+        }
+      ]
+    },
+    "filmmakers": {
+      "added": 0,
+      "visiblePendingAdded": 4,
+      "newCoverCount": 3,
+      "coverage": "limited",
+      "visibleGapToFive": 1,
+      "gapReason": "根据海影节获奖卡补了创作者线索；原生粉丝和完整播放待核。",
+      "routes": [
+        {
+          "url": "https://www.liblib.tv/activity/68",
+          "result": "Festival partner announced named creators and film distinctions."
+        },
+        {
+          "url": "https://www.xinpianchang.com/u12552156",
+          "result": "Identified the creator’s portfolio as an independent source."
+        }
+      ]
+    }
+  },
+  "additions": {
+    "instagram": [],
+    "x": [],
+    "reddit": [],
+    "youtube": [],
+    "douyin": [],
+    "douyin_series": [],
+    "tiktok": [],
+    "bilibili": [],
+    "xhs": [],
+    "tutorials": [],
+    "filmmakers": []
+  },
+  "visiblePending": {
+    "reddit": [
+      {
+        "id": "1yerf4g",
+        "url": "https://www.reddit.com/r/aivideo/comments/1yerf4g/the_ai_apocalypse/",
+        "titleZh": "《The AI Apocalypse》｜脑内助理",
+        "titleEn": "The AI Apocalypse",
+        "noteZh": "Redlisten 12/10 快照：1,427 分／199 评论。便利逐步变成无法退出的日常，适合看如何用重复对白表现控制。 未核首发与完整播放。",
+        "noteEn": "Redlisten snapshot, Dec 10: 1427 points / 199 comments. Repeated lines turn convenience into the loss of an exit. First release and full playback not verified.",
+        "sourceEvidence": "https://www.redlisten.com/r/aivideo",
+        "coverSource": "https://external-preview.redd.it/the-ai-apocalypse-v0-b2N6eDdpeGNyMTZpMWZ3ErgNyvGR9Un7RCNNkH7m11KhFjyfDBT5EmOyaWGS.jpeg?auto=webp&crop=smart&format=pjpg&s=13f1e1d2b832877ffc22f4de279b98cfe66e27d8&width=640",
+        "metricsEvidence": {
+          "source": "Redlisten",
+          "url": "https://www.redlisten.com/r/aivideo",
+          "score": 1427,
+          "comments": 199,
+          "observedAt": "2026-12-10T02:58:08Z"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://external-preview.redd.it/the-ai-apocalypse-v0-b2N6eDdpeGNyMTZpMWZ3ErgNyvGR9Un7RCNNkH7m11KhFjyfDBT5EmOyaWGS.jpeg?auto=webp&crop=smart&format=pjpg&s=13f1e1d2b832877ffc22f4de279b98cfe66e27d8&width=640"
+      },
+      {
+        "id": "1yf9vei",
+        "url": "https://www.reddit.com/r/aivideo/comments/1yf9vei/when_the_boss_drops_terrible_loot/",
+        "titleZh": "Boss 掉了件烂装备",
+        "titleEn": "When the Boss Drops Terrible Loot",
+        "noteZh": "Redlisten 12/10 快照：1,073 分／155 评论。用雪地里的国王与巫师演游戏掉宝笑话。 未核首发与完整播放。",
+        "noteEn": "Redlisten snapshot, Dec 10: 1073 points / 155 comments. A king and a wizard play out a loot-drop gag in a snowy forest. First release and full playback not verified.",
+        "sourceEvidence": "https://www.redlisten.com/r/aivideo",
+        "coverSource": "https://external-preview.redd.it/when-the-boss-drops-terrible-loot-v0-bnUwYjFnZmlmNjZpMfD-atKQTXebYR-cRTCV5XcDBOO_AyshxvZky44kr-Ye.png?auto=webp&crop=smart&format=pjpg&s=700fca177702df390619bee5751ca91a93120f79&width=640",
+        "metricsEvidence": {
+          "source": "Redlisten",
+          "url": "https://www.redlisten.com/r/aivideo",
+          "score": 1073,
+          "comments": 155,
+          "observedAt": "2026-12-10T02:58:08Z"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://external-preview.redd.it/when-the-boss-drops-terrible-loot-v0-bnUwYjFnZmlmNjZpMfD-atKQTXebYR-cRTCV5XcDBOO_AyshxvZky44kr-Ye.png?auto=webp&crop=smart&format=pjpg&s=700fca177702df390619bee5751ca91a93120f79&width=640"
+      },
+      {
+        "id": "1yfiael",
+        "url": "https://www.reddit.com/r/aivideo/comments/1yfiael/rocky_iv_1985_with_zero_muscles_super_skinny/",
+        "titleZh": "Aldo Jones｜《洛奇 IV》反差恶搞",
+        "titleEn": "Aldo Jones | Rocky IV parody",
+        "noteZh": "Redlisten 12/10 快照：1,198 分／88 评论。反转原片视觉设定的同人恶搞，非官方续作。 未核首发与完整播放。",
+        "noteEn": "Redlisten snapshot, Dec 10: 1198 points / 88 comments. A fan parody that reverses the original film’s visual premise. First release and full playback not verified.",
+        "sourceEvidence": "https://www.redlisten.com/r/aivideo",
+        "coverSource": "https://external-preview.redd.it/rocky-iv-1985-with-zero-muscles-super-skinny-version-by-v0-cWQxYmw5YXAzODZpMYvshRhsjg8SG6KPHB9bJkr7FxMKOYeVaC0PftrQUnkS.png?auto=webp&crop=smart&format=pjpg&s=b2f8909a1e29b1bba38111a01d658175ff05eb94&width=640",
+        "metricsEvidence": {
+          "source": "Redlisten",
+          "url": "https://www.redlisten.com/r/aivideo",
+          "score": 1198,
+          "comments": 88,
+          "observedAt": "2026-12-10T02:58:08Z"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://external-preview.redd.it/rocky-iv-1985-with-zero-muscles-super-skinny-version-by-v0-cWQxYmw5YXAzODZpMYvshRhsjg8SG6KPHB9bJkr7FxMKOYeVaC0PftrQUnkS.png?auto=webp&crop=smart&format=pjpg&s=b2f8909a1e29b1bba38111a01d658175ff05eb94&width=640"
+      },
+      {
+        "id": "1yg3fu4",
+        "url": "https://www.reddit.com/r/aivideo/comments/1yg3fu4/jimmy_sins/",
+        "titleZh": "《Jimmy Sins》｜同人动画",
+        "titleEn": "Jimmy Sins | Fan animation",
+        "noteZh": "Redlisten 12/10 快照：681 分／26 评论。让发明少年陷进一连串商业反转的同人改编。 未核首发与完整播放。",
+        "noteEn": "Redlisten snapshot, Dec 10: 681 points / 26 comments. A fan reimagining that sends a young inventor through a series of business reversals. First release and full playback not verified.",
+        "sourceEvidence": "https://www.redlisten.com/r/aivideo",
+        "coverSource": "https://external-preview.redd.it/jimmy-sins-v0-MDN1eHZzandoZDZpMXWupDeS1YR1kVRrJiezp9E4l4S9MhywkmZV1gUqjvM-.png?auto=webp&crop=smart&format=pjpg&s=b5d1041b2c494062d0ee9e343a3391623d0be1ea&width=640",
+        "metricsEvidence": {
+          "source": "Redlisten",
+          "url": "https://www.redlisten.com/r/aivideo",
+          "score": 681,
+          "comments": 26,
+          "observedAt": "2026-12-10T02:58:08Z"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://external-preview.redd.it/jimmy-sins-v0-MDN1eHZzandoZDZpMXWupDeS1YR1kVRrJiezp9E4l4S9MhywkmZV1gUqjvM-.png?auto=webp&crop=smart&format=pjpg&s=b5d1041b2c494062d0ee9e343a3391623d0be1ea&width=640"
+      }
+    ],
+    "tiktok": [
+      {
+        "id": "7715338486118665503",
+        "url": "https://www.tiktok.com/@comedy.club5060/video/7715338486118665503",
+        "titleZh": "Comedy.club5060｜猫咪动画",
+        "titleEn": "Comedy.club5060 | Animated cat short",
+        "noteZh": "Gary 雷达 12/09 第三方快照：410.8 万播放。原帖实时数字、首发和完整播放待核。 原封面暂缺。",
+        "noteEn": "Gary Radar third-party snapshot, Dec 9: 4,108,000 views. Native live counts, release date and full playback pending. Cover unavailable.",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/741dfce2bac52685.jpg",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "views": 4108000,
+          "observedAt": "2026-12-09"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z"
+      },
+      {
+        "id": "7715333588916653325",
+        "url": "https://www.tiktok.com/@dudidamcat/video/7715333588916653325",
+        "titleZh": "dudidamcat｜AI 动画故事",
+        "titleEn": "dudidamcat | Animated cat story",
+        "noteZh": "Gary 雷达 12/09 第三方快照：224.7 万播放。原帖实时数字、首发和完整播放待核。",
+        "noteEn": "Gary Radar third-party snapshot, Dec 9: 2,247,000 views. Native live counts, release date and full playback pending.",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/06cf696d294bce1b.jpg",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "views": 2247000,
+          "observedAt": "2026-12-09"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/06cf696d294bce1b.jpg"
+      },
+      {
+        "id": "7716281903216610573",
+        "url": "https://www.tiktok.com/@contecus54b/video/7716281903216610573",
+        "titleZh": "Funnycats499｜猫咪动画",
+        "titleEn": "Funnycats499 | Animated cat short",
+        "noteZh": "Gary 雷达 12/09 第三方快照：137 万播放。原帖实时数字、首发和完整播放待核。",
+        "noteEn": "Gary Radar third-party snapshot, Dec 9: 1,370,000 views. Native live counts, release date and full playback pending.",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/977e7e52494f0501.jpg",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "views": 1370000,
+          "observedAt": "2026-12-09"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/977e7e52494f0501.jpg"
+      },
+      {
+        "id": "7716871760213282068",
+        "url": "https://www.tiktok.com/@junjun_ranran/video/7716871760213282068",
+        "titleZh": "猫咪的《求婚》",
+        "titleEn": "The Proposal | Talking-cat short",
+        "noteZh": "Gary 雷达 12/09 第三方快照：55.7 万播放。原帖实时数字、首发和完整播放待核。",
+        "noteEn": "Gary Radar third-party snapshot, Dec 9: 557,000 views. Native live counts, release date and full playback pending.",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/47b166cbd125fe12.jpg",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "views": 557000,
+          "observedAt": "2026-12-09"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/47b166cbd125fe12.jpg"
+      },
+      {
+        "id": "7716788170376891662",
+        "url": "https://www.tiktok.com/@ai.english.hub/video/7716788170376891662",
+        "titleZh": "AI English Hub｜草莓角色动画",
+        "titleEn": "AI English Hub | Strawberry character short",
+        "noteZh": "Gary 雷达 12/09 第三方快照：119.9 万播放。原帖实时数字、首发和完整播放待核。",
+        "noteEn": "Gary Radar third-party snapshot, Dec 9: 1,199,000 views. Native live counts, release date and full playback pending.",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/93d5a056987f9696.jpg",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "views": 1199000,
+          "observedAt": "2026-12-09"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-09/93d5a056987f9696.jpg"
+      }
+    ],
+    "x": [
+      {
+        "id": "2129525628324254183",
+        "url": "https://x.com/xmliisu/status/2129525628324254183",
+        "titleZh": "《One Punch Baby》｜Melisa 分享",
+        "titleEn": "One Punch Baby | Shared by Melisa",
+        "noteZh": "Gary 雷达 12/09 快照：199.6 万浏览。婴儿英雄的 AI 动画；原始作者、首发及原帖转发／引用待核。",
+        "noteEn": "Gary Radar snapshot, Dec 9: 1.996M views. AI superhero animation; creator, first release, reposts and quotes pending.",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+        "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2129525296890253313/img/f1jUQEjqMkHobk2T.jpg",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "views": 1996000,
+          "observedAt": "2026-12-09"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2129525296890253313/img/f1jUQEjqMkHobk2T.jpg"
+      }
+    ],
+    "bilibili": [
+      {
+        "id": "BV1H41kz9Eek",
+        "url": "https://www.bilibili.com/video/BV1H41kz9Eek",
+        "titleZh": "宸宝历史｜禁酒令下的葡萄砖",
+        "titleEn": "Chenbao History | Grape Bricks during Prohibition",
+        "noteZh": "Gary 雷达 12/09 第三方快照：87.4 万播放。用葡萄砖故事表现禁酒令下的荒诞；原帖日期、实时数据及完整播放待核。",
+        "noteEn": "Gary Radar third-party snapshot, Dec 9: 874K views. A historical vignette about grape bricks and Prohibition; release date, native metrics and full playback pending.",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+        "coverSource": "https://i1.hdslb.com/bfs/archive/1ba38742fc1826118de48b7ae4c297d543589fb9.jpg",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-09/",
+          "views": 874000,
+          "observedAt": "2026-12-09"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://i1.hdslb.com/bfs/archive/1ba38742fc1826118de48b7ae4c297d543589fb9.jpg"
+      }
+    ],
+    "douyin": [
+      {
+        "id": "7716798167664803050",
+        "url": "https://www.douyin.com/video/7716798167664803050",
+        "titleZh": "古代加超能力能搞出什么名堂？",
+        "titleEn": "What If Ancient People Had Superpowers?",
+        "noteZh": "古装与超能力结合的剧情短片。 抖音原页索引有日期，原帖指标、原封面和播放待核。 原封面暂缺。",
+        "noteEn": "A period-set short about superpowers. Indexed Douyin date; native counts, cover and playback pending. Cover unavailable.",
+        "sourceEvidence": "https://www.douyin.com/video/7716798167664803050",
+        "publishedAt": "2026-12-08T13:18:00+08:00",
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-15T13:18:00+08:00"
+      },
+      {
+        "id": "7716231715220342931",
+        "url": "https://www.douyin.com/video/7716231715220342931",
+        "titleZh": "《黄昏》上集｜青春微电影",
+        "titleEn": "Dusk, Part 1 | Coming-of-age film",
+        "noteZh": "近七天补入。校园爱情微电影上集，不是全集。 抖音原页索引有日期，原帖指标、原封面和播放待核。 原封面暂缺。",
+        "noteEn": "Seven-day backfill. First part of a coming-of-age romance, not the whole film. Indexed Douyin date; native counts, cover and playback pending. Cover unavailable.",
+        "sourceEvidence": "https://www.douyin.com/video/7716231715220342931",
+        "publishedAt": "2026-12-07T00:39:00+08:00",
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-14T00:39:00+08:00"
+      },
+      {
+        "id": "7716692993030459274",
+        "url": "https://www.douyin.com/video/7716692993030459274",
+        "titleZh": "《持械入宋之铁鸟凌空》",
+        "titleEn": "Iron Bird over the Song Dynasty",
+        "noteZh": "创作者发布的一分钟穿越短片线索。 抖音原页索引有日期，原帖指标、原封面和播放待核。 原封面暂缺。",
+        "noteEn": "A one-minute time-travel short per the creator. Indexed Douyin date; native counts, cover and playback pending. Cover unavailable.",
+        "sourceEvidence": "https://www.douyin.com/video/7716692993030459274",
+        "publishedAt": "2026-12-08T06:29:00+08:00",
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-15T06:29:00+08:00"
+      }
+    ],
+    "douyin_series": [
+      {
+        "id": "7711300850630528062",
+        "url": "https://hongguoduanju.com/detail?series_id=7711300850630528062",
+        "titleZh": "你的两千年修行之路第二季",
+        "titleEn": "Two Thousand Years of Cultivation, Season 2",
+        "noteZh": "红果 12/10 AI 新剧榜第 44：4550 万热度／3.3 万赞。是红果数据，不是抖音播放。红果榜称 3 天内上架；抖音首发和完整播放待核。 原封面暂缺。",
+        "noteEn": "Hongguo Dec 10 new AI drama chart: #44, 45,500,000 heat / 33,000 likes. Hongguo metrics, not Douyin plays. Douyin premiere and full playback pending. Cover unavailable.",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6b2452aeed48efa4b46dc40834eb8ec3~tplv-81nmtwyey9-superreso-aifit%3A1200%3A0.image?lk3s=253f70db&x-expires=1802055301&x-signature=gClggTKTuTjmVE%2FhQpMBQGkXZ60%3D",
+        "metricsEvidence": {
+          "source": "Hongguo new AI drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+          "heat": 45500000,
+          "likes": 33000,
+          "rank": 44,
+          "observedAt": "2026-12-10"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z"
+      },
+      {
+        "id": "7715287640165059608",
+        "url": "https://hongguoduanju.com/detail?series_id=7715287640165059608",
+        "titleZh": "风过危栏，旧爱成空",
+        "titleEn": "When the Wind Passes, Season of Letting Go",
+        "noteZh": "红果 12/10 AI 新剧榜第 46：4546 万热度／2.1 万赞。是红果数据，不是抖音播放。红果榜称 3 天内上架；抖音首发和完整播放待核。",
+        "noteEn": "Hongguo Dec 10 new AI drama chart: #46, 45,460,000 heat / 21,000 likes. Hongguo metrics, not Douyin plays. Douyin premiere and full playback pending.",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f902791eb92675830267ce1f7fd22e26~tplv-81nmtwyey9-superreso-aifit%3A1200%3A0.image?lk3s=253f70db&x-expires=1802055301&x-signature=NfvMz9KED0EGK5hfbFOF3UrRGoY%3D",
+        "metricsEvidence": {
+          "source": "Hongguo new AI drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+          "heat": 45460000,
+          "likes": 21000,
+          "rank": 46,
+          "observedAt": "2026-12-10"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f902791eb92675830267ce1f7fd22e26~tplv-81nmtwyey9-superreso-aifit%3A1200%3A0.image?lk3s=253f70db&x-expires=1802055301&x-signature=NfvMz9KED0EGK5hfbFOF3UrRGoY%3D"
+      },
+      {
+        "id": "7714727465049934873",
+        "url": "https://hongguoduanju.com/detail?series_id=7714727465049934873",
+        "titleZh": "一片墨心不相负",
+        "titleEn": "A Heart True in Ink",
+        "noteZh": "红果 12/10 AI 新剧榜第 59：4481 万热度／1.1 万赞。是红果数据，不是抖音播放。红果榜称 3 天内上架；抖音首发和完整播放待核。 原封面暂缺。",
+        "noteEn": "Hongguo Dec 10 new AI drama chart: #59, 44,810,000 heat / 11,000 likes. Hongguo metrics, not Douyin plays. Douyin premiere and full playback pending. Cover unavailable.",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/60df8601be2643177bfe46fc4981e539~tplv-81nmtwyey9-superreso-aifit%3A1200%3A0.image?lk3s=253f70db&x-expires=1802055301&x-signature=8g%2Bj%2FNKhlUTHXz72UeErTlEBuyA%3D",
+        "metricsEvidence": {
+          "source": "Hongguo new AI drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama?page=3",
+          "heat": 44810000,
+          "likes": 11000,
+          "rank": 59,
+          "observedAt": "2026-12-10"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z"
+      }
+    ],
+    "tutorials": [
+      {
+        "id": "1yglg3i",
+        "url": "https://www.reddit.com/r/OpenArtOfficial/comments/1yglg3i/how_i_use_ai_as_a_filmmaker_creating_a_cinematic/",
+        "titleZh": "把工作流拍进短片：罗宾汉动作段落",
+        "titleEn": "A workflow shown through a Robin Hood action scene",
+        "noteZh": "创作者把制作步骤编进一段动作戏，适合对比分镜与成片；全流程视频待复核。 原封面暂缺。",
+        "noteEn": "The filmmaker embeds production steps in the scene; full walkthrough review pending. Cover unavailable.",
+        "sourceEvidence": "https://www.reddit.com/r/OpenArtOfficial/comments/1yglg3i/how_i_use_ai_as_a_filmmaker_creating_a_cinematic/",
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z"
+      },
+      {
+        "id": "7716775091421433142",
+        "url": "https://www.douyin.com/video/7716775091421433142",
+        "titleZh": "AI 短片拉片｜光线切镜与角色连贯",
+        "titleEn": "AI film breakdown | Lighting and continuity across cuts",
+        "noteZh": "原帖说明聚焦光线切镜、分镜与提示词结构；完整分镜笔记和播放待核，不确认标题所称的百万数据。 原封面暂缺。",
+        "noteEn": "The original listing discusses lighting across cuts, storyboards and prompt structure; full notes and playback not verified. Cover unavailable.",
+        "sourceEvidence": "https://www.douyin.com/video/7716775091421433142",
+        "publishedAt": "2026-12-08T11:48:00+08:00",
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-15T11:48:00+08:00"
+      }
+    ],
+    "filmmakers": [
+      {
+        "id": "profile-triangle",
+        "url": "https://www.xinpianchang.com/u16472941",
+        "titleZh": "Triangle｜《什么是苹果？》",
+        "titleEn": "Triangle | What Is an Apple?",
+        "noteZh": "海影节 AI Film Gala 12/09 公布：AI 电影级长片。是新获奖线索，不是影片首发；主页粉丝和全片待核。",
+        "noteEn": "Dec 9 Hainan AI Film Gala result: AI feature film. New distinction, not a premiere date; native followers and full playback pending.",
+        "sourceEvidence": "https://www.liblib.tv/activity/68",
+        "coverSource": "https://libtv-res.liblib.art/upload-images/681aae123f79467b960374fd1004ff3c/c9ab27c7fd9b4e81010bdd8aaef553349753d8bd.png?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp",
+        "metricsEvidence": {
+          "source": "LibTV HIIFF partner results",
+          "url": "https://www.liblib.tv/activity/68",
+          "distinction": "AI feature film",
+          "observedAt": "2026-12-10"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://libtv-res.liblib.art/upload-images/681aae123f79467b960374fd1004ff3c/c9ab27c7fd9b4e81010bdd8aaef553349753d8bd.png?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp"
+      },
+      {
+        "id": "profile-yedou",
+        "url": "https://www.xinpianchang.com/a13858359",
+        "titleZh": "野也也ouy｜《最后的答案》",
+        "titleEn": "YEDO | The Last Answer",
+        "noteZh": "海影节 AI Film Gala 12/09 公布：AI 电影影像之选。是新获奖线索，不是影片首发；主页粉丝和全片待核。",
+        "noteEn": "Dec 9 Hainan AI Film Gala result: AI cinematography selection. New distinction, not a premiere date; native followers and full playback pending.",
+        "sourceEvidence": "https://www.liblib.tv/activity/68",
+        "coverSource": "https://libtv-res.liblib.art/upload-images/bb7e7d2505694c758925a12e523d5199/6915fd6b5c0d360a57130b53bc366bfd6bd161d9.jpg?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp",
+        "metricsEvidence": {
+          "source": "LibTV HIIFF partner results",
+          "url": "https://www.liblib.tv/activity/68",
+          "distinction": "AI cinematography selection",
+          "observedAt": "2026-12-10"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://libtv-res.liblib.art/upload-images/bb7e7d2505694c758925a12e523d5199/6915fd6b5c0d360a57130b53bc366bfd6bd161d9.jpg?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp"
+      },
+      {
+        "id": "profile-flicker2045",
+        "url": "https://www.xinpianchang.com/u12552156",
+        "titleZh": "Flicker2045｜《伴生人》",
+        "titleEn": "Flicker2045 | Companion",
+        "noteZh": "海影节 AI Film Gala 12/09 公布：AI 精品剧集。是新获奖线索，不是影片首发；主页粉丝和全片待核。",
+        "noteEn": "Dec 9 Hainan AI Film Gala result: AI series selection. New distinction, not a premiere date; native followers and full playback pending.",
+        "sourceEvidence": "https://www.liblib.tv/activity/68",
+        "coverSource": "https://libtv-res.liblib.art/upload-images/aa32870b8efe4b21afd16bb00f08cdf3/aec4e8b381b5dc57443089dd0001ca11ffe6107a.png?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp",
+        "metricsEvidence": {
+          "source": "LibTV HIIFF partner results",
+          "url": "https://www.liblib.tv/activity/68",
+          "distinction": "AI series selection",
+          "observedAt": "2026-12-10"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z",
+        "cover": "https://libtv-res.liblib.art/upload-images/aa32870b8efe4b21afd16bb00f08cdf3/aec4e8b381b5dc57443089dd0001ca11ffe6107a.png?x-oss-process=image%2Fresize%2Cw_900%2Cm_lfit%2Fformat%2Cwebp"
+      },
+      {
+        "id": "profile-slleeway",
+        "url": "https://stcn.com/article/detail/4373795.html",
+        "titleZh": "风语筑 / slleeway｜《贝蒂》",
+        "titleEn": "Fengyuzhu / slleeway | Betty",
+        "noteZh": "海影节 AI Film Gala 12/09 公布：AI 电影数字表演之选。是新获奖线索，不是影片首发；主页粉丝和全片待核。 原封面暂缺。",
+        "noteEn": "Dec 9 Hainan AI Film Gala result: AI digital performance selection. New distinction, not a premiere date; native followers and full playback pending. Cover unavailable.",
+        "sourceEvidence": "https://www.liblib.tv/activity/68",
+        "metricsEvidence": {
+          "source": "LibTV HIIFF partner results",
+          "url": "https://www.liblib.tv/activity/68",
+          "distinction": "AI digital performance selection",
+          "observedAt": "2026-12-10"
+        },
+        "seenAt": "2026-12-10T02:58:08Z",
+        "validUntil": "2026-12-13T02:58:08Z"
+      }
+    ]
+  }
+}
