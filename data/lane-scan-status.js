@@ -2,9 +2,9 @@
 const LANE_SCAN_STATUS = Object.freeze({
   "instagram": {
     "batch": "2026-12-10-platform-followup",
-    "scannedAt": "2026-12-10T04:52:36Z",
-    "labelZh": "本次补更 4 条待核，距 5 条差 1 条",
-    "labelEn": "4 pending; 1 short",
+    "scannedAt": "2026-12-10T05:32:31Z",
+    "labelZh": "本次补更 5 条待核",
+    "labelEn": "5 new pending",
     "detailZh": "公开嵌入核到原帖播放、点赞与对应封面；完整审片待核。",
     "detailEn": "Native embeds confirm views, likes and matching art; full review pending."
   },
