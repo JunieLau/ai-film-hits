@@ -1,12 +1,12 @@
 // Scan time is separate from card addition time.
 const LANE_SCAN_STATUS = Object.freeze({
   "instagram": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮未上架新卡，距 5 条差 5 条",
-    "labelEn": "0 new pending / 5 below target",
-    "detailZh": "公开索引及创作者主页未找到本轮可核的新 Reel 原帖。",
-    "detailEn": "Public indexing and creator-page checks did not expose a qualifying new Reel permalink."
+    "batch": "2026-12-10-platform-followup",
+    "scannedAt": "2026-12-10T04:52:36Z",
+    "labelZh": "本次补更 4 条待核，距 5 条差 1 条",
+    "labelEn": "4 pending; 1 short",
+    "detailZh": "公开嵌入核到原帖播放、点赞与对应封面；完整审片待核。",
+    "detailEn": "Native embeds confirm views, likes and matching art; full review pending."
   },
   "x": {
     "batch": "2026-12-10",
@@ -25,12 +25,12 @@ const LANE_SCAN_STATUS = Object.freeze({
     "detailEn": "Matched Reddit posts against Redlisten snapshots; full playback and first releases pending."
   },
   "youtube": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮未上架新卡，距 5 条差 5 条",
-    "labelEn": "0 new pending / 5 below target",
-    "detailZh": "核到多支横屏短片的实际视频流尺寸，但原页播放量明显低于爆款门槛；排除竖屏和重复。",
-    "detailEn": "Verified actual landscape stream dimensions for several films but found far-below-threshold view counts; excluded vertical and repeat entries."
+    "batch": "2026-12-10-platform-followup",
+    "scannedAt": "2026-12-10T04:52:36Z",
+    "labelZh": "本次补更 5 条横屏待核",
+    "labelEn": "5 landscape pending",
+    "detailZh": "逐条核对原帖上传日期、视频流尺寸和播放量；不当正式榜新增。",
+    "detailEn": "Native upload dates, stream dimensions and view counts checked. Not formal chart additions."
   },
   "douyin": {
     "batch": "2026-12-10",
@@ -65,12 +65,12 @@ const LANE_SCAN_STATUS = Object.freeze({
     "detailEn": "Kept a traceable video lead; excluded older releases and duplicate/serial entries. Some native results hit a verification screen."
   },
   "xhs": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮未上架新卡，距 5 条差 5 条",
-    "labelEn": "0 new pending / 5 below target",
-    "detailZh": "公开搜索未取得可归属的近窗原帖、日期和封面；没有把别的平台作品搬到小红书栏。",
-    "detailEn": "Could not tie public discovery to a reliable new RedNote permalink and cover; no cross-platform substitution."
+    "batch": "2026-12-10-platform-followup",
+    "scannedAt": "2026-12-10T04:52:36Z",
+    "labelZh": "本次补查：未找到可上架的新原帖",
+    "labelEn": "No new attributable RedNote posts",
+    "detailZh": "站内搜索需登录；已复查公开索引，没有把其他平台作品计入。",
+    "detailEn": "Native search requires sign-in; public indexes checked. No works substituted from another platform."
   },
   "tutorials": {
     "batch": "2026-12-10",
