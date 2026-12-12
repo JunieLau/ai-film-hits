@@ -1,92 +1,92 @@
 // Scan time is separate from card addition time.
 const LANE_SCAN_STATUS = Object.freeze({
   "instagram": {
-    "batch": "2026-12-10-platform-followup",
-    "scannedAt": "2026-12-10T05:32:31Z",
-    "labelZh": "本次补更 5 条待核",
-    "labelEn": "5 new pending",
-    "detailZh": "公开嵌入核到原帖播放、点赞与对应封面；完整审片待核。",
-    "detailEn": "Native embeds confirm views, likes and matching art; full review pending."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 0 条待核，差 5 条",
+    "labelEn": "0 new pending / 5 below target",
+    "detailZh": "公开搜索未核到可归属的新作。",
+    "detailEn": "Public discovery yielded no attributable recent candidate ready for inclusion."
   },
   "x": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 1 条待核卡，距 5 条差 4 条",
-    "labelEn": "1 new pending / 4 below target",
-    "detailZh": "已定位新作品；多数候选缺原作者、转发和引用数据。",
-    "detailEn": "Native repost/quote counts and creator attribution remain incomplete."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 5 条待核",
+    "labelEn": "5 new pending",
+    "detailZh": "5 条可追溯线索，原平台计数或正片仍有缺项。",
+    "detailEn": "5 traceable leads; native metrics or playback still unverified."
   },
   "reddit": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 4 条待核卡，距 5 条差 1 条",
-    "labelEn": "4 new pending / 1 below target",
-    "detailZh": "对照 r/aivideo 原帖和 Redlisten 快照；完整播放、首发仍待核，剔除重复与移除帖。",
-    "detailEn": "Matched Reddit posts against Redlisten snapshots; full playback and first releases pending."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 0 条待核，差 5 条",
+    "labelEn": "0 new pending / 5 below target",
+    "detailZh": "搜到讨论、旧帖和已删除作品，未核到可发布的新作。",
+    "detailEn": "Original-post discovery found discussion, older items and a removed post; no suitable new work confirmed."
   },
   "youtube": {
-    "batch": "2026-12-10-platform-followup",
-    "scannedAt": "2026-12-10T04:52:36Z",
-    "labelZh": "本次补更 5 条横屏待核",
-    "labelEn": "5 landscape pending",
-    "detailZh": "逐条核对原帖上传日期、视频流尺寸和播放量；不当正式榜新增。",
-    "detailEn": "Native upload dates, stream dimensions and view counts checked. Not formal chart additions."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 0 条待核，差 5 条",
+    "labelEn": "0 new pending / 5 below target",
+    "detailZh": "发现候选，但未同时核到原片日期和真实横屏。",
+    "detailEn": "Discovery yielded aggregator additions, but did not establish recent original upload plus video dimensions."
   },
   "douyin": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 3 条待核卡，距 5 条差 2 条",
-    "labelEn": "3 new pending / 2 below target",
-    "detailZh": "取得带发布时间的原帖索引；原页未读取播放、原图和完整正片。",
-    "detailEn": "Indexed dates available; native counters, art and playback remain unreadable."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 1 条待核，差 4 条",
+    "labelEn": "1 new pending / 4 below target",
+    "detailZh": "1 条可追溯线索，原平台计数或正片仍有缺项。",
+    "detailEn": "1 traceable leads; native metrics or playback still unverified."
   },
   "douyin_series": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 3 条待核卡，距 5 条差 2 条",
-    "labelEn": "3 new pending / 2 below target",
-    "detailZh": "另查红果官方 AI 新剧榜及剧页；榜单数字是红果，不冒充抖音，完整播放待核。",
-    "detailEn": "Checked the official Hongguo new-drama chart and title pages. Metrics are from Hongguo, not Douyin; full playback pending."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 5 条待核",
+    "labelEn": "5 new pending",
+    "detailZh": "5 条可追溯线索，原平台计数或正片仍有缺项。",
+    "detailEn": "5 traceable leads; native metrics or playback still unverified."
   },
   "tiktok": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 5 条待核卡",
-    "labelEn": "5 new pending / 0 below target",
-    "detailZh": "有具体原帖和 12/09 第三方单条播放快照；原帖未能读出实时数字、首发或完整播放。",
-    "detailEn": "Exact permalinks and dated per-video third-party snapshots located; native metrics, original dates and playback pending."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 2 条待核，差 3 条",
+    "labelEn": "2 new pending / 3 below target",
+    "detailZh": "2 条可追溯线索，原平台计数或正片仍有缺项。",
+    "detailEn": "2 traceable leads; native metrics or playback still unverified."
   },
   "bilibili": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 1 条待核卡，距 5 条差 4 条",
-    "labelEn": "1 new pending / 4 below target",
-    "detailZh": "保留有单条播放证据的新线索，排除早期旧作、串集与重复候选；部分原页要求验证。",
-    "detailEn": "Kept a traceable video lead; excluded older releases and duplicate/serial entries. Some native results hit a verification screen."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 3 条待核，差 2 条",
+    "labelEn": "3 new pending / 2 below target",
+    "detailZh": "3 条可追溯线索，原平台计数或正片仍有缺项。",
+    "detailEn": "3 traceable leads; native metrics or playback still unverified."
   },
   "xhs": {
-    "batch": "2026-12-10-platform-followup",
-    "scannedAt": "2026-12-10T04:52:36Z",
-    "labelZh": "本次补查：未找到可上架的新原帖",
-    "labelEn": "No new attributable RedNote posts",
-    "detailZh": "站内搜索需登录；已复查公开索引，没有把其他平台作品计入。",
-    "detailEn": "Native search requires sign-in; public indexes checked. No works substituted from another platform."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 0 条待核，差 5 条",
+    "labelEn": "0 new pending / 5 below target",
+    "detailZh": "可定位的《紫罗兰之色》作品已在库，未核到不同的新原帖。",
+    "detailEn": "The attributable Violet episodes were already listed. No distinct new native post verified."
   },
   "tutorials": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 2 条待核卡，距 5 条差 3 条",
-    "labelEn": "2 new pending / 3 below target",
-    "detailZh": "有创作者制作说明和镜头拆解线索；完整流程和封面未核。",
-    "detailEn": "Located creator workflow accounts; complete walkthroughs and covers pending."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 1 条待核，差 4 条",
+    "labelEn": "1 new pending / 4 below target",
+    "detailZh": "1 条可追溯线索，原平台计数或正片仍有缺项。",
+    "detailEn": "1 traceable leads; native metrics or playback still unverified."
   },
   "filmmakers": {
-    "batch": "2026-12-10",
-    "scannedAt": "2026-12-10T02:58:08Z",
-    "labelZh": "本轮新增 4 条待核卡，距 5 条差 1 条",
-    "labelEn": "4 new pending / 1 below target",
-    "detailZh": "根据海影节获奖卡补了创作者线索；原生粉丝和完整播放待核。",
-    "detailEn": "Added creator leads tied to Hainan Gala distinctions; native follower counts and playback pending."
+    "batch": "2026-12-12",
+    "scannedAt": "2026-12-12T03:02:52.912Z",
+    "labelZh": "本轮新增 0 条待核，差 5 条",
+    "labelEn": "0 new pending / 5 below target",
+    "detailZh": "未核到粉丝数及代表作都可追溯的新电影人。",
+    "detailEn": "No new filmmaker profile with verified audience and representative work was confirmed."
   }
 });
 

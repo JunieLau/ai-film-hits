@@ -1,0 +1,477 @@
+{
+  "batch": "2026-12-12",
+  "scannedAt": "2026-12-12T03:02:52.912Z",
+  "timezone": "Asia/Shanghai",
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "公开搜索未核到可归属的新作。",
+      "routes": [
+        {
+          "url": "https://www.instagram.com/",
+          "result": "Public discovery yielded no attributable recent candidate ready for inclusion."
+        }
+      ]
+    },
+    "x": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "5 条可追溯线索，原平台计数或正片仍有缺项。",
+      "routes": [
+        {
+          "url": "https://www.waytoagi.com/p/gpt63-astra/#s8",
+          "result": "5 traceable leads; native metrics or playback still unverified."
+        }
+      ]
+    },
+    "reddit": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "搜到讨论、旧帖和已删除作品，未核到可发布的新作。",
+      "routes": [
+        {
+          "url": "https://www.reddit.com/r/aivideo/",
+          "result": "Original-post discovery found discussion, older items and a removed post; no suitable new work confirmed."
+        }
+      ]
+    },
+    "youtube": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "发现候选，但未同时核到原片日期和真实横屏。",
+      "routes": [
+        {
+          "url": "https://glu.tv/new/",
+          "result": "Discovery yielded aggregator additions, but did not establish recent original upload plus video dimensions."
+        }
+      ]
+    },
+    "douyin": {
+      "added": 0,
+      "visiblePendingAdded": 1,
+      "newCoverCount": 1,
+      "coverage": "limited",
+      "visibleGapToFive": 4,
+      "gapReason": "1 条可追溯线索，原平台计数或正片仍有缺项。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "result": "1 traceable leads; native metrics or playback still unverified."
+        }
+      ]
+    },
+    "douyin_series": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 4,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "5 条可追溯线索，原平台计数或正片仍有缺项。",
+      "routes": [
+        {
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "result": "5 traceable leads; native metrics or playback still unverified."
+        }
+      ]
+    },
+    "tiktok": {
+      "added": 0,
+      "visiblePendingAdded": 2,
+      "newCoverCount": 2,
+      "coverage": "limited",
+      "visibleGapToFive": 3,
+      "gapReason": "2 条可追溯线索，原平台计数或正片仍有缺项。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "result": "2 traceable leads; native metrics or playback still unverified."
+        }
+      ]
+    },
+    "bilibili": {
+      "added": 0,
+      "visiblePendingAdded": 3,
+      "newCoverCount": 3,
+      "coverage": "limited",
+      "visibleGapToFive": 2,
+      "gapReason": "3 条可追溯线索，原平台计数或正片仍有缺项。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "result": "3 traceable leads; native metrics or playback still unverified."
+        }
+      ]
+    },
+    "xhs": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "可定位的《紫罗兰之色》作品已在库，未核到不同的新原帖。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "result": "The attributable Violet episodes were already listed. No distinct new native post verified."
+        }
+      ]
+    },
+    "tutorials": {
+      "added": 0,
+      "visiblePendingAdded": 1,
+      "newCoverCount": 1,
+      "coverage": "limited",
+      "visibleGapToFive": 4,
+      "gapReason": "1 条可追溯线索，原平台计数或正片仍有缺项。",
+      "routes": [
+        {
+          "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+          "result": "1 traceable leads; native metrics or playback still unverified."
+        }
+      ]
+    },
+    "filmmakers": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "未核到粉丝数及代表作都可追溯的新电影人。",
+      "routes": [
+        {
+          "url": "https://glu.tv/new/this-month/",
+          "result": "No new filmmaker profile with verified audience and representative work was confirmed."
+        }
+      ]
+    }
+  },
+  "additions": {},
+  "visiblePending": {
+    "x": [
+      {
+        "id": "2131498828822085869",
+        "url": "https://x.com/lanshu/status/2131498828822085869",
+        "titleZh": "蓝书｜《逍遥游》",
+        "titleEn": "Lanshu | Free and Easy Wandering",
+        "noteZh": "受庄子启发的代码短片，把海浪、羽翼与云层写进程序。 WaytoAGI 有对应作品录屏与封面；原帖互动待核。",
+        "noteEn": "A Zhuangzi-inspired coded film with waves, wings and clouds. Matching demo and cover via WaytoAGI; native engagement unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://www.waytoagi.com/p/gpt63-astra/media/xv_xiaoyao.webp",
+        "coverSource": "https://www.waytoagi.com/p/gpt63-astra/media/xv_xiaoyao.webp",
+        "sourceEvidence": "https://www.waytoagi.com/p/gpt63-astra/#s8",
+        "publishedAt": "2026-12-11T21:18:16.781Z"
+      },
+      {
+        "id": "2131501244489564427",
+        "url": "https://x.com/lepadphone/status/2131501244489564427",
+        "titleZh": "padphone｜机械天体仪片头",
+        "titleEn": "padphone | Mechanical Orrery Title Film",
+        "noteZh": "用机械天体仪串起字幕和标志揭晓；是独立制作的模型介绍片，并非官方发布片。 WaytoAGI 有对应作品录屏与封面；原帖互动待核。",
+        "noteEn": "A mechanical orrery connects typography to a logo reveal; an independent model-introduction film. Matching demo and cover via WaytoAGI; native engagement unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://www.waytoagi.com/p/gpt63-astra/media/xv_pad6.webp",
+        "coverSource": "https://www.waytoagi.com/p/gpt63-astra/media/xv_pad6.webp",
+        "sourceEvidence": "https://www.waytoagi.com/p/gpt63-astra/#s8",
+        "publishedAt": "2026-12-11T21:27:52.721Z"
+      },
+      {
+        "id": "2131514939395408099",
+        "url": "https://x.com/lepadphone/status/2131514939395408099",
+        "titleZh": "padphone｜48 秒三维动态短片",
+        "titleEn": "padphone | 48-second 3D Motion Film",
+        "noteZh": "纯代码动态影片，和该作者的天体仪片头为不同视频。 WaytoAGI 有对应作品录屏与封面；原帖互动待核。",
+        "noteEn": "A separate code-driven 3D motion short, not the orrery film. Matching demo and cover via WaytoAGI; native engagement unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://www.waytoagi.com/p/gpt63-astra/media/xv_pad5.webp",
+        "coverSource": "https://www.waytoagi.com/p/gpt63-astra/media/xv_pad5.webp",
+        "sourceEvidence": "https://www.waytoagi.com/p/gpt63-astra/#s8",
+        "publishedAt": "2026-12-11T22:22:17.841Z"
+      },
+      {
+        "id": "2131492057311314319",
+        "url": "https://x.com/lepadphone/status/2131492057311314319",
+        "titleZh": "padphone｜16 秒动态设计小片",
+        "titleEn": "padphone | 16-second Motion Design Short",
+        "noteZh": "作者演示同一模型在 medium 档完成的另一支短片；耗时为作者自报。 WaytoAGI 有对应作品录屏与封面；原帖互动待核。",
+        "noteEn": "A separate short made at medium effort, per the creator; runtime of the task is self-reported. Matching demo and cover via WaytoAGI; native engagement unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://www.waytoagi.com/p/gpt63-astra/media/xv_pad7.webp",
+        "coverSource": "https://www.waytoagi.com/p/gpt63-astra/media/xv_pad7.webp",
+        "sourceEvidence": "https://www.waytoagi.com/p/gpt63-astra/#s8",
+        "publishedAt": "2026-12-11T20:51:22.327Z"
+      },
+      {
+        "id": "2131490904997515461",
+        "url": "https://x.com/notjazii/status/2131490904997515461",
+        "titleZh": "jazii｜15 秒纯代码动效",
+        "titleEn": "jazii | 15-second Code-only Motion Study",
+        "noteZh": "不导入外部素材的动态设计练习；制作耗时和成本未独立验证。 WaytoAGI 有对应作品录屏与封面；原帖互动待核。",
+        "noteEn": "A motion-design study reportedly made without external assets; time and cost are unverified. Matching demo and cover via WaytoAGI; native engagement unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://www.waytoagi.com/p/gpt63-astra/media/xv_motion.webp",
+        "coverSource": "https://www.waytoagi.com/p/gpt63-astra/media/xv_motion.webp",
+        "sourceEvidence": "https://www.waytoagi.com/p/gpt63-astra/#s8",
+        "publishedAt": "2026-12-11T20:46:47.594Z"
+      }
+    ],
+    "douyin_series": [
+      {
+        "id": "7716397252754820158",
+        "url": "https://hongguoduanju.com/detail?series_id=7716397252754820158",
+        "titleZh": "小满下乡之顽郎亦不负流年 第六季",
+        "titleEn": "Xiaoman in the Countryside, Season 6",
+        "noteZh": "红果 12/12 AI 新剧榜第 3：5800 万热度、49.5 万点赞（均非抖音数据）。以八十年代两家人的亲情为主线。 红果有剧页，非跨平台首发；未核抖音原帖与正片播放。 原封面暂缺。",
+        "noteEn": "Hongguo Dec 12 new AI drama chart #3: 5800 ten-thousand heat; 49.5 ten-thousand likes (not Douyin metrics). Hongguo listing confirmed; Douyin release and episode playback unverified. Cover unavailable.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+        "publishedAt": "2026-12-10T00:00:00+08:00",
+        "metricsEvidence": {
+          "source": "红果 AI 新剧榜",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedAt": "2026-12-12",
+          "likes": 495000,
+          "heat": 58000000
+        }
+      },
+      {
+        "id": "7715133848593386521",
+        "url": "https://hongguoduanju.com/detail?series_id=7715133848593386521",
+        "titleZh": "十年藏锋，一朝天下",
+        "titleEn": "A Decade Hiding His Edge",
+        "noteZh": "红果 12/12 AI 新剧榜第 5：5536 万热度、40.1 万点赞（均非抖音数据）。皇子长期装傻，赐婚后两人结盟。 红果有剧页，非跨平台首发；未核抖音原帖与正片播放。",
+        "noteEn": "Hongguo Dec 12 new AI drama chart #5: 5536 ten-thousand heat; 40.1 ten-thousand likes (not Douyin metrics). Hongguo listing confirmed; Douyin release and episode playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-13T16:00:00.000Z",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/76d7dceb97792b3129941b2015e8bccd~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802226948&x-signature=6H2AcSYWBArMmzGC27Syfj4oJCs%3D",
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/76d7dceb97792b3129941b2015e8bccd~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802226948&x-signature=6H2AcSYWBArMmzGC27Syfj4oJCs%3D",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+        "publishedAt": "2026-12-07T00:00:00+08:00",
+        "metricsEvidence": {
+          "source": "红果 AI 新剧榜",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedAt": "2026-12-12",
+          "likes": 401000,
+          "heat": 55360000
+        }
+      },
+      {
+        "id": "7715964236408556569",
+        "url": "https://hongguoduanju.com/detail?series_id=7715964236408556569",
+        "titleZh": "八零小夫妻，闷声赚大钱 第六季",
+        "titleEn": "A Young Couple’s 1980s Fortune, Season 6",
+        "noteZh": "红果 12/12 AI 新剧榜第 6：5425 万热度、27.3 万点赞（均非抖音数据）。年代创业题材，从甜品供货写到扩张生意。 红果有剧页，非跨平台首发；未核抖音原帖与正片播放。",
+        "noteEn": "Hongguo Dec 12 new AI drama chart #6: 5425 ten-thousand heat; 27.3 ten-thousand likes (not Douyin metrics). Hongguo listing confirmed; Douyin release and episode playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f80386e8ad26b58b3acc6b77a6f3e3ff~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802226885&x-signature=BYDh9UtYNRemmpcogprQuVFuYp0%3D",
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f80386e8ad26b58b3acc6b77a6f3e3ff~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802226885&x-signature=BYDh9UtYNRemmpcogprQuVFuYp0%3D",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+        "publishedAt": "2026-12-10T00:00:00+08:00",
+        "metricsEvidence": {
+          "source": "红果 AI 新剧榜",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedAt": "2026-12-12",
+          "likes": 273000,
+          "heat": 54250000
+        }
+      },
+      {
+        "id": "7716217267062590526",
+        "url": "https://hongguoduanju.com/detail?series_id=7716217267062590526",
+        "titleZh": "大明第一公李景隆的别样人生 11",
+        "titleEn": "The Other Life of Li Jinglong, Season 11",
+        "noteZh": "红果 12/12 AI 新剧榜第 7：5039 万热度、21.9 万点赞（均非抖音数据）。古装连载，以京城与甘州的朝堂矛盾并行。 红果有剧页，非跨平台首发；未核抖音原帖与正片播放。",
+        "noteEn": "Hongguo Dec 12 new AI drama chart #7: 5039 ten-thousand heat; 21.9 ten-thousand likes (not Douyin metrics). Hongguo listing confirmed; Douyin release and episode playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6c6712321e3760a6fcb6020fab769647~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802226885&x-signature=DL8wEQv%2Bsask8K7lUI0AGEdusfc%3D",
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6c6712321e3760a6fcb6020fab769647~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802226885&x-signature=DL8wEQv%2Bsask8K7lUI0AGEdusfc%3D",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+        "publishedAt": "2026-12-10T00:00:00+08:00",
+        "metricsEvidence": {
+          "source": "红果 AI 新剧榜",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedAt": "2026-12-12",
+          "likes": 219000,
+          "heat": 50390000
+        }
+      },
+      {
+        "id": "7714570923013049368",
+        "url": "https://hongguoduanju.com/detail?series_id=7714570923013049368",
+        "titleZh": "蹭饭的同事",
+        "titleEn": "The Dinner-Freeloading Coworker",
+        "noteZh": "红果 12/12 AI 新剧榜第 12：4883 万热度、12 万点赞（均非抖音数据）。职场冲突从同事反复逃单开始。 红果有剧页，非跨平台首发；未核抖音原帖与正片播放。",
+        "noteEn": "Hongguo Dec 12 new AI drama chart #12: 4883 ten-thousand heat; 12 ten-thousand likes (not Douyin metrics). Hongguo listing confirmed; Douyin release and episode playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-14T16:00:00.000Z",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ce358e0cddcffd41b4699390412fc0a8~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802223839&x-signature=odwM6rST3z2R4bdUeK4DfgtJsG0%3D",
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ce358e0cddcffd41b4699390412fc0a8~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802223839&x-signature=odwM6rST3z2R4bdUeK4DfgtJsG0%3D",
+        "sourceEvidence": "https://hongguoduanju.com/rank/new-ai-drama",
+        "publishedAt": "2026-12-08T00:00:00+08:00",
+        "metricsEvidence": {
+          "source": "红果 AI 新剧榜",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedAt": "2026-12-12",
+          "likes": 120000,
+          "heat": 48830000
+        }
+      }
+    ],
+    "bilibili": [
+      {
+        "id": "BV1YvkSzDENs",
+        "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
+        "titleZh": "她死在分手那天｜至冬",
+        "titleEn": "She Died the Day We Broke Up | Zhidong",
+        "noteZh": "爱情短片以分手当天的时间循环为钩子。 Gary 12/11 快照 168.1 万播放；原平台计数、首发及正片待核。",
+        "noteEn": "Gary Radar snapshot, Dec 11: 1,681,000 views. Native counts, original release and playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg",
+        "coverSource": "https://i2.hdslb.com/bfs/archive/6653a075254b1ae899ff9195e29117a74ce43bc8.jpg",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "observedAt": "2026-12-11",
+          "views": 1681000
+        }
+      },
+      {
+        "id": "BV1NuCczME1F",
+        "url": "https://www.bilibili.com/video/BV1NuCczME1F",
+        "titleZh": "薯条诞生记",
+        "titleEn": "The Origin of French Fries",
+        "noteZh": "围绕熟悉小吃设计起源小故事。 Gary 12/11 快照 166.4 万播放；原平台计数、首发及正片待核。",
+        "noteEn": "Gary Radar snapshot, Dec 11: 1,664,000 views. Native counts, original release and playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://i0.hdslb.com/bfs/archive/a8ca4b1252dd15ce67ee9dcb292dc69fd5d3e713.jpg",
+        "coverSource": "https://i0.hdslb.com/bfs/archive/a8ca4b1252dd15ce67ee9dcb292dc69fd5d3e713.jpg",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "observedAt": "2026-12-11",
+          "views": 1664000
+        }
+      },
+      {
+        "id": "BV1zwCizfEz9",
+        "url": "https://www.bilibili.com/video/BV1zwCizfEz9",
+        "titleZh": "泡芙是怎么发明的｜静候嘉音odear",
+        "titleEn": "How Cream Puffs Were Invented | odear",
+        "noteZh": "美食起源的荒诞喜剧，勿当史实。 Gary 12/11 快照 19.8 万播放；原平台计数、首发及正片待核。",
+        "noteEn": "Gary Radar snapshot, Dec 11: 198,000 views. Native counts, original release and playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://i0.hdslb.com/bfs/archive/a5eb283b0672e88e3a773a7864d263321eb1dc32.jpg",
+        "coverSource": "https://i0.hdslb.com/bfs/archive/a5eb283b0672e88e3a773a7864d263321eb1dc32.jpg",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "observedAt": "2026-12-11",
+          "views": 198000
+        }
+      }
+    ],
+    "tiktok": [
+      {
+        "id": "7717381389435358495",
+        "url": "https://www.tiktok.com/@ai.english.hub/video/7717381389435358495",
+        "titleZh": "草莓角色动画｜AI ENGLISH HUB",
+        "titleEn": "Strawberry Character Cartoon | AI ENGLISH HUB",
+        "noteZh": "以拟人化水果角色为主。 Gary 12/11 快照 80.9 万播放；原平台计数、首发及正片待核。",
+        "noteEn": "Gary Radar snapshot, Dec 11: 809,000 views. Native counts, original release and playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-11/071f1b4c2edd090a.jpg",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-11/071f1b4c2edd090a.jpg",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "observedAt": "2026-12-11",
+          "views": 809000
+        }
+      },
+      {
+        "id": "7716948316772207903",
+        "url": "https://www.tiktok.com/@ddailydoze/video/7716948316772207903",
+        "titleZh": "水果人物短动画｜Fruity Tales",
+        "titleEn": "Fruit Character Cartoon | Fruity Tales",
+        "noteZh": "拟人化水果角色的短动画。 Gary 12/11 快照 116.2 万播放；原平台计数、首发及正片待核。",
+        "noteEn": "Gary Radar snapshot, Dec 11: 1,162,000 views. Native counts, original release and playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-11/7bed434bf6f6e5a0.jpg",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-11/7bed434bf6f6e5a0.jpg",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "observedAt": "2026-12-11",
+          "views": 1162000
+        }
+      }
+    ],
+    "douyin": [
+      {
+        "id": "7716508030461381928",
+        "url": "https://www.douyin.com/video/7716508030461381928",
+        "titleZh": "风象与土象的情侣故事｜小椰漫画",
+        "titleEn": "Air and Earth: A Couple’s Story | Xiao Ye Manhua",
+        "noteZh": "用星座性格差反复制造情侣笑点。 Gary 12/11 快照 4.4 万赞；原平台计数、首发及正片待核。",
+        "noteEn": "Gary Radar snapshot, Dec 11: 44,000 likes. Native counts, original release and playback unverified.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-11/740dffff77df5da1.jpg",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-11/740dffff77df5da1.jpg",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+        "metricsEvidence": {
+          "source": "Gary’s AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-11/",
+          "observedAt": "2026-12-11",
+          "likes": 44000
+        }
+      }
+    ],
+    "tutorials": [
+      {
+        "id": "banana3-25d-parallax",
+        "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+        "titleZh": "猫宝｜单张图拆层做 2.5D 视差",
+        "titleEn": "Maobao | Single-image 2.5D Parallax",
+        "noteZh": "开源流程拆分透明图层，再做视差和遮挡补画；没有独立复现实测。 代码和用法见原仓库；该板未做完整复测。",
+        "noteEn": "Source and implementation notes are in the creator’s repository; not independently reproduced.",
+        "seenAt": "2026-12-12T03:02:38.051Z",
+        "validUntil": "2026-12-15T03:02:38.051Z",
+        "cover": "https://pbs.twimg.com/amplify_video_thumb/2130715413243625472/img/ijSkj6ewK1TNw4KA.jpg",
+        "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2130715413243625472/img/ijSkj6ewK1TNw4KA.jpg",
+        "sourceEvidence": "https://lab.ytdeepsea.com/radar/2026-12-11/"
+      }
+    ]
+  }
+}
