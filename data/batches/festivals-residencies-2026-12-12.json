@@ -1,0 +1,91 @@
+{
+  "checked": "2026-12-12",
+  "scope": "Film Festivals and Artist Residencies only",
+  "openCalls": [
+    {
+      "id": "hkust-pulsant-2027",
+      "nameZh": "香港科技大学 AI 电影节 2027 · Pulsant",
+      "nameEn": "HKUST AI Film Festival 2027 · Pulsant",
+      "status": "later",
+      "deadline": "2027-02-28",
+      "openUntil": "2027-02-28",
+      "closeAt": null,
+      "deadlineLabelZh": "2027 年 2 月 28 日截止（官网未写具体时刻及时区）",
+      "deadlineLabelEn": "28 February 2027; time and timezone not stated.",
+      "timezoneNote": "主办方征片页和报名平台均仅列日期。",
+      "url": "https://filmfreeway.com/HKUST-AI-Film",
+      "applyUrl": "https://filmfreeway.com/HKUST-AI-Film",
+      "sourceUrl": "https://aiff.hkust.edu.hk/",
+      "runtimeSource": "https://filmfreeway.com/HKUST-AI-Film",
+      "runtimeZh": "主竞赛横屏，须超过 3 分钟；学生单元须超过 1 分钟。",
+      "runtimeEn": "Main competition: horizontal films longer than 3 minutes. Student section: works longer than 1 minute.",
+      "feeNote": "两个单元均免费。",
+      "whyZh": "第三届面向全球征集 AI 影片，题材不限。须提交 AI 工具和制作流程 PDF，非英语对白须附英文字幕。往届已投作品不可重投。5 月 22–23 日拟在香港科大举办，日期暂定。",
+      "whyEn": "The third edition is open worldwide. Include a PDF documenting AI tools and the production workflow; add English subtitles to non-English dialogue. Prior-edition submissions are not eligible. Tentative dates: 22–23 May 2027 at HKUST.",
+      "fitNoteZh": "设亚洲在地文化奖，可关注以岭南为背景的横屏作品；合制片投稿前需确认完整授权。",
+      "tags": [
+        "AI专场",
+        "免费",
+        "亚洲"
+      ],
+      "aiPolicy": "explicit",
+      "prestige": 2,
+      "batch": "2026-12-12-festivals-residencies",
+      "sourceChecked": "2026-12-12",
+      "announcementAt": null,
+      "poster": "data/covers/festival-visual-hkust-2027.jpg",
+      "posterSource": "https://amc.hkust.edu.hk/events/call-submissions-3rd-hkust-ai-film-festival-pulsant"
+    }
+  ],
+  "screenings": [
+    {
+      "id": "news-mai-2026-programme",
+      "nameZh": "M.AI 国际 AI 短片节｜卡利亚里节目表",
+      "nameEn": "M.AI International AI Short Film Festival · Cagliari programme",
+      "category": "screening",
+      "dateStart": "2026-12-18",
+      "dateEnd": "2026-12-20",
+      "dateZone": "Europe/Rome",
+      "announcementAt": null,
+      "sourceChecked": "2026-12-12",
+      "source": "https://www.maifestival.org/#programme",
+      "cover": "data/covers/festival-visual-mai-2026-programme.jpg",
+      "coverSource": "https://www.maifestival.org/images/og-mai-2026.jpg",
+      "desc": "撒丁岛卡利亚里 Sa Manifattura 的三天线下展映，包括 AI 竞赛短片、动画专场，以及 Francesca Fini 的四部短片分享。12 月 18–20 日，节目以当地时间为准；征片已截止。"
+    }
+  ],
+  "residencies": [
+    {
+      "id": "watermill-summer-2027",
+      "name": "The Watermill Center · 国际夏季驻留 2027",
+      "deadline": "2026-12-22T23:59:00-05:00",
+      "source": "https://www.watermillcenter.org/summer/",
+      "apply": "https://watermillcenter.slideroom.com/#/login/program/91812/1HRvkLMYDZ",
+      "cover": "residencies/watermill-2026-programme.jpg",
+      "coverSource": "https://www.watermillcenter.org/wp-content/uploads/1-20260717_Watermill-Center_8134_Chloe-Bellemere-scaled.jpg",
+      "coverCredit": "© Chloé Bellemère／The Watermill Center，2026 夏季项目现场",
+      "policy": "https://www.watermillcenter.org/wp-content/uploads/WMC-Artist-AI-Policy-.pdf",
+      "sourceChecked": "2026-12-12"
+    }
+  ],
+  "notPublished": [
+    {
+      "name": "BISFF 2027 AI Competition",
+      "source": "https://bisff.org/eng/page/?pid=recruitment01",
+      "reason": "Official call and fee corroborated; separate AI submission form could not be independently opened. Official requirements page says Korea premiere in principle; earlier English notice differs."
+    }
+  ],
+  "recheckedNoDuplicate": [
+    "UPF +RAIN",
+    "Runway AIF",
+    "WAIFF Cannes",
+    "WAIFF London",
+    "WAIFF Napoli",
+    "Chroma Awards",
+    "OMNI ERRATA"
+  ],
+  "expiredEntriesPreserved": [
+    "Artefact × mk2 submissions",
+    "Jan van Eyck 2028"
+  ]
+}
