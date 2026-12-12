@@ -140,7 +140,7 @@ const LANE_SCAN_STATUS = Object.freeze({
       img.alt = row.titleZh;
       img.loading = "lazy";
       img.referrerPolicy = "no-referrer";
-      img.addEventListener("error", () => frame.remove(), {once:true});
+      img.addEventListener("error", () => { frame.hidden = true; }, {once:true});
       frame.append(img);
       a.append(frame);
     }
