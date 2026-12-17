@@ -177,50 +177,6 @@
       "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2132476047170195456/img/_vzYbTdnoebtTdQj.jpg"
     },
     {
-      "id": "2132275712455540912",
-      "url": "https://x.com/Khazix0918/status/2132275712455540912",
-      "titleZh": "Khazix｜92 秒复原圆明园",
-      "titleEn": "Khazix | Reconstructing the Old Summer Palace",
-      "noteZh": "12/14 上海首发日期（近七天补入）。FxTwitter 12/17 快照：2,182,824 帖文浏览、转发＋引用 2,038，非原站视频播放。作者从遗址逆推建筑与水景，自述用 Astra 代码搭场。历史复原准确度未独立核验。 全片听核待补。",
-      "noteEn": "Shanghai date Dec 14 (seven-day backfill). FxTwitter Dec 17: 2,182,824 post views and 2,038 reposts plus quotes, not platform video plays. The creator credits Astra with recreating architecture and fountains from ruins and references. Historical accuracy was not independently verified. Full audio review pending.",
-      "seenAt": "2026-12-17T02:44:17Z",
-      "validUntil": "2026-12-20T02:44:17Z",
-      "publishedAt": "2026-12-14T00:45:20Z",
-      "source": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
-      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/2132275712455540912.webp",
-      "metricsEvidence": [
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
-          "observedAt": "2026-12-17T02:44:17Z",
-          "metric": "views",
-          "value": 2182824
-        },
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
-          "observedAt": "2026-12-17T02:44:17Z",
-          "metric": "likes",
-          "value": 17091
-        },
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
-          "observedAt": "2026-12-17T02:44:17Z",
-          "metric": "shares",
-          "value": 1654
-        },
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
-          "observedAt": "2026-12-17T02:44:17Z",
-          "metric": "quotes",
-          "value": 384
-        }
-      ],
-      "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2132274300627615744/img/VoMjQD9BuK2ekEMx.jpg"
-    },
-    {
       "id": "2133178084585251178",
       "url": "https://x.com/Clinton22Roach/status/2133178084585251178",
       "titleZh": "Clinton Roach｜LEO DAS 同人短片",
@@ -307,51 +263,6 @@
       ],
       "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-15/JIN.jpg",
       "coverSource": "https://video.twimg.com/amplify_video/2132031763065212928/vid/avc1/832x464/QRyLTBIQRAYEfykT.mp4?tag=29",
-      "coverCredit": "作者 X 原视频约第 8 秒静帧 / Frame from creator’s native X video at ~8s"
-    },
-    {
-      "id": "2132077891601231922",
-      "url": "https://x.com/0xbisc/status/2132077891601231922",
-      "titleZh": "Latte｜《Runaway Coin》",
-      "titleEn": "Latte | Runaway Coin",
-      "noteZh": "第三方 X 快照（12/15）：6,682,815 浏览、11,804 赞，非视频播放。 用一枚硬币串起移动机位与空间变化。作者称可灵 4.5 Preview 单次生成、无剪辑，未独立复跑；创作者计划标记见原帖。",
-      "noteEn": "Third-party X snapshot (Dec 15): 6,682,815 post views and 11,804 likes, not video plays. A coin ties together camera movement and changes in space. The creator reports one Kling 4.5 Preview generation with no edit; not independently reproduced. Creator program tag is on the post.",
-      "seenAt": "2026-12-15T02:26:43Z",
-      "validUntil": "2026-12-18T02:26:43Z",
-      "source": "https://api.fxtwitter.com/0xbisc/status/2132077891601231922",
-      "publishedAt": "2026-12-13T11:39:16Z",
-      "metricsEvidence": [
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/0xbisc/status/2132077891601231922",
-          "observedAt": "2026-12-15T02:26:43Z",
-          "metric": "views",
-          "value": 6682815
-        },
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/0xbisc/status/2132077891601231922",
-          "observedAt": "2026-12-15T02:26:43Z",
-          "metric": "likes",
-          "value": 11804
-        },
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/0xbisc/status/2132077891601231922",
-          "observedAt": "2026-12-15T02:26:43Z",
-          "metric": "shares",
-          "value": 1037
-        },
-        {
-          "source": "FxTwitter / public snapshot",
-          "url": "https://api.fxtwitter.com/0xbisc/status/2132077891601231922",
-          "observedAt": "2026-12-15T02:26:43Z",
-          "metric": "quotes",
-          "value": 539
-        }
-      ],
-      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-15/Latte.jpg",
-      "coverSource": "https://video.twimg.com/amplify_video/2132077515493814272/vid/avc1/1900x1080/LEg0lbq-B70CyrWS.mp4?tag=29",
       "coverCredit": "作者 X 原视频约第 8 秒静帧 / Frame from creator’s native X video at ~8s"
     },
     {
