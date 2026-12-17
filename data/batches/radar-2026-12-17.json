@@ -1,0 +1,1395 @@
+{
+  "batch": "radar-2026-12-17",
+  "scannedAt": "2026-12-17T02:44:17Z",
+  "timezone": "Asia/Shanghai",
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "新增 0 条待核，差 5 条。公开主页及作品报道未核到近窗原生 Reel。",
+      "routes": [
+        {
+          "url": "https://www.instagram.com/dreamfall.art/",
+          "result": "Public creator watchlist returned profile shells without recent reel IDs."
+        },
+        {
+          "url": "https://sloptvnews.com/ai-shorts-broke-out-december-2026/",
+          "result": "Most mentions were older, on X or YouTube, or had no attributable new native Instagram link."
+        }
+      ],
+      "pending": []
+    },
+    "x": {
+      "added": 0,
+      "visiblePendingAdded": 6,
+      "newCoverCount": 6,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "新增 6 条待核，差 0 条。原帖与配图已找到；第三方帖文指标不是视频播放，完整听核待补。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-17/",
+          "result": "Recent candidate discovery; ads, product updates and duplicates rejected."
+        },
+        {
+          "url": "https://api.fxtwitter.com/axultan/status/2132441935650672660",
+          "result": "Cross-checked original post IDs, dates, matching CDN art and public snapshot."
+        }
+      ],
+      "pending": [
+        {
+          "id": "2132441935650672660",
+          "url": "https://x.com/axultan/status/2132441935650672660",
+          "titleZh": "漫画格变恋爱喜剧｜axultan",
+          "source": "https://api.fxtwitter.com/axultan/status/2132441935650672660",
+          "evidence": [
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/axultan/status/2132441935650672660",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 1314120
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/axultan/status/2132441935650672660",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 15181
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/axultan/status/2132441935650672660",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 1151
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/axultan/status/2132441935650672660",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "quotes",
+              "value": 39
+            }
+          ],
+          "missing": "12/14 上海首发日期。FxTwitter 12/17 快照：1,314,120 帖文浏览、转发＋引用 1,190，非原站视频播放。作者称 Astra＋Kling 4.5，把漫画分格做成对白表演片段。 全片听核待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "2132541064301199803",
+          "url": "https://x.com/FotachuARGUY/status/2132541064301199803",
+          "titleZh": "《海贼王》1199 话同人动画",
+          "source": "https://api.fxtwitter.com/FotachuARGUY/status/2132541064301199803",
+          "evidence": [
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/FotachuARGUY/status/2132541064301199803",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 4109654
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/FotachuARGUY/status/2132541064301199803",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 14002
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/FotachuARGUY/status/2132541064301199803",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 731
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/FotachuARGUY/status/2132541064301199803",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "quotes",
+              "value": 335
+            }
+          ],
+          "missing": "12/15 上海首发日期。FxTwitter 12/17 快照：4,109,654 帖文浏览、转发＋引用 1,066，非原站视频播放。作者称两个提示做出约 73 秒同人片段；非官方动画，也不当成一次生成。 全片听核待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "2132460956869705833",
+          "url": "https://x.com/socialwithaayan/status/2132460956869705833",
+          "titleZh": "Aayan｜30 秒 Seedance 电影小品",
+          "source": "https://api.fxtwitter.com/socialwithaayan/status/2132460956869705833",
+          "evidence": [
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/socialwithaayan/status/2132460956869705833",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 1338241
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/socialwithaayan/status/2132460956869705833",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 2279
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/socialwithaayan/status/2132460956869705833",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 214
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/socialwithaayan/status/2132460956869705833",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "quotes",
+              "value": 16
+            }
+          ],
+          "missing": "12/14 上海首发日期。FxTwitter 12/17 快照：1,338,241 帖文浏览、转发＋引用 230，非原站视频播放。作者注明 Astra 6.3＋Seedance 2.5，并有同帖制作线索。 全片听核待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "2132476147422355845",
+          "url": "https://x.com/abxxai/status/2132476147422355845",
+          "titleZh": "AB｜哥斯拉对金刚同人动作片段",
+          "source": "https://api.fxtwitter.com/abxxai/status/2132476147422355845",
+          "evidence": [
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/abxxai/status/2132476147422355845",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 363588
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/abxxai/status/2132476147422355845",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 3574
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/abxxai/status/2132476147422355845",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 288
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/abxxai/status/2132476147422355845",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "quotes",
+              "value": 42
+            }
+          ],
+          "missing": "12/14 上海首发日期。FxTwitter 12/17 快照：363,588 帖文浏览、转发＋引用 330，非原站视频播放。Astra 6.3 与 Seedance 2.5 的同人视觉实验，作者在原帖区分流程。 全片听核待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "2132275712455540912",
+          "url": "https://x.com/Khazix0918/status/2132275712455540912",
+          "titleZh": "Khazix｜92 秒复原圆明园",
+          "source": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
+          "evidence": [
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 2182824
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 17091
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 1654
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Khazix0918/status/2132275712455540912",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "quotes",
+              "value": 384
+            }
+          ],
+          "missing": "12/14 上海首发日期（近七天补入）。FxTwitter 12/17 快照：2,182,824 帖文浏览、转发＋引用 2,038，非原站视频播放。作者从遗址逆推建筑与水景，自述用 Astra 代码搭场。历史复原准确度未独立核验。 全片听核待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "2133178084585251178",
+          "url": "https://x.com/Clinton22Roach/status/2133178084585251178",
+          "titleZh": "Clinton Roach｜LEO DAS 同人短片",
+          "source": "https://api.fxtwitter.com/Clinton22Roach/status/2133178084585251178",
+          "evidence": [
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Clinton22Roach/status/2133178084585251178",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 369482
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Clinton22Roach/status/2133178084585251178",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 3890
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Clinton22Roach/status/2133178084585251178",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 1274
+            },
+            {
+              "source": "FxTwitter / public snapshot",
+              "url": "https://api.fxtwitter.com/Clinton22Roach/status/2133178084585251178",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "quotes",
+              "value": 38
+            }
+          ],
+          "missing": "12/16 上海首发日期。FxTwitter 12/17 快照：369,482 帖文浏览、转发＋引用 1,312，非原站视频播放。作者公开同人电影片段和 YouTube 同源入口，本轮只计 X 一次。 全片听核待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    },
+    "reddit": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "新增 5 条待核，差 0 条。已找到原帖与历史净分；存档不等于实时值，未完成全片听核。",
+      "routes": [
+        {
+          "url": "https://www.reddit.com/r/aivideo/top/?t=week",
+          "result": "Weekly views and related communities; excluded deleted, reposted and old hits."
+        },
+        {
+          "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yll2yh",
+          "result": "Community archival ID, original repost wording, date, counters and original preview."
+        }
+      ],
+      "pending": [
+        {
+          "id": "1ylqr4o",
+          "url": "https://www.reddit.com/r/aivideos/comments/1ylqr4o/this_is_how_i_die_part_2/",
+          "titleZh": "This is how I die (Part 2)｜第二集从郊区公园展开",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylqr4o",
+          "evidence": [
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylqr4o",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "score",
+              "value": 376
+            },
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylqr4o",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 45
+            }
+          ],
+          "missing": "12/16 上海首发日期。Arctic Shift 12/17 读取：档案净分 376、评论 45。第二集从郊区公园展开；非实时 Reddit 指标，未完成全片听核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "1ylur17",
+          "url": "https://www.reddit.com/r/aivideo/comments/1ylur17/the_odd_hours/",
+          "titleZh": "The Odd Hours｜黑白恐怖短片，封面突出老式电视里的眼睛",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylur17",
+          "evidence": [
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylur17",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "score",
+              "value": 95
+            },
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylur17",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 20
+            }
+          ],
+          "missing": "12/16 上海首发日期。Arctic Shift 12/17 读取：档案净分 95、评论 20。黑白恐怖短片，封面突出老式电视里的眼睛；非实时 Reddit 指标，未完成全片听核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "1ylp16n",
+          "url": "https://www.reddit.com/r/aivideo/comments/1ylp16n/mtv_should_bring_celebrity_deathmatch_back/",
+          "titleZh": "MTV should bring Celebrity Deathmatch back｜黏土电视擂台同人恶搞",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylp16n",
+          "evidence": [
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylp16n",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "score",
+              "value": 722
+            },
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylp16n",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 28
+            }
+          ],
+          "missing": "12/16 上海首发日期。Arctic Shift 12/17 读取：档案净分 722、评论 28。黏土电视擂台同人恶搞；非实时 Reddit 指标，未完成全片听核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "1yll2yh",
+          "url": "https://www.reddit.com/r/aivideo/comments/1yll2yh/labambajackywelles/",
+          "titleZh": "//:labamba/jackywelles｜用地铁场景介绍角色",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yll2yh",
+          "evidence": [
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yll2yh",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "score",
+              "value": 508
+            },
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yll2yh",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 33
+            }
+          ],
+          "missing": "12/16 上海首发日期。Arctic Shift 12/17 读取：档案净分 508、评论 33。用地铁场景介绍角色；非实时 Reddit 指标，未完成全片听核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "1ylecqr",
+          "url": "https://www.reddit.com/r/aivideo/comments/1ylecqr/bad_manners_by_jboogxcreative_me/",
+          "titleZh": "Bad Manners by jboogxcreative (me)｜JBOOG 自帖，鞋子和饱和画面构成视觉线索",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylecqr",
+          "evidence": [
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylecqr",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "score",
+              "value": 321
+            },
+            {
+              "source": "Arctic Shift historical Reddit snapshot",
+              "url": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylecqr",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 44
+            }
+          ],
+          "missing": "12/15 上海首发日期。Arctic Shift 12/17 读取：档案净分 321、评论 44。JBOOG 自帖，鞋子和饱和画面构成视觉线索；非实时 Reddit 指标，未完成全片听核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    },
+    "youtube": {
+      "added": 0,
+      "visiblePendingAdded": 3,
+      "newCoverCount": 3,
+      "coverage": "limited",
+      "visibleGapToFive": 2,
+      "gapReason": "新增 3 条待核，差 2 条。只收已核横屏流；其他候选是旧作、方屏或没有可核视频流。",
+      "routes": [
+        {
+          "url": "https://glu.tv/new/",
+          "result": "Used original upload dates, not catalogue addition dates; rejected old or square entries."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KffuRw4mm68",
+          "result": "Original watch-page metadata and stream dimensions; some remaining sources returned 429 or lacked streams."
+        }
+      ],
+      "pending": [
+        {
+          "id": "IFSjsXIu9wg",
+          "url": "https://youtu.be/IFSjsXIu9wg",
+          "titleZh": "ÆRIA｜ETHERSPHERE 官方 MV",
+          "source": "https://www.youtube.com/watch?v=IFSjsXIu9wg",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=IFSjsXIu9wg",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 199
+            }
+          ],
+          "missing": "12/12 上海首发日期（近七天补入）。YouTube 12/17 页面：199 次观看；视频流 1920×1080。哥特流行虚拟女团，把人声和色调当作同一世界的标识；热度未达正式线。",
+          "validUntil": "2026-12-18T23:57:39Z"
+        },
+        {
+          "id": "KffuRw4mm68",
+          "url": "https://youtu.be/KffuRw4mm68",
+          "titleZh": "当重力辞职｜Current State of Mind",
+          "source": "https://www.youtube.com/watch?v=KffuRw4mm68",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=KffuRw4mm68",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 10
+            }
+          ],
+          "missing": "12/13 上海首发日期（近七天补入）。YouTube 12/17 页面：10 次观看；视频流 3840×2160。用洗衣机、车流和街景把日常循环剪成荒诞 MV；热度未达正式线。",
+          "validUntil": "2026-12-19T16:09:52Z"
+        },
+        {
+          "id": "XMu-woe4pWs",
+          "url": "https://youtu.be/XMu-woe4pWs",
+          "titleZh": "HEART ON FIRE｜西班牙山火生成式短纪录片",
+          "source": "https://www.youtube.com/watch?v=XMu-woe4pWs",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=XMu-woe4pWs",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 13
+            }
+          ],
+          "missing": "12/11 上海首发日期（近七天补入）。YouTube 12/17 页面：13 次观看；视频流 1920×818。Runway Gen:48 作品，以 2025 年西班牙山火为题。生成镜头不是山火现场录像；热度未达正式线。",
+          "validUntil": "2026-12-17T17:27:59Z"
+        }
+      ]
+    },
+    "douyin": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "新增 5 条待核，差 0 条。原帖索引能定位作品；原生播放、匹配封面和完整审片仍受限。",
+      "routes": [
+        {
+          "url": "https://www.douyin.com/video/7719803056335041715",
+          "result": "Indexed native originals showed dates; direct pages returned the common verification shell."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-16/",
+          "result": "Independent discovery plus focused title search; excluded tool news, old videos and unrelated media."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7719803056335041715",
+          "url": "https://www.douyin.com/video/7719803056335041715",
+          "titleZh": "暗夜追逐｜vannocent",
+          "source": "https://www.douyin.com/video/7719803056335041715",
+          "evidence": [],
+          "missing": "12/16 上海首发日期。夜色追逐动画，原帖主打结尾反转。 抖音原帖索引可识别作品；原生播放、封面和完整审片待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719435453035777315",
+          "url": "https://www.douyin.com/video/7719435453035777315",
+          "titleZh": "Padi666｜原创女团 MV",
+          "source": "https://www.douyin.com/video/7719435453035777315",
+          "evidence": [],
+          "missing": "12/15 上海首发日期。约 2:42 的女团 MV，作者列可灵 4.5、Suno、ChatGPT。 抖音原帖索引可识别作品；原生播放、封面和完整审片待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719382491664863483",
+          "url": "https://www.douyin.com/video/7719382491664863483",
+          "titleZh": "一方禁行X｜可灵 4.5 动画试作",
+          "source": "https://www.douyin.com/video/7719382491664863483",
+          "evidence": [],
+          "missing": "12/15 上海首发日期。作者发布的动画试作；不把评论区点赞写成作品热度。 抖音原帖索引可识别作品；原生播放、封面和完整审片待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719749406748796326",
+          "url": "https://www.douyin.com/video/7719749406748796326",
+          "titleZh": "生活有时很苦，好在总有人偷偷给你加糖",
+          "source": "https://www.douyin.com/video/7719749406748796326",
+          "evidence": [],
+          "missing": "12/16 上海首发日期。发布页说以 AI 重现七个真实故事，真实性未独立核实。 抖音原帖索引可识别作品；原生播放、封面和完整审片待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719807968165891368",
+          "url": "https://www.douyin.com/video/7719807968165891368",
+          "titleZh": "头茬霜｜祖孙在霜里守橘子",
+          "source": "https://www.douyin.com/video/7719807968165891368",
+          "evidence": [],
+          "missing": "12/16 上海首发日期。故事围绕祖孙守霜、等橘子变甜。 抖音原帖索引可识别作品；原生播放、封面和完整审片待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    },
+    "douyin_series": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "新增 5 条待核，差 0 条。红果官方榜与海报可核；热度是红果口径，具体首发日和正片待核。",
+      "routes": [
+        {
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "result": "Signed public daily AI new drama ranking yielded unique official listings, exact catalogue covers and official rank heat."
+        },
+        {
+          "url": "https://hongguoduanju.com/rank/new-ai-drama?page=2",
+          "result": "Second page checked for breadth; detail endpoints showed the verification shell, so film and exact premiere remain pending."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7717597420170791998",
+          "url": "https://hongguoduanju.com/detail?series_id=7717597420170791998",
+          "titleZh": "欧洲流浪，终成球王第三季",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "evidence": [
+            {
+              "source": "Hongguo official AI New Dramas ranking",
+              "url": "https://hongguoduanju.com/rank/new-ai-drama",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "heat",
+              "value": 54630000
+            }
+          ],
+          "missing": "红果 12/17 AI 新剧榜：5463 万热度（不是抖音播放）。球队磨合与欧冠重逢如何串起比赛季。 红果标该榜为上架三天内；具体首发日与完整集画面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7717194229289602110",
+          "url": "https://hongguoduanju.com/detail?series_id=7717194229289602110",
+          "titleZh": "当家娘子，靠美食撑起全家第五季",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "evidence": [
+            {
+              "source": "Hongguo official AI New Dramas ranking",
+              "url": "https://hongguoduanju.com/rank/new-ai-drama",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "heat",
+              "value": 52980000
+            }
+          ],
+          "missing": "红果 12/17 AI 新剧榜：5298 万热度（不是抖音播放）。用厨艺经营与乡里互助推进人物成长。 红果标该榜为上架三天内；具体首发日与完整集画面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7718354431514774552",
+          "url": "https://hongguoduanju.com/detail?series_id=7718354431514774552",
+          "titleZh": "修仙五百年，地球才过一个暑假第三季",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "evidence": [
+            {
+              "source": "Hongguo official AI New Dramas ranking",
+              "url": "https://hongguoduanju.com/rank/new-ai-drama",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "heat",
+              "value": 49160000
+            }
+          ],
+          "missing": "红果 12/17 AI 新剧榜：4916 万热度（不是抖音播放）。都市玄幻由阵法围困引出家族谜题。 红果标该榜为上架三天内；具体首发日与完整集画面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7717140014789839897",
+          "url": "https://hongguoduanju.com/detail?series_id=7717140014789839897",
+          "titleZh": "青云有路：从寒门到首辅",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "evidence": [
+            {
+              "source": "Hongguo official AI New Dramas ranking",
+              "url": "https://hongguoduanju.com/rank/new-ai-drama",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "heat",
+              "value": 47340000
+            }
+          ],
+          "missing": "红果 12/17 AI 新剧榜：4734 万热度（不是抖音播放）。以科举、养育之恩与仕途展开古装成长线。 红果标该榜为上架三天内；具体首发日与完整集画面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7717907764793592857",
+          "url": "https://hongguoduanju.com/detail?series_id=7717907764793592857",
+          "titleZh": "春归云暖岁岁安",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama?page=2",
+          "evidence": [
+            {
+              "source": "Hongguo official AI New Dramas ranking",
+              "url": "https://hongguoduanju.com/rank/new-ai-drama?page=2",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "heat",
+              "value": 46640000
+            }
+          ],
+          "missing": "红果 12/17 AI 新剧榜：4664 万热度（非抖音播放）。以小貔貅化作少女、送压岁红包为叙事线；具体首发日和完整集待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    },
+    "tiktok": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "新增 5 条待核，差 0 条。第三方镜像有对应剧情与采样；原生数字、日期和同款封面未核。",
+      "routes": [
+        {
+          "url": "https://www.tiktok.com/@blinkdrama.app/video/7719080782626704654",
+          "result": "Original profile/video and oEmbed routes lacked public per-post data."
+        },
+        {
+          "url": "https://ttanon.com/@blinkdrama.app/video/7719080782626704654",
+          "result": "Matching public copies and text/transcripts, dates and third-party snapshots; native data still unavailable."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7719080782626704654",
+          "url": "https://www.tiktok.com/@blinkdrama.app/video/7719080782626704654",
+          "titleZh": "未来的自己劝她退婚",
+          "source": "https://ttanon.com/@blinkdrama.app/video/7719080782626704654",
+          "evidence": [
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719080782626704654",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 443000
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719080782626704654",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 26000
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719080782626704654",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 242
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719080782626704654",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 857
+            }
+          ],
+          "missing": "TTAnon 第三方快照（12/17 查阅）：约 443,000 播放、约 26,000 赞；镜像标 12/14。未来自己的警告被继姐发来的短信印证。 原站日期、指标和匹配封面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719721440378916110",
+          "url": "https://www.tiktok.com/@blinkdrama.app/video/7719721440378916110",
+          "titleZh": "只剩 36 美元，她遇见找妈妈的孩子",
+          "source": "https://ttanon.com/@blinkdrama.app/video/7719721440378916110",
+          "evidence": [
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719721440378916110",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 123000
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719721440378916110",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 12000
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719721440378916110",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 59
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@blinkdrama.app/video/7719721440378916110",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 129
+            }
+          ],
+          "missing": "TTAnon 第三方快照（12/17 查阅）：约 123,000 播放、约 12,000 赞；镜像标 12/16。用具体的钱数与孩子的请求迅速交代冲突。 原站日期、指标和匹配封面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719486582650064142",
+          "url": "https://www.tiktok.com/@twisttoons7/video/7719486582650064142",
+          "titleZh": "千亿美元兄妹反转",
+          "source": "https://ttanon.com/@twisttoons7/video/7719486582650064142",
+          "evidence": [
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@twisttoons7/video/7719486582650064142",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 289000
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@twisttoons7/video/7719486582650064142",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "likes",
+              "value": 15000
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@twisttoons7/video/7719486582650064142",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "comments",
+              "value": 78
+            },
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@twisttoons7/video/7719486582650064142",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "shares",
+              "value": 541
+            }
+          ],
+          "missing": "TTAnon 第三方快照（12/17 查阅）：约 289,000 播放、约 15,000 赞；镜像标 12/15。作者说明标注 AI 故事动画。 原站日期、指标和匹配封面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719275158514535694",
+          "url": "https://www.tiktok.com/@verabellrose/video/7719275158514535694",
+          "titleZh": "在救援抵达前，她一直握着陌生人的手",
+          "source": "https://ttanon.com/@verabellrose/video/7719275158514535694",
+          "evidence": [
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@verabellrose/video/7719275158514535694",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 35700
+            }
+          ],
+          "missing": "TTAnon 第三方快照（12/17 查阅）：约 35,700 播放；镜像标 12/14。简短的援救故事后接身份反转。 原站日期、指标和匹配封面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "7719545694494805261",
+          "url": "https://www.tiktok.com/@anemoia.film.studio/video/7719545694494805261",
+          "titleZh": "HAPPY WITHOUT ME 2｜平安夜",
+          "source": "https://ttanon.com/@anemoia.film.studio/video/7719545694494805261",
+          "evidence": [
+            {
+              "source": "TTAnon third-party TikTok snapshot",
+              "url": "https://ttanon.com/@anemoia.film.studio/video/7719545694494805261",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 23500
+            }
+          ],
+          "missing": "TTAnon 第三方快照（12/17 查阅）：约 23,500 播放；镜像标 12/15。作者明确标为 AI 微电影，第二部分由平安夜推动故事。 原站日期、指标和匹配封面待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    },
+    "bilibili": {
+      "added": 0,
+      "visiblePendingAdded": 4,
+      "newCoverCount": 1,
+      "coverage": "limited",
+      "visibleGapToFive": 1,
+      "gapReason": "新增 4 条待核，差 1 条。原帖索引与外部作品档案交叉找片；部分封面、原生指标或成片听核待补。",
+      "routes": [
+        {
+          "url": "https://www.bilibili.com/video/BV12NCyzfErn/",
+          "result": "Native indexed candidates; checked AV/BV alias dedup against the previous batch."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-16/",
+          "result": "Independent work-specific thumbnails and an indexed view snapshot; rejected a Dec 9 work."
+        }
+      ],
+      "pending": [
+        {
+          "id": "BV1m3CUz3EMA",
+          "url": "https://www.bilibili.com/video/BV1m3CUz3EMA/",
+          "titleZh": "月野AI｜尤里乌斯经典打戏 AI 版",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-16/",
+          "evidence": [
+            {
+              "source": "ytdeepsea December 16 indexed snapshot",
+              "url": "https://lab.ytdeepsea.com/radar/2026-12-16/",
+              "observedAt": "2026-12-16",
+              "metric": "views",
+              "value": 440000
+            }
+          ],
+          "missing": "12/16 第三方雷达记录 44 万播放快照，非 B 站已核实时数；可灵 4.5 同人打戏，原生首发时间和全片待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "BV12NCyzfErn",
+          "url": "https://www.bilibili.com/video/BV12NCyzfErn/",
+          "titleZh": "Astra × Blender｜《魔裁》动画短片",
+          "source": "https://www.bilibili.com/video/BV12NCyzfErn/",
+          "evidence": [],
+          "missing": "12/13 上海首发日期（近七天补入）。发布页自述用 Blender 制作动画，原生热度、封面和全片听核待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "BV1TaCfzBEAa",
+          "url": "https://www.bilibili.com/video/BV1TaCfzBEAa/",
+          "titleZh": "一句话生成代码动画｜创作者实测",
+          "source": "https://www.bilibili.com/video/BV1TaCfzBEAa/",
+          "evidence": [],
+          "missing": "12/12 上海首发日期（近七天补入）。原站标题明确是代码动画短片实测，正式播放和完整声音未核。",
+          "validUntil": "2026-12-19T02:25:13Z"
+        },
+        {
+          "id": "BV1JwC1zDEky",
+          "url": "https://www.bilibili.com/video/BV1JwC1zDEky/",
+          "titleZh": "《梦之海》动画场景｜Astra 代码演示",
+          "source": "https://www.bilibili.com/video/BV1JwC1zDEky/",
+          "evidence": [],
+          "missing": "12/13 上海首发日期（近七天补入）。作者在综合演示中以代码复现《梦之海》一场景，不当成独立成片；原生数字待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    },
+    "xhs": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "新增 0 条待核，差 5 条。站内公开搜索受限。其他平台出现的作品不冒充小红书原帖。",
+      "routes": [
+        {
+          "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%AF%E7%81%B54.5%20%E5%8A%A8%E7%94%BB",
+          "result": "Native search exposed no usable new original note IDs."
+        },
+        {
+          "url": "https://m.weibo.cn/2/detail/5376731441792844",
+          "result": "Exact-title corroboration for a cross-platform Seedance lead but not evidence of an original Xiaohongshu post."
+        }
+      ],
+      "pending": []
+    },
+    "tutorials": {
+      "added": 0,
+      "visiblePendingAdded": 6,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "新增 6 条待核，差 0 条。收实际分镜、连续性、草稿或失败点拆解；广告合作与原词限度按卡标明。",
+      "routes": [
+        {
+          "url": "https://www.youtube.com/watch?v=zEvcug1gF7I",
+          "result": "Original publication, 10-shot timed script example and limitations."
+        },
+        {
+          "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1ymqrit/bleach_fan_fight_made_on_higgsfield_with_kling_45/",
+          "result": "Separate first-person workflow notes and failure details."
+        }
+      ],
+      "pending": [
+        {
+          "id": "zEvcug1gF7I",
+          "url": "https://youtu.be/zEvcug1gF7I",
+          "titleZh": "Kling 4.5｜45 秒返乡动画怎么写",
+          "source": "https://www.youtube.com/watch?v=zEvcug1gF7I",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=zEvcug1gF7I",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 572
+            }
+          ],
+          "missing": "12/16 上海首发日期。YouTube 12/17 页面：572 次观看；视频流 1080×1920。用镜头顺序、对白和配乐来写一次生成；这是教程栏，画面为竖屏。完整提示词是否公开待核。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "UQ1K9OV1sEo",
+          "url": "https://youtu.be/UQ1K9OV1sEo",
+          "titleZh": "Kling 4.5｜先草稿再做 1080p",
+          "source": "https://www.youtube.com/watch?v=UQ1K9OV1sEo",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=UQ1K9OV1sEo",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 891
+            }
+          ],
+          "missing": "12/15 上海首发日期。YouTube 12/17 页面：891 次观看；视频流 3840×2160。葡语实做，比较草稿和最终输出，有合作优惠说明。不是无推广的独立基准。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "0pHRkRB-1lE",
+          "url": "https://youtu.be/0pHRkRB-1lE",
+          "titleZh": "Kling 4.5｜13 分钟动画实测",
+          "source": "https://www.youtube.com/watch?v=0pHRkRB-1lE",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=0pHRkRB-1lE",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 19160
+            }
+          ],
+          "missing": "12/16 上海首发日期。YouTube 12/17 页面：19,160 次观看；视频流 2560×1440。逐段展示动画制作与检查输出，有商业推广时以视频说明为准。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "kePXEj5mfl0",
+          "url": "https://youtu.be/kePXEj5mfl0",
+          "titleZh": "Kling 4.5｜动画镜头拆解",
+          "source": "https://www.youtube.com/watch?v=kePXEj5mfl0",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=kePXEj5mfl0",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 11501
+            }
+          ],
+          "missing": "12/16 上海首发日期。YouTube 12/17 页面：11,501 次观看；视频流 1080×1920。作者把参考图与镜头说明分开；未把示例当成他人的原提示词。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "kling45-bleach-workflow",
+          "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1ymqrit/bleach_fan_fight_made_on_higgsfield_with_kling_45/",
+          "titleZh": "《死神》同人打戏｜可灵 4.5 制作复盘",
+          "source": "https://www.reddit.com/r/HiggsfieldAI/comments/1ymqrit/bleach_fan_fight_made_on_higgsfield_with_kling_45/",
+          "evidence": [],
+          "missing": "作者公开测试中的有效做法和失败点。不是官方教程，独立核查及全片声音待补。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "CkUseb96PyY",
+          "url": "https://youtu.be/CkUseb96PyY",
+          "titleZh": "Kling 4.5｜首尾帧、运镜和多镜生成",
+          "source": "https://www.youtube.com/watch?v=CkUseb96PyY",
+          "evidence": [
+            {
+              "source": "YouTube original public video",
+              "url": "https://www.youtube.com/watch?v=CkUseb96PyY",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "views",
+              "value": 3584
+            }
+          ],
+          "missing": "12/15 上海首发日期。YouTube 12/17 页面：3,584 次观看；视频流 1920×1080。西语教程：对照一图和首尾帧两条流程，先做 480p 草稿；有推广链接。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    },
+    "filmmakers": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "新增 5 条待核，差 0 条。原生主页与代表作已对应；第三方作品播放不是粉丝，未进正式排名。",
+      "routes": [
+        {
+          "url": "https://glu.tv/new/",
+          "result": "Reverse-searched current catalogue entries for creators and original native channels."
+        },
+        {
+          "url": "https://isaacrodriguez.ai/portfolio",
+          "result": "Original creator portfolio checked separately; follower counts still not verified."
+        }
+      ],
+      "pending": [
+        {
+          "id": "UCbgnpkwruWFkAvmI5xSbFxQ",
+          "url": "https://www.youtube.com/channel/UCbgnpkwruWFkAvmI5xSbFxQ",
+          "titleZh": "Polar Eyes｜Vasily Zhitlow",
+          "source": "https://glu.tv/creators/polar-eyes/",
+          "evidence": [
+            {
+              "source": "glu.tv representative-work snapshot",
+              "url": "https://glu.tv/creators/polar-eyes/",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "representativeWorkViews",
+              "value": 111000
+            }
+          ],
+          "missing": "glu.tv 12/17 查阅：代表作约 111,000 播放（第三方作品快照，非粉丝数）。《The Patch》代表作，发现于 12/15 的第三方选录。 原生粉丝与近窗首发待核，不列正式名次。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "UClrCJs840GZWq5oY0FCn9JA",
+          "url": "https://www.youtube.com/channel/UClrCJs840GZWq5oY0FCn9JA",
+          "titleZh": "Hprod Studio｜WARDEN",
+          "source": "https://glu.tv/creators/hprod-studio-warden/",
+          "evidence": [
+            {
+              "source": "glu.tv representative-work snapshot",
+              "url": "https://glu.tv/creators/hprod-studio-warden/",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "representativeWorkViews",
+              "value": 105000
+            }
+          ],
+          "missing": "glu.tv 12/17 查阅：代表作约 105,000 播放（第三方作品快照，非粉丝数）。奇幻微短片《The Gift》于 12/17 被目录收录。 原生粉丝与近窗首发待核，不列正式名次。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "UCJgzQGNlyrSDOc7wK9UommA",
+          "url": "https://www.youtube.com/channel/UCJgzQGNlyrSDOc7wK9UommA",
+          "titleZh": "Ulfi Love｜拾获录像科幻",
+          "source": "https://glu.tv/creators/ulfi-love/",
+          "evidence": [
+            {
+              "source": "glu.tv representative-work snapshot",
+              "url": "https://glu.tv/creators/ulfi-love/",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "representativeWorkViews",
+              "value": 32000
+            }
+          ],
+          "missing": "glu.tv 12/17 查阅：代表作约 32,000 播放（第三方作品快照，非粉丝数）。《Am I Still in the Copying Process?》用拾获录像讲科幻。 原生粉丝与近窗首发待核，不列正式名次。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "isaacrodriguez.ai/portfolio",
+          "url": "https://isaacrodriguez.ai/portfolio",
+          "titleZh": "Isaac Rodriguez｜恐怖影像",
+          "source": "https://glu.tv/new/",
+          "evidence": [
+            {
+              "source": "glu.tv representative-work snapshot",
+              "url": "https://glu.tv/new/",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "representativeWorkViews",
+              "value": 13000
+            }
+          ],
+          "missing": "glu.tv 12/17 查阅：代表作约 13,000 播放（第三方作品快照，非粉丝数）。作品集中的恐怖创作可与《The Other Woman》对照。 原生粉丝与近窗首发待核，不列正式名次。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        },
+        {
+          "id": "UCv8459ZdgDhPfb1hiP59Uxg",
+          "url": "https://www.youtube.com/channel/UCv8459ZdgDhPfb1hiP59Uxg",
+          "titleZh": "Chris & Crystal AI Art｜蒸汽朋克空间",
+          "source": "https://glu.tv/new/",
+          "evidence": [
+            {
+              "source": "glu.tv representative-work snapshot",
+              "url": "https://glu.tv/new/",
+              "observedAt": "2026-12-17T02:44:17Z",
+              "metric": "representativeWorkViews",
+              "value": 73000
+            }
+          ],
+          "missing": "glu.tv 12/17 查阅：代表作约 73,000 播放（第三方作品快照，非粉丝数）。蒸汽朋克夜行列车作为风格样片；栏目发现日期不是首发。 原生粉丝与近窗首发待核，不列正式名次。",
+          "validUntil": "2026-12-20T02:44:17Z"
+        }
+      ]
+    }
+  },
+  "additions": {
+    "instagram": [],
+    "x": [],
+    "reddit": [],
+    "youtube": [],
+    "douyin": [],
+    "douyin_series": [],
+    "tiktok": [],
+    "bilibili": [],
+    "xhs": [],
+    "tutorials": [],
+    "filmmakers": []
+  },
+  "publishedPending": {
+    "instagram": [],
+    "x": [
+      {
+        "id": "2132441935650672660",
+        "url": "https://x.com/axultan/status/2132441935650672660",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/2132441935650672660.webp"
+      },
+      {
+        "id": "2132541064301199803",
+        "url": "https://x.com/FotachuARGUY/status/2132541064301199803",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/2132541064301199803.webp"
+      },
+      {
+        "id": "2132460956869705833",
+        "url": "https://x.com/socialwithaayan/status/2132460956869705833",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/2132460956869705833.webp"
+      },
+      {
+        "id": "2132476147422355845",
+        "url": "https://x.com/abxxai/status/2132476147422355845",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/2132476147422355845.webp"
+      },
+      {
+        "id": "2132275712455540912",
+        "url": "https://x.com/Khazix0918/status/2132275712455540912",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/2132275712455540912.webp"
+      },
+      {
+        "id": "2133178084585251178",
+        "url": "https://x.com/Clinton22Roach/status/2133178084585251178",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/2133178084585251178.webp"
+      }
+    ],
+    "reddit": [
+      {
+        "id": "1ylqr4o",
+        "url": "https://www.reddit.com/r/aivideos/comments/1ylqr4o/this_is_how_i_die_part_2/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/1ylqr4o.webp"
+      },
+      {
+        "id": "1ylur17",
+        "url": "https://www.reddit.com/r/aivideo/comments/1ylur17/the_odd_hours/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/1ylur17.webp"
+      },
+      {
+        "id": "1ylp16n",
+        "url": "https://www.reddit.com/r/aivideo/comments/1ylp16n/mtv_should_bring_celebrity_deathmatch_back/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/1ylp16n.webp"
+      },
+      {
+        "id": "1yll2yh",
+        "url": "https://www.reddit.com/r/aivideo/comments/1yll2yh/labambajackywelles/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/1yll2yh.webp"
+      },
+      {
+        "id": "1ylecqr",
+        "url": "https://www.reddit.com/r/aivideo/comments/1ylecqr/bad_manners_by_jboogxcreative_me/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/1ylecqr.webp"
+      }
+    ],
+    "youtube": [
+      {
+        "id": "IFSjsXIu9wg",
+        "url": "https://youtu.be/IFSjsXIu9wg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/IFSjsXIu9wg.webp"
+      },
+      {
+        "id": "KffuRw4mm68",
+        "url": "https://youtu.be/KffuRw4mm68",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/KffuRw4mm68.webp"
+      },
+      {
+        "id": "XMu-woe4pWs",
+        "url": "https://youtu.be/XMu-woe4pWs",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/XMu-woe4pWs.webp"
+      }
+    ],
+    "douyin": [
+      {
+        "id": "7719803056335041715",
+        "url": "https://www.douyin.com/video/7719803056335041715",
+        "cover": null
+      },
+      {
+        "id": "7719435453035777315",
+        "url": "https://www.douyin.com/video/7719435453035777315",
+        "cover": null
+      },
+      {
+        "id": "7719382491664863483",
+        "url": "https://www.douyin.com/video/7719382491664863483",
+        "cover": null
+      },
+      {
+        "id": "7719749406748796326",
+        "url": "https://www.douyin.com/video/7719749406748796326",
+        "cover": null
+      },
+      {
+        "id": "7719807968165891368",
+        "url": "https://www.douyin.com/video/7719807968165891368",
+        "cover": null
+      }
+    ],
+    "douyin_series": [
+      {
+        "id": "7717597420170791998",
+        "url": "https://hongguoduanju.com/detail?series_id=7717597420170791998",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/7717597420170791998.webp"
+      },
+      {
+        "id": "7717194229289602110",
+        "url": "https://hongguoduanju.com/detail?series_id=7717194229289602110",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/7717194229289602110.webp"
+      },
+      {
+        "id": "7718354431514774552",
+        "url": "https://hongguoduanju.com/detail?series_id=7718354431514774552",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/7718354431514774552.webp"
+      },
+      {
+        "id": "7717140014789839897",
+        "url": "https://hongguoduanju.com/detail?series_id=7717140014789839897",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/7717140014789839897.webp"
+      },
+      {
+        "id": "7717907764793592857",
+        "url": "https://hongguoduanju.com/detail?series_id=7717907764793592857",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/7717907764793592857.webp"
+      }
+    ],
+    "tiktok": [
+      {
+        "id": "7719080782626704654",
+        "url": "https://www.tiktok.com/@blinkdrama.app/video/7719080782626704654",
+        "cover": null
+      },
+      {
+        "id": "7719721440378916110",
+        "url": "https://www.tiktok.com/@blinkdrama.app/video/7719721440378916110",
+        "cover": null
+      },
+      {
+        "id": "7719486582650064142",
+        "url": "https://www.tiktok.com/@twisttoons7/video/7719486582650064142",
+        "cover": null
+      },
+      {
+        "id": "7719275158514535694",
+        "url": "https://www.tiktok.com/@verabellrose/video/7719275158514535694",
+        "cover": null
+      },
+      {
+        "id": "7719545694494805261",
+        "url": "https://www.tiktok.com/@anemoia.film.studio/video/7719545694494805261",
+        "cover": null
+      }
+    ],
+    "bilibili": [
+      {
+        "id": "BV1m3CUz3EMA",
+        "url": "https://www.bilibili.com/video/BV1m3CUz3EMA/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/BV1m3CUz3EMA.webp"
+      },
+      {
+        "id": "BV12NCyzfErn",
+        "url": "https://www.bilibili.com/video/BV12NCyzfErn/",
+        "cover": null
+      },
+      {
+        "id": "BV1TaCfzBEAa",
+        "url": "https://www.bilibili.com/video/BV1TaCfzBEAa/",
+        "cover": null
+      },
+      {
+        "id": "BV1JwC1zDEky",
+        "url": "https://www.bilibili.com/video/BV1JwC1zDEky/",
+        "cover": null
+      }
+    ],
+    "xhs": [],
+    "tutorials": [
+      {
+        "id": "zEvcug1gF7I",
+        "url": "https://youtu.be/zEvcug1gF7I",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/zEvcug1gF7I.webp"
+      },
+      {
+        "id": "UQ1K9OV1sEo",
+        "url": "https://youtu.be/UQ1K9OV1sEo",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/UQ1K9OV1sEo.webp"
+      },
+      {
+        "id": "0pHRkRB-1lE",
+        "url": "https://youtu.be/0pHRkRB-1lE",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/0pHRkRB-1lE.webp"
+      },
+      {
+        "id": "kePXEj5mfl0",
+        "url": "https://youtu.be/kePXEj5mfl0",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/kePXEj5mfl0.webp"
+      },
+      {
+        "id": "kling45-bleach-workflow",
+        "url": "https://www.reddit.com/r/HiggsfieldAI/comments/1ymqrit/bleach_fan_fight_made_on_higgsfield_with_kling_45/",
+        "cover": null
+      },
+      {
+        "id": "CkUseb96PyY",
+        "url": "https://youtu.be/CkUseb96PyY",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/CkUseb96PyY.webp"
+      }
+    ],
+    "filmmakers": [
+      {
+        "id": "UCbgnpkwruWFkAvmI5xSbFxQ",
+        "url": "https://www.youtube.com/channel/UCbgnpkwruWFkAvmI5xSbFxQ",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/UCbgnpkwruWFkAvmI5xSbFxQ.webp"
+      },
+      {
+        "id": "UClrCJs840GZWq5oY0FCn9JA",
+        "url": "https://www.youtube.com/channel/UClrCJs840GZWq5oY0FCn9JA",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/UClrCJs840GZWq5oY0FCn9JA.webp"
+      },
+      {
+        "id": "UCJgzQGNlyrSDOc7wK9UommA",
+        "url": "https://www.youtube.com/channel/UCJgzQGNlyrSDOc7wK9UommA",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/UCJgzQGNlyrSDOc7wK9UommA.webp"
+      },
+      {
+        "id": "isaacrodriguez.ai/portfolio",
+        "url": "https://isaacrodriguez.ai/portfolio",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/isaacrodriguez-ai-portfolio.webp"
+      },
+      {
+        "id": "UCv8459ZdgDhPfb1hiP59Uxg",
+        "url": "https://www.youtube.com/channel/UCv8459ZdgDhPfb1hiP59Uxg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/radar-2026-12-17/UCv8459ZdgDhPfb1hiP59Uxg.webp"
+      }
+    ]
+  },
+  "held": [
+    {
+      "id": "youtube-aspect",
+      "reason": "Recent catalogue additions with old dates or square streams were excluded; remaining candidates had no verifiable stream."
+    },
+    {
+      "id": "bilibili-alias",
+      "reason": "Edinburgh AV ID aliases the existing BV upload; removed from new candidates."
+    },
+    {
+      "id": "instagram-xhs",
+      "reason": "No new attributable native film link after independent routes."
+    }
+  ]
+}
