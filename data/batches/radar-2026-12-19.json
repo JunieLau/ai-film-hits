@@ -1,0 +1,579 @@
+{
+  "batch": "2026-12-19",
+  "scannedAt": "2026-12-19T02:28:21Z",
+  "timezone": "Asia/Shanghai",
+  "status": "partial",
+  "sections": {
+    "x": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。原帖可定位；第三方快照不是平台实时指标，部分作品只核到选段。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-18/",
+          "result": "Trending creator leads and cross-posts distinguished."
+        },
+        {
+          "url": "https://www.evalcases.com/cases/seamless-loop-flying-ships-and-scenes-kling",
+          "result": "Independent copy ties the preview and metric snapshot to its X source."
+        }
+      ],
+      "pending": [
+        {
+          "id": "2133430255956242635",
+          "url": "https://x.com/uma87z/status/2133430255956242635",
+          "source": "https://api.fxtwitter.com/uma87z/status/2133430255956242635",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：1,422,567 帖文浏览、9,656 赞，转发＋引用 971。作者发出的动画实验，具体设定和原提示词待核。 来源日期 2026-12-17。"
+        },
+        {
+          "id": "2133374420739616819",
+          "url": "https://x.com/am10259/status/2133374420739616819",
+          "source": "https://api.fxtwitter.com/am10259/status/2133374420739616819",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：966,393 帖文浏览、10,798 赞，转发＋引用 1,058。原帖为动画实验；作者制作过程与完整成片待核。 来源日期 2026-12-17。"
+        },
+        {
+          "id": "2133494409102831873",
+          "url": "https://x.com/studio_yebisu/status/2133494409102831873",
+          "source": "https://api.fxtwitter.com/studio_yebisu/status/2133494409102831873",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：49,013 帖文浏览、542 赞，转发＋引用 79。作者称用三段生成接成连续循环；未公开原提示词。 来源日期 2026-12-17。"
+        },
+        {
+          "id": "2133674961445224802",
+          "url": "https://x.com/Poulk_wgman/status/2133674961445224802",
+          "source": "https://api.fxtwitter.com/Poulk_wgman/status/2133674961445224802",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：48,152 帖文浏览、1,022 赞，转发＋引用 138。天台动作选段，蓝金双色区分攻防；不写成独立短片，原提示词待核。 来源日期 2026-12-17。"
+        },
+        {
+          "id": "2133297995336872445",
+          "url": "https://x.com/luizao_editor/status/2133297995336872445",
+          "source": "https://api.fxtwitter.com/luizao_editor/status/2133297995336872445",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：75,809 帖文浏览、1,417 赞，转发＋引用 83。作者用 Astra 和 Kling 测试眼神与神态反差；是测试，不是独立成片。 来源日期 2026-12-16。"
+        }
+      ]
+    },
+    "douyin": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。单条原帖可定位，发布日来自索引，原生数据和完整播放待核。",
+      "routes": [
+        {
+          "url": "https://www.douyin.com/video/7720682049463455016",
+          "result": "Indexed creator post for recent family animation."
+        },
+        {
+          "url": "https://www.douyin.com/video/7720367173609369679",
+          "result": "Indexed second creator source for a distinct youth story."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7720682049463455016",
+          "url": "https://www.douyin.com/video/7720682049463455016",
+          "source": "https://www.douyin.com/video/7720682049463455016",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "家庭叙事动画第 2 集。 公开索引日期；原生播放、封面和完整视频待核。 来源日期 2026-12-19。"
+        },
+        {
+          "id": "7720323880186957110",
+          "url": "https://www.douyin.com/video/7720323880186957110",
+          "source": "https://www.douyin.com/video/7720323880186957110",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "作者标注的原创 AI 情感微动画。 公开索引日期；原生播放、封面和完整视频待核。 来源日期 2026-12-18。"
+        },
+        {
+          "id": "7719813074454105379",
+          "url": "https://www.douyin.com/video/7719813074454105379",
+          "source": "https://www.douyin.com/video/7719813074454105379",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "四十多岁的家庭主妇走上舞蹈节目舞台；片段。 公开索引日期；原生播放、封面和完整视频待核。 来源日期 2026-12-18。"
+        },
+        {
+          "id": "7720367173609369679",
+          "url": "https://www.douyin.com/video/7720367173609369679",
+          "source": "https://www.douyin.com/video/7720367173609369679",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "独立制作的校园故事动画改编。 公开索引日期；原生播放、封面和完整视频待核。 来源日期 2026-12-18。"
+        },
+        {
+          "id": "7720627917051029851",
+          "url": "https://www.douyin.com/video/7720627917051029851",
+          "source": "https://www.douyin.com/video/7720627917051029851",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "自制民间故事 AI 动画，上集。 公开索引日期；原生播放、封面和完整视频待核。 来源日期 2026-12-18。"
+        }
+      ]
+    },
+    "douyin_series": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 4,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。红果官方热度与上线日可核，不是抖音数据；完整正片未核。",
+      "routes": [
+        {
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "result": "Official new AI drama chart."
+        },
+        {
+          "url": "https://hongguoduanju.com/detail?series_id=7718014337331252286",
+          "result": "Official title and poster evidence."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7718014337331252286",
+          "url": "https://hongguoduanju.com/detail?series_id=7718014337331252286",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 红果官方榜：5,515 万热度、224,000 赞；平台列 123 集。原生抖音数据与完整正片待核，非制作质量认证。 红果上线 2026-12-17（非抖音首发）。"
+        },
+        {
+          "id": "7717507315380800537",
+          "url": "https://hongguoduanju.com/detail?series_id=7717507315380800537",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2026-12-19T16:00:00Z",
+          "noteZh": "12/19 红果官方榜：5,376 万热度、314,000 赞；平台列 100 集。原生抖音数据与完整正片待核，非制作质量认证。 红果上线 2026-12-13（非抖音首发）。"
+        },
+        {
+          "id": "7717562291507448894",
+          "url": "https://hongguoduanju.com/detail?series_id=7717562291507448894",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2026-12-21T16:00:00Z",
+          "noteZh": "12/19 红果官方榜：5,040 万热度、174,000 赞；平台列 93 集。原生抖音数据与完整正片待核，非制作质量认证。 红果上线 2026-12-15（非抖音首发）。"
+        },
+        {
+          "id": "7712743887403486270",
+          "url": "https://hongguoduanju.com/detail?series_id=7712743887403486270",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2026-12-20T16:00:00Z",
+          "noteZh": "12/19 红果官方榜：4,994 万热度、666,000 赞；平台列 249 集。原生抖音数据与完整正片待核，非制作质量认证。 红果上线 2026-12-14（非抖音首发）。"
+        },
+        {
+          "id": "7718424389628202009",
+          "url": "https://hongguoduanju.com/detail?series_id=7718424389628202009",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 红果官方榜：4,905 万热度、163,000 赞；平台列 130 集。原生抖音数据与完整正片待核，非制作质量认证。 红果上线 2026-12-16（非抖音首发）。"
+        }
+      ]
+    },
+    "tiktok": {
+      "added": 0,
+      "visiblePendingAdded": 4,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 1,
+      "gapReason": "本轮新增 4 条待核，差 1 条。第三方公开快照不当作原生指标，授权/改编性质按作者说明。",
+      "routes": [
+        {
+          "url": "https://ttanon.com/discover/romcom-ai-short-film",
+          "result": "Public mirror found original story clips."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-18/",
+          "result": "Independent indexed leads; original access tested."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7720366294792539431",
+          "url": "https://www.tiktok.com/@cinematicmuse.soc/video/7720366294792539431",
+          "source": "https://ttanon.com/@cinematicmuse.soc/video/7720366294792539431",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 查到 TTAnon 第三方快照：约 36,100 播放、约 4,500 赞；非原站数据。作者发布的节日浪漫短片，第三方快照；完整审片待核。 来源日期 2026-12-17。"
+        },
+        {
+          "id": "7719619176427490612",
+          "url": "https://www.tiktok.com/@dream.bygracey/video/7719619176427490612",
+          "source": "https://ttanon.com/@dream.bygracey/video/7719619176427490612",
+          "validUntil": "2026-12-21T16:00:00Z",
+          "noteZh": "12/19 查到 TTAnon 第三方快照：约 66,900 播放、约 2,700 赞；非原站数据。以三件挂饰推动九十年代风格的圣诞故事。 来源日期 2026-12-15。"
+        },
+        {
+          "id": "7720010007298755860",
+          "url": "https://www.tiktok.com/@dream.bygracey/video/7720010007298755860",
+          "source": "https://ttanon.com/@dream.bygracey/video/7720010007298755860",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 查到 TTAnon 第三方快照：约 2,600 播放；非原站数据。作者注明使用 Happy Wan，第四棵圣诞树是笑点；不同于同作者的三件挂饰作品。 来源日期 2026-12-16。"
+        },
+        {
+          "id": "7720457935721123103",
+          "url": "https://www.tiktok.com/@jahnaeoliverproductions/video/7720457935721123103",
+          "source": "https://ttanon.com/@jahnaeoliverproductions/video/7720457935721123103",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 查到 TTAnon 第三方快照：约 9,900 播放、约 1,100 赞；非原站数据。作者发布的浪漫短场景；完整剧情待核。 来源日期 2026-12-18。"
+        }
+      ]
+    },
+    "xhs": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "本轮新增 0 条待核，差 5 条。公共入口与外部检索均未定位可追溯近期作品。",
+      "routes": [
+        {
+          "url": "https://www.xiaohongshu.com/explore",
+          "result": "Public discovery entrance checked."
+        },
+        {
+          "url": "https://www.xiaohongshu.com/search_result?keyword=AI%20短片",
+          "result": "Focused AI short-film public discovery."
+        }
+      ],
+      "pending": []
+    },
+    "bilibili": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。原帖可定位，第三方播放快照独立标记，首发日与正片待核。",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-19/",
+          "result": "Independent source of recent Bilibili discoveries."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1vKyKzBEp8",
+          "result": "Original video entry checked, no reliable native metrics obtained."
+        }
+      ],
+      "pending": [
+        {
+          "id": "BV1zXyAzzEmL",
+          "url": "https://www.bilibili.com/video/BV1zXyAzzEmL",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-19/",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 第三方榜单快照约 96.9 万播放。原站首发、原生数据及完整播放待核。 首发待核。"
+        },
+        {
+          "id": "BV1vKyKzBEp8",
+          "url": "https://www.bilibili.com/video/BV1vKyKzBEp8",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-19/",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 第三方榜单快照约 482.5 万播放。原站首发、原生数据及完整播放待核。 首发待核。"
+        },
+        {
+          "id": "BV1hDCXzcEmG",
+          "url": "https://www.bilibili.com/video/BV1hDCXzcEmG",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-18/",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/18 第三方榜单快照约 105.7 万播放。原站首发、原生数据及完整播放待核。 首发待核。"
+        },
+        {
+          "id": "BV12smmz7EUH",
+          "url": "https://www.bilibili.com/video/BV12smmz7EUH",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-18/",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/18 第三方榜单快照约 388.6 万播放。原站首发、原生数据及完整播放待核。 首发待核。"
+        },
+        {
+          "id": "BV1yPUTzYE3y",
+          "url": "https://www.bilibili.com/video/BV1yPUTzYE3y",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-18/",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/18 第三方榜单快照约 104.8 万播放。原站首发、原生数据及完整播放待核。 首发待核。"
+        }
+      ]
+    },
+    "instagram": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "本轮新增 0 条待核，差 5 条。公开 Reel 入口与外部发现路径未确认近期原帖。",
+      "routes": [
+        {
+          "url": "https://www.instagram.com/dreamfall.art/",
+          "result": "Public creative profile checked."
+        },
+        {
+          "url": "https://glu.tv/",
+          "result": "Independent film discovery did not verify a native Reel."
+        }
+      ],
+      "pending": []
+    },
+    "youtube": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "本轮新增 0 条待核，差 5 条。仅收已核横屏视频流，合集日期与封面比例不算。",
+      "routes": [
+        {
+          "url": "https://glu.tv/",
+          "result": "Discovery catalogue dates not treated as upload dates."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pvCG7Y44_kk",
+          "result": "Official watch metadata ruled out an older work."
+        }
+      ],
+      "pending": []
+    },
+    "tutorials": {
+      "added": 0,
+      "visiblePendingAdded": 6,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 6 条待核。优先收作者实测和可复用步骤；不把纯展示当教学。",
+      "routes": [
+        {
+          "url": "https://note.com/okihiro_ai_lab/n/n1301d19694ff?hl=en",
+          "result": "Author documented a real 45-second run and failure cases."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-18/",
+          "result": "Independent workflow discovery, traced back to original posts."
+        }
+      ],
+      "pending": [
+        {
+          "id": "2133175825042403498",
+          "url": "https://x.com/huluwawaga/status/2133175825042403498",
+          "source": "https://api.fxtwitter.com/huluwawaga/status/2133175825042403498",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：13,951 帖文浏览、195 赞，转发＋引用 31。作者演示先搭场景、摆演员、选焦段、走机位，然后再做视频重绘。 来源日期 2026-12-16。"
+        },
+        {
+          "id": "2132810751454990579",
+          "url": "https://x.com/imhealmachine/status/2132810751454990579",
+          "source": "https://api.fxtwitter.com/imhealmachine/status/2132810751454990579",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：8,705 帖文浏览、219 赞，转发＋引用 17。作者公开用前 0.5 秒带角色设定，再按各镜头安排动作；原提示词在回复。 来源日期 2026-12-15。"
+        },
+        {
+          "id": "2133184078803611804",
+          "url": "https://x.com/imhealmachine/status/2133184078803611804",
+          "source": "https://api.fxtwitter.com/imhealmachine/status/2133184078803611804",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 FxTwitter 快照：986 帖文浏览、22 赞，转发＋引用 0。作者把原提示词放在回复；单次实验，不把结果当稳定规律。 来源日期 2026-12-16。"
+        },
+        {
+          "id": "okihiro-n1301d19694ff",
+          "url": "https://note.com/okihiro_ai_lab/n/n1301d19694ff?hl=en",
+          "source": "https://note.com/okihiro_ai_lab/n/n1301d19694ff?hl=en",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "作者用首帧加约 4,700 字符实测，逐段记录头发、服装动作与连贯性；文章含推广声明。 来源日期 2026-12-18。"
+        },
+        {
+          "id": "lorna-kling45-213845",
+          "url": "https://computingforgeeks.com/how-to-access-kling-4-5-preview/",
+          "source": "https://computingforgeeks.com/how-to-access-kling-4-5-preview/",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "作者公开完整实测提示，比较同提示重跑时服装、动作方向和画面文字的变化。 来源日期 2026-12-18。"
+        },
+        {
+          "id": "2133871981237875003",
+          "url": "https://x.com/TopviewAIhq/status/2133871981237875003",
+          "source": "https://x.com/TopviewAIhq/status/2133871981237875003",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "发布方分享原提示词：影子先被压成二维剪影再回弹，接着用多条烟雾手臂展开动作；不是乒乓球原提示词。 来源日期 2026-12-18。"
+        }
+      ]
+    },
+    "reddit": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。社区原帖与存档快照对应；净分非实时，完整播放待核。",
+      "routes": [
+        {
+          "url": "https://www.reddit.com/r/aivideo/top/?t=week",
+          "result": "Community weekly listing checked."
+        },
+        {
+          "url": "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=aivideo&limit=100&sort=desc",
+          "result": "Archive recent coverage, IDs, time and preview cross-check."
+        }
+      ],
+      "pending": [
+        {
+          "id": "1ymjpgs",
+          "url": "https://www.reddit.com/comments/1ymjpgs",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymjpgs",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 存档读到净分 363／评论 37，非实时数，不达正式热榜线。完整播放待核。 来源日期 2026-12-16。"
+        },
+        {
+          "id": "1ymmk9c",
+          "url": "https://www.reddit.com/comments/1ymmk9c",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymmk9c",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 存档读到净分 113／评论 17，非实时数，不达正式热榜线。完整播放待核。 来源日期 2026-12-16。"
+        },
+        {
+          "id": "1yn32qk",
+          "url": "https://www.reddit.com/comments/1yn32qk",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yn32qk",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 存档读到净分 187／评论 33，非实时数，不达正式热榜线。完整播放待核。 来源日期 2026-12-17。"
+        },
+        {
+          "id": "1ymetfe",
+          "url": "https://www.reddit.com/comments/1ymetfe",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymetfe",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 存档读到净分 61／评论 4，非实时数，不达正式热榜线。完整播放待核。 来源日期 2026-12-16。"
+        },
+        {
+          "id": "1yn3tc3",
+          "url": "https://www.reddit.com/comments/1yn3tc3",
+          "source": "https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yn3tc3",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "12/19 存档读到净分 38／评论 14，非实时数，不达正式热榜线。完整播放待核。 来源日期 2026-12-17。"
+        }
+      ]
+    },
+    "filmmakers": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 4,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。作者作品可追溯；原生粉丝数据和完整作品待核，不做正式排名。",
+      "routes": [
+        {
+          "url": "https://glu.tv/",
+          "result": "Discovery catalogue used for identifying filmmakers, not for film debut dates."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-18/",
+          "result": "Recent native creative work links used to cross-check credits."
+        }
+      ],
+      "pending": [
+        {
+          "id": "akina-yanagi-tomorrow",
+          "url": "https://www.kayac.com/news/2026/12/tomorrow",
+          "source": "https://www.kayac.com/news/2026/12/tomorrow",
+          "validUntil": "2026-12-21T16:00:00Z",
+          "noteZh": "KAYAC 公布柳明菜担任企划与导演。代表作《Tomorrow Under Repair》14 分 35 秒，片中角色另有访谈。原生粉丝数据待核。 来源日期 2026-12-15。"
+        },
+        {
+          "id": "xu-hongyu-now",
+          "url": "https://x.com/hckinz/status/2133154026556678257",
+          "source": "https://www.evalcases.com/cases/mythical-beasts-modern-chinese-cities-short-film",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "公开发布将《此刻》列为许宏宇执导，现代城市接入东方神话意象；卡片为导演线索，原生粉丝数待核。 来源日期 2026-12-16。"
+        },
+        {
+          "id": "nicekate8888-profile",
+          "url": "https://x.com/nicekate8888",
+          "source": "https://www.evalcases.com/cases/chair-waiting-short-film-astra-google-flow",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "创作者公开了一把塑料椅当主角的短片实验，并说明 Astra 如何参与构思与后期；作品不是传统导演署名，原生粉丝待核。 来源日期 2026-12-18。"
+        },
+        {
+          "id": "mochet55-profile",
+          "url": "https://x.com/mochet55",
+          "source": "https://www.evalcases.com/cases/late-mirror-curve-mirror-short-film-gemini-4-carbon",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "创作者公开以路边凸面镜为主角的 70 秒冬日实验；成片工作流由作者自述，原生粉丝待核。 来源日期 2026-12-18。"
+        },
+        {
+          "id": "thorsten-meyer-santa",
+          "url": "https://thorstenmeyerai.com/ai-work/santa-works-from-home-christmas-short-2026/",
+          "source": "https://thorstenmeyerai.com/ai-work/santa-works-from-home-christmas-short-2026/",
+          "validUntil": "2026-12-22T02:28:21Z",
+          "noteZh": "作者同日发布节日短片与制作日志：30 秒生成的一镜和人工制作的结尾卡。原生粉丝数待核。 来源日期 2026-12-18。"
+        }
+      ]
+    }
+  },
+  "additions": {
+    "x": [],
+    "douyin": [],
+    "douyin_series": [],
+    "tiktok": [],
+    "xhs": [],
+    "bilibili": [],
+    "instagram": [],
+    "youtube": [],
+    "tutorials": [],
+    "reddit": [],
+    "filmmakers": []
+  },
+  "publishedPending": {
+    "x": [
+      "2133430255956242635",
+      "2133374420739616819",
+      "2133494409102831873",
+      "2133674961445224802",
+      "2133297995336872445"
+    ],
+    "douyin": [
+      "7720682049463455016",
+      "7720323880186957110",
+      "7719813074454105379",
+      "7720367173609369679",
+      "7720627917051029851"
+    ],
+    "douyin_series": [
+      "7718014337331252286",
+      "7717507315380800537",
+      "7717562291507448894",
+      "7712743887403486270",
+      "7718424389628202009"
+    ],
+    "tiktok": [
+      "7720366294792539431",
+      "7719619176427490612",
+      "7720010007298755860",
+      "7720457935721123103"
+    ],
+    "xhs": [],
+    "bilibili": [
+      "BV1zXyAzzEmL",
+      "BV1vKyKzBEp8",
+      "BV1hDCXzcEmG",
+      "BV12smmz7EUH",
+      "BV1yPUTzYE3y"
+    ],
+    "instagram": [],
+    "youtube": [],
+    "tutorials": [
+      "2133175825042403498",
+      "2132810751454990579",
+      "2133184078803611804",
+      "okihiro-n1301d19694ff",
+      "lorna-kling45-213845",
+      "2133871981237875003"
+    ],
+    "reddit": [
+      "1ymjpgs",
+      "1ymmk9c",
+      "1yn32qk",
+      "1ymetfe",
+      "1yn3tc3"
+    ],
+    "filmmakers": [
+      "akina-yanagi-tomorrow",
+      "xu-hongyu-now",
+      "nicekate8888-profile",
+      "mochet55-profile",
+      "thorsten-meyer-santa"
+    ]
+  }
+}
