@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "base": "554b99da142e385bec4403656629d581e9a745d7",
+  "previous_same_day_festival_update": "9134c5e",
+  "additions": {
+    "festival": [
+      {
+        "id": "bisff-ai-2027",
+        "nameZh": "釜山国际短片电影节 2027｜首届 AI 竞赛",
+        "nameEn": "44th Busan International Short Film Festival · AI Competition",
+        "status": "later",
+        "deadline": "2027-01-11",
+        "openUntil": "2027-01-11",
+        "closeAt": null,
+        "deadlineLabelZh": "2027 年 1 月 11 日 23:59（章程未明确时区）",
+        "deadlineLabelEn": "11 January 2027, 23:59; rules do not name a timezone.",
+        "timezoneNote": "正式 AI 竞赛章程第 7 节列明 23:59；未写时区，不换算为北京时间。",
+        "url": "https://bisff.org/eng/page/?pid=recruitment01",
+        "applyUrl": "https://forms.gle/kMfY32Rt24tuFKRZA",
+        "sourceUrl": "https://www.bisff.org/bbs/board.php?bo_table=press&wr_id=150",
+        "runtimeSource": "https://bisff.org/down/BISFF2027_Submission_Rules_and_Regulations_%20Artificial_Intelligence%28AI%29_Competition%28261105%29.pdf",
+        "runtimeZh": "最长 29 分 59 秒（含片尾）",
+        "runtimeEn": "Maximum 29:59 including credits.",
+        "feeNote": "€15（早鸟已截止）；表格提交后主办方另发支付指引。",
+        "whyZh": "第 44 届釜山国际短片电影节首次设独立 AI 竞赛，2027 年 4 月 22–27 日举行。接受 2026 年 1 月起制作、在剧本、画面或声音等关键创作环节运用生成式 AI 的作品。原则上须韩国首映；非英文对白需英文字幕，片内标注所用 AI 工具，并附制作过程、工具版本、关键提示词与修改记录。两项奖拟各设 300 万韩元；AI 竞赛不宣称具有奥斯卡资格。",
+        "whyEn": "First separate AI competition at the 44th BISFF, 22–27 April 2027. Films made from January 2026 onward with generative AI in major expressive elements. Korean premiere in principle; English subtitles for non-English dialogue; disclose tools in-film and supply process evidence, versions, key prompts and iteration history. Two planned awards of KRW 3 million each. No Academy qualification claimed for this section.",
+        "fitNoteZh": "提交前核对韩国首映、作品权利和制作资料可披露性；合制作品须取得全部必要授权。不可同时投同届其他竞赛。",
+        "tags": [
+          "AI专场",
+          "亚洲"
+        ],
+        "aiPolicy": "explicit",
+        "prestige": 3,
+        "batch": "2026-12-22-festivals-residencies",
+        "sourceChecked": "2026-12-22",
+        "poster": "data/covers/festival-busan-ai-2027.jpg",
+        "posterSource": "https://img2.stibee.com/29677_3700558_1794893207245024585.png"
+      }
+    ],
+    "results": [
+      "news-mai-2026-winners"
+    ],
+    "residencies": [
+      "kinono-tinos-2027",
+      "artificio-air-2027"
+    ]
+  },
+  "status_changes": {
+    "iris": "extended 2027-01-11",
+    "yaddo": "closed 2026-12-20",
+    "jan": "closed 2026-12-01",
+    "a4": "eligibility note"
+  },
+  "checked_no_duplicate": [
+    "+RAIN",
+    "Runway",
+    "Chroma",
+    "WAIFF Cannes/Napoli",
+    "Artefact"
+  ],
+  "unpublished": [
+    {
+      "name": "Venice DAIR",
+      "reason": "application page could not be verified"
+    }
+  ]
+}
