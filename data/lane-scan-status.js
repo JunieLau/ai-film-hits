@@ -1,92 +1,92 @@
 // Scan time is separate from card addition time.
 const LANE_SCAN_STATUS = Object.freeze({
   "instagram": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
-    "labelZh": "本轮新增 0 条待核，差 5 条",
-    "labelEn": "0 new pending / 5 below target",
-    "detailZh": "查了创作者公开主页、索引和独立作品库，未能定位可核实的近期 Reel。",
-    "detailEn": "Public profiles, indexed Reels and a separate film catalogue did not verify a recent original Reel."
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
+    "labelZh": "本轮新增 3 条待核，差 2 条",
+    "labelEn": "3 new pending / 2 below target",
+    "detailZh": "公开原帖受限，Vosscore 和 PicMany 仅作第三方定位及指标快照；宣传片与日期边界候选未收。",
+    "detailEn": "Native post access limited; Vosscore and PicMany are third-party discovery/metric snapshots. Promotional and uncertain boundary cases omitted."
   },
   "x": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "对应作者原帖和图；转发、引用等为 FxTwitter 快照。",
-    "detailEn": "Original creator posts and artwork matched; metrics are third-party snapshots."
+    "detailZh": "作者原帖、作品集和第三方同帖快照交叉定位；原生转发＋引用和片段复核未齐。",
+    "detailEn": "Creator posts, portfolios and third-party post snapshots matched; native repost-plus-quote counts and footage review pending."
   },
   "reddit": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "核了社区周榜与独立原帖；不把周榜位置当作净分或播放。",
-    "detailEn": "Checked community weekly chart and original posts; placement is not native score or views."
+    "detailZh": "社区 Top Posts Bot 榜和具体原帖对应；分数非原生实时指标，封面 CDN 不可用。",
+    "detailEn": "Community Top Posts Bot and specific posts matched; scores are not native live figures, and poster CDN denied access."
   },
   "youtube": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "仅收已读到实际播放流的横屏作品；其他候选片源或画幅未核。",
-    "detailEn": "Only cases with verified horizontal video-stream dimensions; source or dimensions missing for alternatives."
+    "detailZh": "五条正片的原生播放数据和横屏流已核；未完成成片复核，暂不进正式排行。",
+    "detailEn": "Native views and horizontal streams verified for five films; film review pending, so no formal ranking."
   },
   "douyin": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "用原帖索引与雷达交叉查找，原生指标和完整播放尚未核齐。",
-    "detailEn": "Matched individual sources and radar, but native metrics and full playback remain unverified."
+    "detailZh": "具体视频链接与创作者索引交叉定位，原生播放及成片未核齐。",
+    "detailEn": "Individual video links and author indexing matched; native views and film review pending."
   },
   "douyin_series": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "红果热度与上架日可查，不代表抖音播放或已审片。",
-    "detailEn": "Official Hongguo chart and listing dates confirmed, not Douyin metrics or playback review."
+    "detailZh": "红果剧页上架日和单剧热度可核，不当抖音首发、播放或工艺审查。",
+    "detailEn": "Hongguo series listing dates and series heat checked, not Douyin premiere, views or craft review."
   },
   "tiktok": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
-    "labelZh": "本轮新增 1 条待核，差 4 条",
-    "labelEn": "1 new pending / 4 below target",
-    "detailZh": "品牌官网能核对同一系列；其他候选缺单条原帖或站内数据。",
-    "detailEn": "Official brand page corroborates one series; other leads lacked individual original or native data."
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
+    "labelZh": "本轮新增 3 条待核，差 2 条",
+    "labelEn": "3 new pending / 2 below target",
+    "detailZh": "独立第三方同帖快照与封面可追溯；未取得原生指标，低于门槛的候选未凑数。",
+    "detailEn": "Third-party exact-post snapshots and covers traceable; native metrics missing; lower-threshold leads omitted."
   },
   "bilibili": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "B 站单条与公开雷达两路核对；部分日期未知，播放为第三方快照。",
-    "detailEn": "Matched individual Bilibili posts and radar snapshots; some release dates unavailable."
+    "detailZh": "单条作品与公开雷达交叉定位；原生指标、图与成片未核齐，未知首发只保留三天。",
+    "detailEn": "Individual video IDs and public radar matched; native metrics, art and film review pending; unknown dates held for at most three days."
   },
   "xhs": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
-    "labelZh": "本轮新增 1 条待核，差 4 条",
-    "labelEn": "1 new pending / 4 below target",
-    "detailZh": "站外发现一条对应作品，但原生笔记页不可用，未核本周首发、原图或点赞。",
-    "detailEn": "One work lead via external discovery; original note access did not confirm release, cover or native likes."
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
+    "labelZh": "本轮新增 0 条待核，差 5 条",
+    "labelEn": "0 new pending / 5 below target",
+    "detailZh": "公开榜、行业报道和 Gary 雷达未找到可对应的新原帖；话题热度不是单片热度。缺 5 条。",
+    "detailEn": "Public trends, industry coverage and Gary radar did not locate fresh individual posts; topic heat is not per-film engagement. Five short."
   },
   "tutorials": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "优先有可复用操作的作者教程，公开简介和播放数据可核，不把模型预告当教程。",
-    "detailEn": "Creator workflow tutorials with identifiable methods; launch demos alone excluded."
+    "detailZh": "实际横屏视频流及官方作者简介／章节确认有具体工作流；尚未完整复核。",
+    "detailEn": "Horizontal streams and creator descriptions/chapters confirm distinct workflows; review pending."
   },
   "filmmakers": {
-    "batch": "2026-12-22",
-    "scannedAt": "2026-12-22T02:28:14Z",
+    "batch": "2026-12-24",
+    "scannedAt": "2026-12-24T02:20:00Z",
     "labelZh": "本轮新增 5 条待核",
     "labelEn": "5 new pending",
-    "detailZh": "用 M.AI 官宣和导演原始主页对应作品；活动日期不冒充首映，粉丝数待核。",
-    "detailEn": "Festival announcements matched to creators; event dates are not premieres, and follower counts remain unverified."
+    "detailZh": "五位创作者以近期作品与原始资料对应；Instagram 原生粉丝数未核，不进排序。",
+    "detailEn": "Five creators matched to recent works and primary profiles; native Instagram followers not verified, unranked."
   }
 });
 

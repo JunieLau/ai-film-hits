@@ -1,0 +1,1817 @@
+{
+  "batch": "radar-2026-12-24",
+  "scannedAt": "2026-12-24T02:20:00Z",
+  "timezone": "Asia/Shanghai",
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 0,
+      "visiblePendingAdded": 3,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 2,
+      "gapReason": "本轮新增 3 条待核，差 2 条。公开原帖受限，Vosscore 和 PicMany 仅作第三方定位及指标快照；宣传片与日期边界候选未收。",
+      "routes": [
+        {
+          "url": "https://www.instagram.com/reel/DhIzv8vyATG/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://vosscore.com/trend/6b28629cceda4866709440cb",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhFHvpkSviC/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://vosscore.com/trend/6b2712adceda48667080fce7",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhJsQ23BLGr/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://picmany.com/eoh_franca",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        }
+      ],
+      "pending": [
+        {
+          "id": "DhIzv8vyATG",
+          "url": "https://www.instagram.com/reel/DhIzv8vyATG/",
+          "source": "https://vosscore.com/trend/6b28629cceda4866709440cb",
+          "validUntil": "2026-12-26T23:59:59Z",
+          "noteZh": "@stellina_bridalstory · Vosscore 12/24 第三方快照，报告首发 2026-12-19（时区未知），约 54,500,000 播放、1,700,000 赞、10,800 评论。31 秒；作者标注原创故事、自编自导（Kolbo 生成）。 原站打不开，原生指标、分享、真实封面及完整播放待核。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "DhFHvpkSviC",
+          "url": "https://www.instagram.com/reel/DhFHvpkSviC/",
+          "source": "https://vosscore.com/trend/6b2712adceda48667080fce7",
+          "validUntil": "2026-12-25T23:59:59Z",
+          "noteZh": "@mihunkueh · Vosscore 12/24 第三方快照，报告首发 2026-12-18（时区未知），约 32,700,000 播放、2,300,000 赞、8,000 评论。35 秒；超自然动画以作者自己的两只猫 Mimi、Momo 为主角，Kling 4.5，标注改编 @ernur.aifilms 的提示词。 原站打不开，原生指标、分享、真实封面及完整播放待核。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "DhJsQ23BLGr",
+          "url": "https://www.instagram.com/reel/DhJsQ23BLGr/",
+          "source": "https://picmany.com/eoh_franca",
+          "validUntil": "2026-12-27T02:17:49Z",
+          "noteZh": "@eoh_franca · PicMany 12/24 第三方快照，报告首发 2026-12-20（时区未知），约 125,200 播放、10,400 赞。四名恶霸、被遗弃的小狗与撑红伞的救援者，Kling 4.5。单条页面另有约 1.01 万赞、83 评论，和主页快照并非同次采样。 原站打不开，原生指标、分享、真实封面及完整播放待核。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "x": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 3,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。作者原帖、作品集和第三方同帖快照交叉定位；原生转发＋引用和片段复核未齐。",
+      "routes": [
+        {
+          "url": "https://x.com/jordandchesney/status/2135403054660808831",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://vimeo.com/1257371544",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://x.com/saiyeniganti/status/2135374102181626022",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1yr2tmf/made_a_short_film_about_growing_up_in_india_to/",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://x.com/heavypulp/status/2133730404704133590",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZvOF5_AWwdQ",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://x.com/JSFILMZ0412/status/2135768782367060360",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xj_loJMvf8I",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://x.com/CharaspowerAI/status/2135405033923465249",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://take.hk/en/creators/charaspowerai/?src=sh_today",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        }
+      ],
+      "pending": [
+        {
+          "id": "x:https://x.com/jordandchesney/status/2135403054660808831",
+          "url": "https://x.com/jordandchesney/status/2135403054660808831",
+          "source": "https://vimeo.com/1257371544",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "12月22日上海23:52发布。约6分钟犯罪短片，CapCut出品；Seedance 2.5为主，另有一镜2.6。12月24日第三方镜像：173,806次帖文浏览、1,844赞、189转发＋135引用；非X原生实时。官方Vimeo有4K成片，完整审片待核。",
+          "publishedAt": "2026-12-22T15:52:00Z",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "x:https://x.com/saiyeniganti/status/2135374102181626022",
+          "url": "https://x.com/saiyeniganti/status/2135374102181626022",
+          "source": "https://www.reddit.com/r/codex/comments/1yr2tmf/made_a_short_film_about_growing_up_in_india_to/",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "12月22日上海21:57发布。Sai Yeniganti以GPT-6.3 Astra、Blender Python及真实地形资料制作回忆短片，非生成式视频模型直出。第三方镜像12月24日快照：110,786浏览、2,649赞、193转发＋44引用；原生指标、完整审片及可用封面待核。",
+          "publishedAt": "2026-12-22T13:57:00Z",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "x:https://x.com/heavypulp/status/2133730404704133590",
+          "url": "https://x.com/heavypulp/status/2133730404704133590",
+          "source": "https://www.youtube.com/watch?v=ZvOF5_AWwdQ",
+          "validUntil": "2026-12-25T01:05:00Z",
+          "noteZh": "近七天补入：12月18日上海09:05发布。Heavy Pulp用自己过去15年积累的地点照片作为场景参考，以Venice Studio制作大部分影像。12月24日第三方镜像：58,144浏览、798赞、207转发＋40引用。原生指标与完整审片待核。",
+          "publishedAt": "2026-12-18T01:05:00Z",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "x:https://x.com/JSFILMZ0412/status/2135768782367060360",
+          "url": "https://x.com/JSFILMZ0412/status/2135768782367060360",
+          "source": "https://www.youtube.com/watch?v=xj_loJMvf8I",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "作者YouTube于12月23日发布4分钟原创奇幻短片，Kling 4.5动作挑战参赛作品；作者报成本约100美元，人物追寻女儿的危机驱动叙事。TAKE于12月24日索引该X原帖。X首发时刻、X转发＋引用与审片待核；YouTube指标不充作X指标。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "x:https://x.com/CharaspowerAI/status/2135405033923465249",
+          "url": "https://x.com/CharaspowerAI/status/2135405033923465249",
+          "source": "https://take.hk/en/creators/charaspowerai/?src=sh_today",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "TAKE于12月23日记录此原帖：暴风雨中的橡树化成巨型守护者，接住倒塌楼体后重新扎根；作者分享提示词。未独立核实原帖发布时间、X原生转发＋引用、片长和封面；仅作线索。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "reddit": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。社区 Top Posts Bot 榜和具体原帖对应；分数非原生实时指标，封面 CDN 不可用。",
+      "routes": [
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1yodorc/santa_vs_grinch/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1yoe19k/theyre_gonna_be_making_whole_episodes_soon_enough/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1yqgeee/animeverse_50_anime_legends_crossover/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1ynt3il/animation_is_cooked_stop_the_cope/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1yqbj7a/cat_fight/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        }
+      ],
+      "pending": [
+        {
+          "id": "1yodorc",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yodorc/santa_vs_grinch/",
+          "source": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "validUntil": "2026-12-27T02:17:49Z",
+          "noteZh": "12/23 社区 Top Posts Bot 榜单：9,051 karma、212 评论（非原帖实时指标）。发帖 u/Most_Cupcake_322。原帖页面显示 5d ago，确切首发时间待核。圣诞主题奇幻动作片段；原始制作人身份与完整播放待核。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "1yoe19k",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yoe19k/theyre_gonna_be_making_whole_episodes_soon_enough/",
+          "source": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "validUntil": "2026-12-27T02:17:49Z",
+          "noteZh": "12/23 社区 Top Posts Bot 榜单：3,324 karma、327 评论（非原帖实时指标）。发帖 u/SMmania。原帖页面显示 5d ago，确切首发时间待核。雪地武士与怪物及村庄秘密；发帖者不一定是创作者，完整播放待核。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "1yqgeee",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yqgeee/animeverse_50_anime_legends_crossover/",
+          "source": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "validUntil": "2026-12-27T02:17:49Z",
+          "noteZh": "12/23 社区 Top Posts Bot 榜单：1,736 karma、271 评论（非原帖实时指标）。发帖 u/THEBLUEHORIZON_AI。原帖页面显示 2d ago，确切首发时间待核。动漫角色同人混战；不是官方联动，也未完成独立审片。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "1ynt3il",
+          "url": "https://www.reddit.com/r/aivideos/comments/1ynt3il/animation_is_cooked_stop_the_cope/",
+          "source": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "validUntil": "2026-12-27T02:17:49Z",
+          "noteZh": "12/23 社区 Top Posts Bot 榜单：1,403 karma、480 评论（非原帖实时指标）。发帖 u/MirrorPiNet。原帖页面显示 6d ago，确切首发时间待核。便利店遭遇怪物后延展至城市的战斗片段；可能是转载，原始创作者待核。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "1yqbj7a",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yqbj7a/cat_fight/",
+          "source": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "validUntil": "2026-12-27T02:17:49Z",
+          "noteZh": "12/23 社区 Top Posts Bot 榜单：1,231 karma、47 评论（非原帖实时指标）。发帖 u/reddit_lurker1234567。原帖页面显示 2d ago，确切首发时间待核。白猫变身与黄瓜怪对抗的动作恶搞；不能当作已核独立短片。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "youtube": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。五条正片的原生播放数据和横屏流已核；未完成成片复核，暂不进正式排行。",
+      "routes": [
+        {
+          "url": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ci8IWmXQBYk",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=TMRhSJ4j-bY",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://thedorbrothers.com/work/the-veil-king/",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3esz5dbXe70",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q8Geb8CzDpc",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        }
+      ],
+      "pending": [
+        {
+          "id": "youtube:https://www.youtube.com/watch?v=_DrNFrrr_vk",
+          "url": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+          "source": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+          "validUntil": "2026-12-27T02:17:42.000Z",
+          "noteZh": "12 月 24 日 YouTube 原生公开数据 545,195 次观看，播放器视频流 3840×2160。15 分 33 秒。真人拍摄与 AI 增强结合，男主把生活交给 AI 优化。Higgsfield 资助制作及积分；本次为正片，不是之前 X 预告。未完成正片审查。 ",
+          "publishedAt": "2026-12-22T23:05:52+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "youtube:https://www.youtube.com/watch?v=Ci8IWmXQBYk",
+          "url": "https://www.youtube.com/watch?v=Ci8IWmXQBYk",
+          "source": "https://www.youtube.com/watch?v=Ci8IWmXQBYk",
+          "validUntil": "2026-12-24T15:15:11.000Z",
+          "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 788,141 次观看，播放器视频流 3840×2160。21 分 35 秒。雪村少年成为猎魔人的起源篇，Higgsfield 合作创作者。未完成正片审查。 ",
+          "publishedAt": "2026-12-17T23:15:11+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "youtube:https://www.youtube.com/watch?v=TMRhSJ4j-bY",
+          "url": "https://www.youtube.com/watch?v=TMRhSJ4j-bY",
+          "source": "https://thedorbrothers.com/work/the-veil-king/",
+          "validUntil": "2026-12-24T18:05:17.000Z",
+          "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 383,734 次观看，播放器视频流 3840×2160。23 分 10 秒。Yonatan Dor 导演；官方确认 AI 动画，无对白、中世纪木偶寓言。未完成正片审查。 ",
+          "publishedAt": "2026-12-18T02:05:17+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "youtube:https://www.youtube.com/watch?v=3esz5dbXe70",
+          "url": "https://www.youtube.com/watch?v=3esz5dbXe70",
+          "source": "https://www.youtube.com/watch?v=3esz5dbXe70",
+          "validUntil": "2026-12-26T17:00:06.000Z",
+          "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 817,723 次观看，播放器视频流 3840×2160。15 分 09 秒。Blackwick Film Studios 自述为 AI 辅助影像及声音，从打猎至村落围城的黑暗奇幻，具体视频模型未披露。未完成正片审查。 ",
+          "publishedAt": "2026-12-20T01:00:06+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "youtube:https://www.youtube.com/watch?v=Q8Geb8CzDpc",
+          "url": "https://www.youtube.com/watch?v=Q8Geb8CzDpc",
+          "source": "https://www.youtube.com/watch?v=Q8Geb8CzDpc",
+          "validUntil": "2026-12-24T16:30:03.000Z",
+          "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 311,994 次观看，播放器视频流 3840×2160。2 分 43 秒。Mochuelo Marin 以宏大生物经过人类城市为核心的宇宙恐怖实验，原帖标注 AI 短片，未公开具体模型。未完成正片审查。 ",
+          "publishedAt": "2026-12-18T00:30:03+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "douyin": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 1,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。具体视频链接与创作者索引交叉定位，原生播放及成片未核齐。",
+      "routes": [
+        {
+          "url": "https://www.douyin.com/video/7722108608174886159",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.douyin.com/video/7721776715072064783",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.douyin.com/video/7720653942778618202",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.douyin.com/video/7720168203015441698",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.douyin.com/video/7721739795294434730",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7722108608174886159",
+          "url": "https://www.douyin.com/video/7722108608174886159",
+          "source": "https://www.douyin.com/video/7722108608174886159",
+          "validUntil": "2026-12-29T12:45:00.000Z",
+          "noteZh": "JustinAIGC，12/22 20:45 发布。原创 AI 特工动作，原生索引确认作者与日期；播放、原图和成片待核。",
+          "publishedAt": "2026-12-22T20:45:00+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7721776715072064783",
+          "url": "https://www.douyin.com/video/7721776715072064783",
+          "source": "https://www.douyin.com/video/7721776715072064783",
+          "validUntil": "2026-12-28T15:17:00.000Z",
+          "noteZh": "12/21 23:17 发布的 V2.1 修订版，作者说明3分43秒、48个逻辑镜；黑暗动画，弟弟被选中后姐姐代替弟弟参加抽选。非首映判断，作者身份、播放、原图和成片待核。",
+          "publishedAt": "2026-12-21T23:17:00+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7720653942778618202",
+          "url": "https://www.douyin.com/video/7720653942778618202",
+          "source": "https://www.douyin.com/video/7720653942778618202",
+          "validUntil": "2026-12-25T14:40:00.000Z",
+          "noteZh": "12/18 22:40 发布。作者称原创AI悬疑寓言短片，以许愿卡片呈现欲望与选择；原生播放、原图和成片待核。",
+          "publishedAt": "2026-12-18T22:40:00+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7720168203015441698",
+          "url": "https://www.douyin.com/video/7720168203015441698",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+          "validUntil": "2026-12-24T07:15:00.000Z",
+          "noteZh": "小a.，12/17 15:15 发布。DeepSea 雷达12/20第三方快照3.4万赞（不是播放）。创作者注明借鉴@第零帧。原生播放、完整成片待核。",
+          "publishedAt": "2026-12-17T15:15:00+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7721739795294434730",
+          "url": "https://www.douyin.com/video/7721739795294434730",
+          "source": "https://www.douyin.com/video/7721739795294434730",
+          "validUntil": "2026-12-28T12:54:00.000Z",
+          "noteZh": "JQ剧场，12/21 20:54 发布。作者标原创悬疑短片；播放量、真实封面及成片待核。",
+          "publishedAt": "2026-12-21T20:54:00+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "douyin_series": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 2,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。红果剧页上架日和单剧热度可核，不当抖音首发、播放或工艺审查。",
+      "routes": [
+        {
+          "url": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://hongguoduanju.com/detail?series_id=7719786166068710424",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://hongguoduanju.com/detail?series_id=7720597154535853118",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://hongguoduanju.com/detail?series_id=7720186393309219864",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://hongguoduanju.com/detail?series_id=7720556375754935321",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7720137581140118552",
+          "url": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+          "source": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+          "validUntil": "2026-12-26T00:00:00.000Z",
+          "noteZh": "红果官网12/19上线；12/24详情页热度8407万（非抖音播放）。142集，古装群像、战事和朝廷博弈并行。抖音首发日期、全片工艺待核。 封面未成功验证，暂以文字展示。",
+          "publishedAt": "2026-12-19",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7719786166068710424",
+          "url": "https://hongguoduanju.com/detail?series_id=7719786166068710424",
+          "source": "https://hongguoduanju.com/detail?series_id=7719786166068710424",
+          "validUntil": "2026-12-25T00:00:00.000Z",
+          "noteZh": "红果官网12/18上线；12/24详情页热度5261万（非抖音播放）。63集，宿舍失踪引出校园悬疑旧案。抖音首发日期、全片工艺待核。 封面未成功验证，暂以文字展示。",
+          "publishedAt": "2026-12-18",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7720597154535853118",
+          "url": "https://hongguoduanju.com/detail?series_id=7720597154535853118",
+          "source": "https://hongguoduanju.com/detail?series_id=7720597154535853118",
+          "validUntil": "2026-12-28T00:00:00.000Z",
+          "noteZh": "红果官网12/21上线；12/24详情页热度5357万（非抖音播放）。100集，非遗表演与都市奇幻结合。抖音首发日期、全片工艺待核。",
+          "publishedAt": "2026-12-21",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7720186393309219864",
+          "url": "https://hongguoduanju.com/detail?series_id=7720186393309219864",
+          "source": "https://hongguoduanju.com/detail?series_id=7720186393309219864",
+          "validUntil": "2026-12-27T00:00:00.000Z",
+          "noteZh": "红果官网12/20上线；12/24详情页热度4850万（非抖音播放）。87集，直播作为民俗怪谈和冒险的叙事视点。抖音首发日期、全片工艺待核。 封面未成功验证，暂以文字展示。",
+          "publishedAt": "2026-12-20",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7720556375754935321",
+          "url": "https://hongguoduanju.com/detail?series_id=7720556375754935321",
+          "source": "https://hongguoduanju.com/detail?series_id=7720556375754935321",
+          "validUntil": "2026-12-28T00:00:00.000Z",
+          "noteZh": "红果官网12/21上线；12/24详情页热度4690万（非抖音播放）。101集，以旧账本为50岁女性重新生活的叙事线索。抖音首发日期、全片工艺待核。",
+          "publishedAt": "2026-12-21",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "tiktok": {
+      "added": 0,
+      "visiblePendingAdded": 3,
+      "newCoverCount": 3,
+      "coverage": "limited",
+      "visibleGapToFive": 2,
+      "gapReason": "本轮新增 3 条待核，差 2 条。独立第三方同帖快照与封面可追溯；未取得原生指标，低于门槛的候选未凑数。",
+      "routes": [
+        {
+          "url": "https://www.tiktok.com/@yapayzekaserisi/video/7721980047954939156",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.24vids.com/video/broly-vs-beerus-its-incredible-how-kling-45-preview-maintains-fluid-motion-and-p-tt-7721980047954939156",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.tiktok.com/@fan_anime5776/video/7720170318353992973",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.24vids.com/video/gojo-vs-sung-jinwoo-in-shibuya-made-with-kling-45-preview-who-wins-kling-p-tt-7720170318353992973",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.tiktok.com/@casperiggyfanpage/video/7720176411457096990",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.24vids.com/video/itachi-vs-yuta-the-second-bell-what-happens-when-the-man-who-can-copy-any-p-tt-7720176411457096990",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7721980047954939156",
+          "url": "https://www.tiktok.com/@yapayzekaserisi/video/7721980047954939156",
+          "source": "https://www.24vids.com/video/broly-vs-beerus-its-incredible-how-kling-45-preview-maintains-fluid-motion-and-p-tt-7721980047954939156",
+          "validUntil": "2026-12-27T02:17:55Z",
+          "noteZh": "12/24 24vids 第三方同帖快照：300 万播放、395,600 赞；非 TikTok 原生实时指标。作者说明用可灵 4.5 Preview 制作快速旋转的动作场面；龙珠角色二创，版权及完整审片待核。",
+          "publishedAt": "2026-12-22",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7720170318353992973",
+          "url": "https://www.tiktok.com/@fan_anime5776/video/7720170318353992973",
+          "source": "https://www.24vids.com/video/gojo-vs-sung-jinwoo-in-shibuya-made-with-kling-45-preview-who-wins-kling-p-tt-7720170318353992973",
+          "validUntil": "2026-12-24T07:23:44Z",
+          "noteZh": "近七天补入。12/24 24vids 同帖第三方快照：470 万播放、614,900 赞。作者标注可灵 4.5 Preview；咒术回战与我独自升级跨界角色的同人二创，非官方。镜像日期 12/17（时区未说明）；原生首发、指标、作者归属和完整审片待核。",
+          "publishedAt": "2026-12-17",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "7720176411457096990",
+          "url": "https://www.tiktok.com/@casperiggyfanpage/video/7720176411457096990",
+          "source": "https://www.24vids.com/video/itachi-vs-yuta-the-second-bell-what-happens-when-the-man-who-can-copy-any-p-tt-7720176411457096990",
+          "validUntil": "2026-12-24T07:47:23Z",
+          "noteZh": "近七天补入。12/24 24vids 同帖第三方快照：180 万播放、333,000 赞。作者标注可灵 4.5，1分29秒，同人角色战斗；原生首发时间、数据、创作者归属及成片待核。 视频 ID 可推得时间，但不作为平台原生首发确认。",
+          "publishedAt": "2026-12-17",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "bilibili": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。单条作品与公开雷达交叉定位；原生指标、图与成片未核齐，未知首发只保留三天。",
+      "routes": [
+        {
+          "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.yaobufei.com/radar/item.php?id=2000460874&kind=video&platform=bilibili",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1zymSzGEaZ",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://getanydata.com/tools/hot-search/bilibili/videos/2026-12-22/",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://popularinchina.com/trending/bilibili/wanjia-xiang-animation-one-noodle",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1F3UtzJEwB",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://popularinchina.com/trending/bilibili/victorious-fighting-buddha-ai-chinese-animation",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1vvUVziEht",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://popularinchina.com/trending/bilibili/ai-journey-to-the-west-gpt-kling",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        }
+      ],
+      "pending": [
+        {
+          "id": "BV1JvSAzSE7a",
+          "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
+          "source": "https://www.yaobufei.com/radar/item.php?id=2000460874&kind=video&platform=bilibili",
+          "validUntil": "2026-12-27T02:18:00.000Z",
+          "noteZh": "哼我超凶的哦。第三方记录12/23首次上榜，1,598,185播放快照；非原生实时数据，首发日期、封面、成片待核。不把上榜日当首发。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "BV1zymSzGEaZ",
+          "url": "https://www.bilibili.com/video/BV1zymSzGEaZ",
+          "source": "https://getanydata.com/tools/hot-search/bilibili/videos/2026-12-22/",
+          "validUntil": "2026-12-27T02:18:00.000Z",
+          "noteZh": "人群当中钻出壹个光头。第三方12/22榜单快照1,652,721播放；第一人称一镜到底恐怖片。原生首发、图、成片待核。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "BV1XDUJzSEvg",
+          "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+          "source": "https://popularinchina.com/trending/bilibili/wanjia-xiang-animation-one-noodle",
+          "validUntil": "2026-12-27T00:00:00.000Z",
+          "noteZh": "令狐本狐ovo。第三方记录12/20发布，5:06；12/22上午约339200播放。江南巷子、三代家人和有灵性的器物；作者称AI辅助。原生日期、封面、全片待核。",
+          "publishedAt": "2026-12-20",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "BV1F3UtzJEwB",
+          "url": "https://www.bilibili.com/video/BV1F3UtzJEwB",
+          "source": "https://popularinchina.com/trending/bilibili/victorious-fighting-buddha-ai-chinese-animation",
+          "validUntil": "2026-12-25T00:00:00.000Z",
+          "noteZh": "陶冶AI，第三方记录12/18发布、7:53；12/21快照约69.6万播放。作者称GPT 6.3 Astra、Kling4.5约10小时制作，非独立效率验证。原生日期、封面、成片待核。",
+          "publishedAt": "2026-12-18",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "BV1vvUVziEht",
+          "url": "https://www.bilibili.com/video/BV1vvUVziEht",
+          "source": "https://popularinchina.com/trending/bilibili/ai-journey-to-the-west-gpt-kling",
+          "validUntil": "2026-12-26T00:00:00.000Z",
+          "noteZh": "爱神北海。第三方记录12/19发布、8:07；12/22快照48.37万播放。作者称3小时完成，非独立验证。原生元数据、封面和成片待核。",
+          "publishedAt": "2026-12-19",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "xhs": {
+      "added": 0,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 5,
+      "gapReason": "本轮新增 0 条待核，差 5 条。公开榜、行业报道和 Gary 雷达未找到可对应的新原帖；话题热度不是单片热度。缺 5 条。",
+      "routes": [
+        {
+          "url": "https://xtikapi.com/zh/trends/xiaohongshu",
+          "result": "Topic heat, no individual verifiable fresh work."
+        },
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwis3455155.shtml",
+          "result": "Specific titles reported, original note and dates unavailable."
+        }
+      ],
+      "pending": []
+    },
+    "tutorials": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。实际横屏视频流及官方作者简介／章节确认有具体工作流；尚未完整复核。",
+      "routes": [
+        {
+          "url": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zJ8L764S61U",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ei9iGH5S4FY",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://skill-manager.ai-madame.academy/s/previz-to-happywan-guide",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ytdJGdKAE7c",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://kling-4-5-ai-animation.vercel.app/",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        }
+      ],
+      "pending": [
+        {
+          "id": "tutorials:https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+          "url": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+          "source": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+          "validUntil": "2026-12-27T02:17:42.000Z",
+          "noteZh": "12 月 24 日 YouTube 原生公开数据 63,985 次观看，播放器视频流 3840×2160。官方教程描述 22 项步骤，从项目设定、人物情绪、故事连续性到运镜、B-roll 与 DaVinci 剪辑。供应商推广。详细观看教程待补。 ",
+          "publishedAt": "2026-12-24T00:51:48+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "tutorials:https://www.youtube.com/watch?v=zJ8L764S61U",
+          "url": "https://www.youtube.com/watch?v=zJ8L764S61U",
+          "source": "https://www.youtube.com/watch?v=zJ8L764S61U",
+          "validUntil": "2026-12-27T02:17:42.000Z",
+          "noteZh": "12 月 24 日 YouTube 原生公开数据 63,859 次观看，播放器视频流 1920×1080。作者章节展示多参考、Seedance 2.6 对话、Flash 追逐、Kling 4.5 情绪表演与 CapCut 剪辑。影片与同名 Higgsfield 作品无关；有推广链接。详细观看教程待补。 ",
+          "publishedAt": "2026-12-22T21:02:24+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "tutorials:https://www.youtube.com/watch?v=q8aNJMBPh_I",
+          "url": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+          "source": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+          "validUntil": "2026-12-26T16:11:50.000Z",
+          "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 346,536 次观看，播放器视频流 3840×2160。Claude + Anime Studio 动作短片，作者展示失败版本与修正、三种画风对照及积分总额；含推广。详细观看教程待补。 ",
+          "publishedAt": "2026-12-20T00:11:50+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "tutorials:https://www.youtube.com/watch?v=ei9iGH5S4FY",
+          "url": "https://www.youtube.com/watch?v=ei9iGH5S4FY",
+          "source": "https://skill-manager.ai-madame.academy/s/previz-to-happywan-guide",
+          "validUntil": "2026-12-26T14:15:31.000Z",
+          "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 45,389 次观看，播放器视频流 3840×2160。作者展示 Astra/Codex → Three.js 预演 → HyperFrames → HappyWan 视频参考 → Topaz 的流程，附提示词与模板入口。详细观看教程待补。 ",
+          "publishedAt": "2026-12-19T22:15:31+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "tutorials:https://www.youtube.com/watch?v=ytdJGdKAE7c",
+          "url": "https://www.youtube.com/watch?v=ytdJGdKAE7c",
+          "source": "https://kling-4-5-ai-animation.vercel.app/",
+          "validUntil": "2026-12-25T18:50:12.000Z",
+          "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 137,069 次观看，播放器视频流 3840×2160。作者演示 Kling 4.5 动画并提供提示词网站；含推广链接。详细观看教程待补。 ",
+          "publishedAt": "2026-12-19T02:50:12+08:00",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    },
+    "filmmakers": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "本轮新增 5 条待核。五位创作者以近期作品与原始资料对应；Instagram 原生粉丝数未核，不进排序。",
+      "routes": [
+        {
+          "url": "https://www.jdcentertainment.com/about",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://vimeo.com/1257371544",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.youtube.com/@julzcea",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3qpXEEWOhzg",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://x.com/karyabangjumawa",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://genwave.tv/en/video/3ebf8448-509c-415b-a837-edd9fbfb20ef",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://www.chrisfryant.com/",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://x.com/cfryant/status/2135389997549175286",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        },
+        {
+          "url": "https://daniilvolkau.myportfolio.com",
+          "result": "Specific original or creator URL located; see card for missing fields."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0RTQAqehLAQ",
+          "result": "Independent evidence or creator documentation, limitations on card."
+        }
+      ],
+      "pending": [
+        {
+          "id": "filmmakers:https://www.jdcentertainment.com/about",
+          "url": "https://www.jdcentertainment.com/about",
+          "source": "https://vimeo.com/1257371544",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "官方简介证实为拥有20多年传统导演经验的AI导演。12月22日发布《Pinch》，阳光下的圣诞犯罪故事；Instagram原生粉丝数未核，不作排名。",
+          "publishedAt": "2026-12-22",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "filmmakers:https://www.youtube.com/@julzcea",
+          "url": "https://www.youtube.com/@julzcea",
+          "source": "https://www.youtube.com/watch?v=3qpXEEWOhzg",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "12月21日推出纸偶风格《TADAIMA》及《THE LAST SPRING》；12月23日作品报道提及Blender预演镜头的《BEAGLE PROBLEMS》，以动物视角和近景叙事。后者首发日期、Instagram原生粉丝数待核，不作排名。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "filmmakers:https://x.com/karyabangjumawa",
+          "url": "https://x.com/karyabangjumawa",
+          "source": "https://genwave.tv/en/video/3ebf8448-509c-415b-a837-edd9fbfb20ef",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "团队由Nur Hidayat Monri与Aldo Prianandi组成；《OFF LEASH》获PixLight 2026大奖。近日作品《STRING》以跨年代的红气球讲述家庭关系。原始影片发布日期与Instagram原生粉丝数未核，不作排名。",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "filmmakers:https://www.chrisfryant.com/",
+          "url": "https://www.chrisfryant.com/",
+          "source": "https://x.com/cfryant/status/2135389997549175286",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "官网公开Instagram @chrisfryant。12月22日发布科幻恐怖系列《Pneumatic》第一集；本人称使用真实手语，Cate Bligh参与剪辑和声音设计。Instagram原生粉丝数未核，不作排名。",
+          "publishedAt": "2026-12-22",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        },
+        {
+          "id": "filmmakers:https://daniilvolkau.myportfolio.com",
+          "url": "https://daniilvolkau.myportfolio.com",
+          "source": "https://www.youtube.com/watch?v=0RTQAqehLAQ",
+          "validUntil": "2026-12-27T02:18:01Z",
+          "noteZh": "12月22日发布11分钟短片合集《Invented Brands》，用15则虚构广告戏仿熟悉的电影类型；作者另有系列科幻及记忆题材作品。Instagram原生粉丝数未核，不作排名。",
+          "publishedAt": "2026-12-22",
+          "nextCheck": "Recheck missing original dates, metrics, cover, creator attribution and film review as stated on card."
+        }
+      ]
+    }
+  },
+  "additions": {
+    "instagram": [],
+    "x": [],
+    "reddit": [],
+    "youtube": [],
+    "douyin": [],
+    "douyin_series": [],
+    "tiktok": [],
+    "bilibili": [],
+    "xhs": [],
+    "tutorials": [],
+    "filmmakers": []
+  },
+  "publishedPending": {
+    "instagram": [
+      {
+        "id": "DhIzv8vyATG",
+        "titleZh": "小人物的大爱｜圣诞奇迹",
+        "titleEn": "Some of the Biggest Hearts Belong to the Smallest People",
+        "url": "https://www.instagram.com/reel/DhIzv8vyATG/",
+        "noteZh": "@stellina_bridalstory · Vosscore 12/24 第三方快照，报告首发 2026-12-19（时区未知），约 54,500,000 播放、1,700,000 赞、10,800 评论。31 秒；作者标注原创故事、自编自导（Kolbo 生成）。 原站打不开，原生指标、分享、真实封面及完整播放待核。",
+        "noteEn": "@stellina_bridalstory · Dec 24 third-party Vosscore snapshot, reported publication 2026-12-19 (timezone unspecified), about 54,500,000 views, 1,700,000 likes and 10,800 comments. 31s; original mini-film, credited as written and directed by the creator (made on Kolbo). Native page unavailable; native metrics, shares, authentic poster and full playback pending.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-26T23:59:59Z",
+        "publishedDate": "2026-12-19",
+        "dateEvidence": {
+          "source": "https://vosscore.com/trend/6b28629cceda4866709440cb",
+          "dateLabel": "2026-12-19"
+        },
+        "evidenceUrl": "https://vosscore.com/trend/6b28629cceda4866709440cb",
+        "metricsEvidence": {
+          "source": "Vosscore third-party snapshot (rounded)",
+          "url": "https://vosscore.com/trend/6b28629cceda4866709440cb",
+          "observedDate": "2026-12-24",
+          "views": 54500000,
+          "likes": 1700000,
+          "comments": 10800
+        }
+      },
+      {
+        "id": "DhFHvpkSviC",
+        "titleZh": "猫咪午夜守护者",
+        "titleEn": "Cats Secretly Protecting You",
+        "url": "https://www.instagram.com/reel/DhFHvpkSviC/",
+        "noteZh": "@mihunkueh · Vosscore 12/24 第三方快照，报告首发 2026-12-18（时区未知），约 32,700,000 播放、2,300,000 赞、8,000 评论。35 秒；超自然动画以作者自己的两只猫 Mimi、Momo 为主角，Kling 4.5，标注改编 @ernur.aifilms 的提示词。 原站打不开，原生指标、分享、真实封面及完整播放待核。",
+        "noteEn": "@mihunkueh · Dec 24 third-party Vosscore snapshot, reported publication 2026-12-18 (timezone unspecified), about 32,700,000 views, 2,300,000 likes and 8,000 comments. 35s supernatural anime about the creator’s cats Mimi and Momo, Kling 4.5, credited adapted prompt from @ernur.aifilms. Native page unavailable; native metrics, shares, authentic poster and full playback pending.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-25T23:59:59Z",
+        "publishedDate": "2026-12-18",
+        "dateEvidence": {
+          "source": "https://vosscore.com/trend/6b2712adceda48667080fce7",
+          "dateLabel": "2026-12-18"
+        },
+        "evidenceUrl": "https://vosscore.com/trend/6b2712adceda48667080fce7",
+        "metricsEvidence": {
+          "source": "Vosscore third-party snapshot (rounded)",
+          "url": "https://vosscore.com/trend/6b2712adceda48667080fce7",
+          "observedDate": "2026-12-24",
+          "views": 32700000,
+          "likes": 2300000,
+          "comments": 8000
+        }
+      },
+      {
+        "id": "DhJsQ23BLGr",
+        "titleZh": "别惹那只小狗",
+        "titleEn": "They Kicked the Wrong Puppy's Home",
+        "url": "https://www.instagram.com/reel/DhJsQ23BLGr/",
+        "noteZh": "@eoh_franca · PicMany 12/24 第三方快照，报告首发 2026-12-20（时区未知），约 125,200 播放、10,400 赞。四名恶霸、被遗弃的小狗与撑红伞的救援者，Kling 4.5。单条页面另有约 1.01 万赞、83 评论，和主页快照并非同次采样。 原站打不开，原生指标、分享、真实封面及完整播放待核。",
+        "noteEn": "@eoh_franca · Dec 24 third-party PicMany snapshot, reported publication 2026-12-20 (timezone unspecified), about 125,200 views, 10,400 likes. Four thugs, an abandoned puppy and a rescuer with a red umbrella, Kling 4.5. Separate reel snapshot has ~10.1K likes/83 comments, not the same sample as the profile. Native page unavailable; native metrics, shares, authentic poster and full playback pending.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-27T02:17:49Z",
+        "publishedDate": "2026-12-20",
+        "dateEvidence": {
+          "source": "https://picmany.com/eoh_franca",
+          "dateLabel": "2026-12-20"
+        },
+        "evidenceUrl": "https://picmany.com/eoh_franca",
+        "metricsEvidence": {
+          "source": "PicMany third-party snapshot (rounded)",
+          "url": "https://picmany.com/eoh_franca",
+          "observedDate": "2026-12-24",
+          "views": 125200,
+          "likes": 10400
+        }
+      }
+    ],
+    "x": [
+      {
+        "titleZh": "《Pinch》｜阳光下的圣诞犯罪故事",
+        "titleEn": "Pinch",
+        "url": "https://x.com/jordandchesney/status/2135403054660808831",
+        "noteZh": "12月22日上海23:52发布。约6分钟犯罪短片，CapCut出品；Seedance 2.5为主，另有一镜2.6。12月24日第三方镜像：173,806次帖文浏览、1,844赞、189转发＋135引用；非X原生实时。官方Vimeo有4K成片，完整审片待核。",
+        "noteEn": "Posted Dec 22 at 23:52 Shanghai. A nearly six-minute crime short produced by CapCut, mostly Seedance 2.5 with one 2.6 shot. Dec 24 third-party mirror: 173,806 post views, 1,844 likes, 189 reposts and 135 quotes; not native live X metrics. Official Vimeo release exists; full review pending.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "publishedAt": "2026-12-22T15:52:00Z",
+        "metricsEvidence": {
+          "source": "teapawt third-party mirror snapshot",
+          "url": "https://teapawt.org/jordandchesney/status/2135403054660808831",
+          "observedDate": "2026-12-24",
+          "views": 173806,
+          "likes": 1844,
+          "reposts": 189,
+          "quotes": 135
+        },
+        "evidenceUrl": "https://vimeo.com/1257371544",
+        "coverSource": "https://i.vimeocdn.com/video/2240848824-0c43f5fca80e7a272e5d0b000c042fe4c945d592b99c6a744a71380b481634ab-d_2400?region=us",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-604c0de900ac.jpg"
+      },
+      {
+        "titleZh": "印度童年回忆短片｜代码构建影像",
+        "titleEn": "Film about growing up in India",
+        "url": "https://x.com/saiyeniganti/status/2135374102181626022",
+        "noteZh": "12月22日上海21:57发布。Sai Yeniganti以GPT-6.3 Astra、Blender Python及真实地形资料制作回忆短片，非生成式视频模型直出。第三方镜像12月24日快照：110,786浏览、2,649赞、193转发＋44引用；原生指标、完整审片及可用封面待核。",
+        "noteEn": "Posted Dec 22 at 21:57 Shanghai. Sai Yeniganti made a childhood-memory film with GPT-6.3 Astra, Blender Python, and real terrain references, rather than a generative video model. Dec 24 third-party mirror: 110,786 post views, 2,649 likes, 193 reposts and 44 quotes. Native metrics, full review and usable poster pending.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "publishedAt": "2026-12-22T13:57:00Z",
+        "metricsEvidence": {
+          "source": "teapawt third-party mirror snapshot",
+          "url": "https://www.xitter.cf/saiyeniganti/status/2135374102181626022",
+          "observedDate": "2026-12-24",
+          "views": 110786,
+          "likes": 2649,
+          "reposts": 193,
+          "quotes": 44
+        },
+        "evidenceUrl": "https://www.reddit.com/r/codex/comments/1yr2tmf/made_a_short_film_about_growing_up_in_india_to/"
+      },
+      {
+        "titleZh": "《Christmas in LA》｜洛杉矶的圣诞音乐短片",
+        "titleEn": "Christmas in LA",
+        "url": "https://x.com/heavypulp/status/2133730404704133590",
+        "noteZh": "近七天补入：12月18日上海09:05发布。Heavy Pulp用自己过去15年积累的地点照片作为场景参考，以Venice Studio制作大部分影像。12月24日第三方镜像：58,144浏览、798赞、207转发＋40引用。原生指标与完整审片待核。",
+        "noteEn": "Seven-day backfill: posted Dec 18 at 09:05 Shanghai. Heavy Pulp drew on fifteen years of location photos and generated most footage in Venice Studio. Dec 24 mirror snapshot: 58,144 views, 798 likes, 207 reposts plus 40 quotes. Native metrics and full review pending.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-25T01:05:00Z",
+        "publishedAt": "2026-12-18T01:05:00Z",
+        "metricsEvidence": {
+          "source": "teapawt third-party mirror snapshot",
+          "url": "https://xitter.gq/heavypulp/status/2133730404704133590",
+          "observedDate": "2026-12-24",
+          "views": 58144,
+          "likes": 798,
+          "reposts": 207,
+          "quotes": 40
+        },
+        "evidenceUrl": "https://www.youtube.com/watch?v=ZvOF5_AWwdQ",
+        "coverSource": "https://i.ytimg.com/vi/ZvOF5_AWwdQ/hqdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-8d315201334a.jpg"
+      },
+      {
+        "titleZh": "《BLOOD DEBT》｜兽人与亡灵的黑暗奇幻短片",
+        "titleEn": "BLOOD DEBT",
+        "url": "https://x.com/JSFILMZ0412/status/2135768782367060360",
+        "noteZh": "作者YouTube于12月23日发布4分钟原创奇幻短片，Kling 4.5动作挑战参赛作品；作者报成本约100美元，人物追寻女儿的危机驱动叙事。TAKE于12月24日索引该X原帖。X首发时刻、X转发＋引用与审片待核；YouTube指标不充作X指标。",
+        "noteEn": "Creator's Dec 23 YouTube release describes a four-minute original dark fantasy film, a Kling 4.5 action challenge entry with a reported $100 budget. TAKE indexed the X post Dec 24. X publication timestamp, reposts/quotes and film review pending; YouTube metrics not substituted.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "evidenceUrl": "https://www.youtube.com/watch?v=xj_loJMvf8I",
+        "coverSource": "https://img.take.hk/cov640/3e724147d99d.webp",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-4babe48eb655.jpg"
+      },
+      {
+        "titleZh": "橡树守护者｜灾难反转视觉短片",
+        "titleEn": "30-meter oak transforms into guardian",
+        "url": "https://x.com/CharaspowerAI/status/2135405033923465249",
+        "noteZh": "TAKE于12月23日记录此原帖：暴风雨中的橡树化成巨型守护者，接住倒塌楼体后重新扎根；作者分享提示词。未独立核实原帖发布时间、X原生转发＋引用、片长和封面；仅作线索。",
+        "noteEn": "TAKE indexed this original post Dec 23: a storm-battered oak becomes a towering guardian, catches a collapsing building and re-roots. Creator reportedly shares the prompt. Native publication time, reposts/quotes, runtime, cover and film review unverified.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "evidenceUrl": "https://take.hk/en/creators/charaspowerai/?src=sh_today"
+      }
+    ],
+    "reddit": [
+      {
+        "id": "1yodorc",
+        "titleZh": "圣诞老人大战格林奇",
+        "titleEn": "Santa vs Grinch",
+        "url": "https://www.reddit.com/r/aivideos/comments/1yodorc/santa_vs_grinch/",
+        "noteZh": "12/23 社区 Top Posts Bot 榜单：9,051 karma、212 评论（非原帖实时指标）。发帖 u/Most_Cupcake_322。原帖页面显示 5d ago，确切首发时间待核。圣诞主题奇幻动作片段；原始制作人身份与完整播放待核。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Dec 23 community Top Posts Bot: 9,051 karma and 212 comments, not live native metrics. Posted by u/Most_Cupcake_322; original page shows 5d ago, exact time unverified. Christmas-themed stylized fantasy action clip; filmmaker attribution and full playback unverified. Poster link located; CDN image availability unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-27T02:17:49Z",
+        "evidenceUrl": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+        "metricsEvidence": {
+          "source": "Reddit r/aivideos community Top Posts Bot Dec 23 report",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "observedDate": "2026-12-24",
+          "karma": 9051,
+          "comments": 212
+        },
+        "coverSource": "https://external-preview.redd.it/santa-vs-grinch-v0-YTJpamNpMzVvZjhpMQlGnhO2DUgign2fd0-D05ynEdELDmWUHVoI8k9XhseG.png?auto=webp&format=pjpg&s=f261b436e13d650cd92fda8f2590e9b4a86d9cf6",
+        "dateEvidence": {
+          "source": "https://www.reddit.com/r/aivideos/comments/1yodorc/santa_vs_grinch/",
+          "dateLabel": "5d ago, observed Dec 24; exact time unknown"
+        }
+      },
+      {
+        "id": "1yoe19k",
+        "titleZh": "雪地武士与村庄秘密",
+        "titleEn": "Snowy warrior and village secret",
+        "url": "https://www.reddit.com/r/aivideos/comments/1yoe19k/theyre_gonna_be_making_whole_episodes_soon_enough/",
+        "noteZh": "12/23 社区 Top Posts Bot 榜单：3,324 karma、327 评论（非原帖实时指标）。发帖 u/SMmania。原帖页面显示 5d ago，确切首发时间待核。雪地武士与怪物及村庄秘密；发帖者不一定是创作者，完整播放待核。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Dec 23 community Top Posts Bot: 3,324 karma and 327 comments, not live native metrics. Posted by u/SMmania; original page shows 5d ago, exact time unverified. Snowy warrior, monsters and a village secret; the uploader may not be the filmmaker. Full playback unverified. Poster link located; CDN image availability unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-27T02:17:49Z",
+        "evidenceUrl": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+        "metricsEvidence": {
+          "source": "Reddit r/aivideos community Top Posts Bot Dec 23 report",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "observedDate": "2026-12-24",
+          "karma": 3324,
+          "comments": 327
+        },
+        "coverSource": "https://external-preview.redd.it/theyre-gonna-be-making-whole-episodes-soon-enough-v0-d3BwMG0xbm5yZjhpMUH2TZu94wbUH2IWUblF7KzB9-WWB0OYCW4BNNstJjyA.png?auto=webp&crop=smart&format=pjpg&s=3ea4f7f0bfb7bb08b2e3622aaacc8e0ba3e19ed1&width=640",
+        "dateEvidence": {
+          "source": "https://www.reddit.com/r/aivideos/comments/1yoe19k/theyre_gonna_be_making_whole_episodes_soon_enough/",
+          "dateLabel": "5d ago, observed Dec 24; exact time unknown"
+        }
+      },
+      {
+        "id": "1yqgeee",
+        "titleZh": "ANIMEVERSE｜50 位动漫传奇大乱斗",
+        "titleEn": "ANIMEVERSE | 50 Anime Legends Crossover",
+        "url": "https://www.reddit.com/r/aivideos/comments/1yqgeee/animeverse_50_anime_legends_crossover/",
+        "noteZh": "12/23 社区 Top Posts Bot 榜单：1,736 karma、271 评论（非原帖实时指标）。发帖 u/THEBLUEHORIZON_AI。原帖页面显示 2d ago，确切首发时间待核。动漫角色同人混战；不是官方联动，也未完成独立审片。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Dec 23 community Top Posts Bot: 1,736 karma and 271 comments, not live native metrics. Posted by u/THEBLUEHORIZON_AI; original page shows 2d ago, exact time unverified. Fan crossover battle, not an official franchise collaboration; full review pending. Poster link located; CDN image availability unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-27T02:17:49Z",
+        "evidenceUrl": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+        "metricsEvidence": {
+          "source": "Reddit r/aivideos community Top Posts Bot Dec 23 report",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "observedDate": "2026-12-24",
+          "karma": 1736,
+          "comments": 271
+        },
+        "coverSource": "https://external-preview.redd.it/animeverse-50-anime-legends-crossover-v0-MHVnNzV0cWx4eThpMZFRWiqv8twlNVrloq_cgF_R-dkN6X4oWfX8Ik3Mukgf.png?auto=webp&crop=smart&format=pjpg&s=16dd2536171a3bfe13f87f1879b03ece7d64adce&width=640",
+        "dateEvidence": {
+          "source": "https://www.reddit.com/r/aivideos/comments/1yqgeee/animeverse_50_anime_legends_crossover/",
+          "dateLabel": "2d ago, observed Dec 24; exact time unknown"
+        }
+      },
+      {
+        "id": "1ynt3il",
+        "titleZh": "便利店怪物战",
+        "titleEn": "Convenience-store monster encounter",
+        "url": "https://www.reddit.com/r/aivideos/comments/1ynt3il/animation_is_cooked_stop_the_cope/",
+        "noteZh": "12/23 社区 Top Posts Bot 榜单：1,403 karma、480 评论（非原帖实时指标）。发帖 u/MirrorPiNet。原帖页面显示 6d ago，确切首发时间待核。便利店遭遇怪物后延展至城市的战斗片段；可能是转载，原始创作者待核。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Dec 23 community Top Posts Bot: 1,403 karma and 480 comments, not live native metrics. Posted by u/MirrorPiNet; original page shows 6d ago, exact time unverified. Convenience-store monster encounter extending into city action; may be a repost, original creator unverified. Poster link located; CDN image availability unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-27T02:17:49Z",
+        "evidenceUrl": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+        "metricsEvidence": {
+          "source": "Reddit r/aivideos community Top Posts Bot Dec 23 report",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "observedDate": "2026-12-24",
+          "karma": 1403,
+          "comments": 480
+        },
+        "coverSource": "https://external-preview.redd.it/animation-is-cooked-stop-the-cope-v0-NzdjOGV5NGl4YThpMXK741VPw8F_ciSOgh1fK3mVyl6pX_4gT55YQnVDuOxx.png?auto=webp&crop=smart&format=pjpg&s=10243fdd269052544ce71d52b2929f757fe17240&width=640",
+        "dateEvidence": {
+          "source": "https://www.reddit.com/r/aivideos/comments/1ynt3il/animation_is_cooked_stop_the_cope/",
+          "dateLabel": "6d ago, observed Dec 24; exact time unknown"
+        }
+      },
+      {
+        "id": "1yqbj7a",
+        "titleZh": "猫咪大战黄瓜怪",
+        "titleEn": "Cat Fight!",
+        "url": "https://www.reddit.com/r/aivideos/comments/1yqbj7a/cat_fight/",
+        "noteZh": "12/23 社区 Top Posts Bot 榜单：1,231 karma、47 评论（非原帖实时指标）。发帖 u/reddit_lurker1234567。原帖页面显示 2d ago，确切首发时间待核。白猫变身与黄瓜怪对抗的动作恶搞；不能当作已核独立短片。 原帖封面链接已定位，但 CDN 图像可用性未独立确认。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Dec 23 community Top Posts Bot: 1,231 karma and 47 comments, not live native metrics. Posted by u/reddit_lurker1234567; original page shows 2d ago, exact time unverified. White-cat transformation and cucumber-monster fight gag; not verified as a standalone short film. Poster link located; CDN image availability unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:17:49Z",
+        "validUntil": "2026-12-27T02:17:49Z",
+        "evidenceUrl": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+        "metricsEvidence": {
+          "source": "Reddit r/aivideos community Top Posts Bot Dec 23 report",
+          "url": "https://www.reddit.com/r/aivideos/comments/1yrrqai/hotshot_showcase/",
+          "observedDate": "2026-12-24",
+          "karma": 1231,
+          "comments": 47
+        },
+        "coverSource": "https://external-preview.redd.it/cat-fight-v0-b2JucXljZXR5eDhpMaM19iflR8YVMjEP2IGk5bZ3rP-VWexwGZ6fTNOa2u1A.png?auto=webp&crop=smart&format=pjpg&s=061e3cf36b7bf7912b09e59c4f2fd27f6095b467&width=640",
+        "dateEvidence": {
+          "source": "https://www.reddit.com/r/aivideos/comments/1yqbj7a/cat_fight/",
+          "dateLabel": "2d ago, observed Dec 24; exact time unknown"
+        }
+      }
+    ],
+    "youtube": [
+      {
+        "titleZh": "《JACKED》",
+        "titleEn": "JACKED",
+        "url": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+        "noteZh": "12 月 24 日 YouTube 原生公开数据 545,195 次观看，播放器视频流 3840×2160。15 分 33 秒。真人拍摄与 AI 增强结合，男主把生活交给 AI 优化。Higgsfield 资助制作及积分；本次为正片，不是之前 X 预告。未完成正片审查。 ",
+        "noteEn": "Dec 24 native YouTube public player snapshot: 545,195 views, 3840×2160 video stream. 15m33s. Live action combined with AI enhancement; a man delegates his life to AI optimization. Higgsfield funded the production and credits; this is the full film, not the prior X trailer. Full film review pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-27T02:17:42.000Z",
+        "publishedAt": "2026-12-22T23:05:52+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+          "observedDate": "2026-12-24",
+          "views": 545195
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=_DrNFrrr_vk",
+        "coverSource": "https://i.ytimg.com/vi/_DrNFrrr_vk/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-d1fd9f2d0edc.jpg"
+      },
+      {
+        "titleZh": "《SHADOWBORNE》猎魔人前传",
+        "titleEn": "SHADOWBORNE — Prologue",
+        "url": "https://www.youtube.com/watch?v=Ci8IWmXQBYk",
+        "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 788,141 次观看，播放器视频流 3840×2160。21 分 35 秒。雪村少年成为猎魔人的起源篇，Higgsfield 合作创作者。未完成正片审查。 ",
+        "noteEn": "Seven-day backfill. Dec 24 native YouTube public player snapshot: 788,141 views, 3840×2160 video stream. 21m35s. A snowy-village monster hunter origin story; Higgsfield creative partner. Full film review pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-24T15:15:11.000Z",
+        "publishedAt": "2026-12-17T23:15:11+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=Ci8IWmXQBYk",
+          "observedDate": "2026-12-24",
+          "views": 788141
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Ci8IWmXQBYk",
+        "coverSource": "https://i.ytimg.com/vi/Ci8IWmXQBYk/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-ab1b07a0c973.jpg"
+      },
+      {
+        "titleZh": "《The Veil King》",
+        "titleEn": "The Veil King",
+        "url": "https://www.youtube.com/watch?v=TMRhSJ4j-bY",
+        "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 383,734 次观看，播放器视频流 3840×2160。23 分 10 秒。Yonatan Dor 导演；官方确认 AI 动画，无对白、中世纪木偶寓言。未完成正片审查。 ",
+        "noteEn": "Seven-day backfill. Dec 24 native YouTube public player snapshot: 383,734 views, 3840×2160 video stream. 23m10s. Directed by Yonatan Dor; official studio confirms AI animation, a dialogue-free medieval puppet fable. Full film review pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-24T18:05:17.000Z",
+        "publishedAt": "2026-12-18T02:05:17+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=TMRhSJ4j-bY",
+          "observedDate": "2026-12-24",
+          "views": 383734
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://thedorbrothers.com/work/the-veil-king/",
+        "coverSource": "https://i.ytimg.com/vi/TMRhSJ4j-bY/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-3eb502199aad.jpg"
+      },
+      {
+        "titleZh": "《STONEHOLD》一箭惊醒森林",
+        "titleEn": "STONEHOLD — One Arrow Woke the Whole Forest",
+        "url": "https://www.youtube.com/watch?v=3esz5dbXe70",
+        "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 817,723 次观看，播放器视频流 3840×2160。15 分 09 秒。Blackwick Film Studios 自述为 AI 辅助影像及声音，从打猎至村落围城的黑暗奇幻，具体视频模型未披露。未完成正片审查。 ",
+        "noteEn": "Seven-day backfill. Dec 24 native YouTube public player snapshot: 817,723 views, 3840×2160 video stream. 15m09s. Blackwick Film Studios reports AI-assisted image and audio work; a dark fantasy escalating from a hunt to a siege. Specific video model undisclosed. Full film review pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-26T17:00:06.000Z",
+        "publishedAt": "2026-12-20T01:00:06+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=3esz5dbXe70",
+          "observedDate": "2026-12-24",
+          "views": 817723
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=3esz5dbXe70",
+        "coverSource": "https://i.ytimg.com/vi/3esz5dbXe70/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-ac1e0830ff91.jpg"
+      },
+      {
+        "titleZh": "《THE PASSING》",
+        "titleEn": "THE PASSING",
+        "url": "https://www.youtube.com/watch?v=Q8Geb8CzDpc",
+        "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 311,994 次观看，播放器视频流 3840×2160。2 分 43 秒。Mochuelo Marin 以宏大生物经过人类城市为核心的宇宙恐怖实验，原帖标注 AI 短片，未公开具体模型。未完成正片审查。 ",
+        "noteEn": "Seven-day backfill. Dec 24 native YouTube public player snapshot: 311,994 views, 3840×2160 video stream. 2m43s. Mochuelo Marin's experimental cosmic horror centers on colossal beings passing through human cities; author tags it as an AI short, no specific model disclosed. Full film review pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-24T16:30:03.000Z",
+        "publishedAt": "2026-12-18T00:30:03+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=Q8Geb8CzDpc",
+          "observedDate": "2026-12-24",
+          "views": 311994
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=Q8Geb8CzDpc",
+        "coverSource": "https://i.ytimg.com/vi/Q8Geb8CzDpc/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-d80c034591c8.jpg"
+      }
+    ],
+    "douyin": [
+      {
+        "id": "7722108608174886159",
+        "titleZh": "《霓裳特工番外篇：香港狂奔》",
+        "titleEn": "Neon Agent: Hong Kong Chase",
+        "url": "https://www.douyin.com/video/7722108608174886159",
+        "noteZh": "JustinAIGC，12/22 20:45 发布。原创 AI 特工动作，原生索引确认作者与日期；播放、原图和成片待核。",
+        "noteEn": "JustinAIGC, posted Dec 22 at 20:45 CST. Original AI spy-action short; native indexing confirms creator and date. Views, artwork and playback pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-29T12:45:00.000Z",
+        "publishedAt": "2026-12-22T20:45:00+08:00",
+        "datePrecision": "timestamp",
+        "evidenceUrl": "https://www.douyin.com/video/7722108608174886159",
+        "source": "https://www.douyin.com/video/7722108608174886159"
+      },
+      {
+        "id": "7721776715072064783",
+        "titleZh": "《长夜祭》第一话修订版",
+        "titleEn": "Long Night Festival — episode 1 revised",
+        "url": "https://www.douyin.com/video/7721776715072064783",
+        "noteZh": "12/21 23:17 发布的 V2.1 修订版，作者说明3分43秒、48个逻辑镜；黑暗动画，弟弟被选中后姐姐代替弟弟参加抽选。非首映判断，作者身份、播放、原图和成片待核。",
+        "noteEn": "Dec 21 at 23:17 CST, revised V2.1; creator description reports 3:43 and 48 logical shots. A sister volunteers in place of her younger brother in a dystopian lottery. Creator identity, views, artwork and playback pending; not a premiere claim.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-28T15:17:00.000Z",
+        "publishedAt": "2026-12-21T23:17:00+08:00",
+        "datePrecision": "timestamp",
+        "evidenceUrl": "https://www.douyin.com/video/7721776715072064783",
+        "source": "https://www.douyin.com/video/7721776715072064783"
+      },
+      {
+        "id": "7720653942778618202",
+        "titleZh": "《许愿门》01",
+        "titleEn": "The Wish Door 01",
+        "url": "https://www.douyin.com/video/7720653942778618202",
+        "noteZh": "12/18 22:40 发布。作者称原创AI悬疑寓言短片，以许愿卡片呈现欲望与选择；原生播放、原图和成片待核。",
+        "noteEn": "Published Dec 18 at 22:40 CST. Creator-described original AI suspense fable, using a wish card to explore desire and choice. Views, artwork and playback pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-25T14:40:00.000Z",
+        "publishedAt": "2026-12-18T22:40:00+08:00",
+        "datePrecision": "timestamp",
+        "evidenceUrl": "https://www.douyin.com/video/7720653942778618202",
+        "source": "https://www.douyin.com/video/7720653942778618202"
+      },
+      {
+        "id": "7720168203015441698",
+        "titleZh": "为了保住一身羊毛，这只小羊跑遍中国传统美学",
+        "titleEn": "A little sheep runs through traditional Chinese aesthetics",
+        "url": "https://www.douyin.com/video/7720168203015441698",
+        "noteZh": "小a.，12/17 15:15 发布。DeepSea 雷达12/20第三方快照3.4万赞（不是播放）。创作者注明借鉴@第零帧。原生播放、完整成片待核。",
+        "noteEn": "Xiao A, posted Dec 17 at 15:15 CST. DeepSea Radar third-party snapshot Dec 20: 34,000 likes, not views. Credit to @第零帧. Native views and full film review pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-24T07:15:00.000Z",
+        "publishedAt": "2026-12-17T15:15:00+08:00",
+        "datePrecision": "timestamp",
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+        "source": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+        "metricsEvidence": {
+          "source": "DeepSea Radar third-party snapshot",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-20/",
+          "observedDate": "2026-12-20",
+          "likes": 34000
+        },
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-20/f497fed06268ea5d.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin-76c77adab50c.jpg"
+      },
+      {
+        "id": "7721739795294434730",
+        "titleZh": "《纸扎铺》",
+        "titleEn": "The Paper Offerings Shop",
+        "url": "https://www.douyin.com/video/7721739795294434730",
+        "noteZh": "JQ剧场，12/21 20:54 发布。作者标原创悬疑短片；播放量、真实封面及成片待核。",
+        "noteEn": "JQ Theatre, posted Dec 21 at 20:54 CST. Creator-labelled original suspense short; views, official artwork and playback pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-28T12:54:00.000Z",
+        "publishedAt": "2026-12-21T20:54:00+08:00",
+        "datePrecision": "timestamp",
+        "evidenceUrl": "https://www.douyin.com/video/7721739795294434730",
+        "source": "https://www.douyin.com/video/7721739795294434730"
+      }
+    ],
+    "douyin_series": [
+      {
+        "id": "7720137581140118552",
+        "titleZh": "《持械入宋：第十二季》",
+        "titleEn": "Entering Song with Modern Technology, season 12",
+        "url": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+        "noteZh": "红果官网12/19上线；12/24详情页热度8407万（非抖音播放）。142集，古装群像、战事和朝廷博弈并行。抖音首发日期、全片工艺待核。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Hongguo listing date 2026-12-19; Dec 24 official detail-page heat 84,070,000, not Douyin plays. 142 episodes; historical ensemble, conflict and court intrigue. Douyin release date and film craft unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-26T00:00:00.000Z",
+        "publishedAt": "2026-12-19",
+        "datePrecision": "day",
+        "evidenceUrl": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+        "source": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+        "metricsEvidence": {
+          "source": "Hongguo official series detail heat",
+          "url": "https://hongguoduanju.com/detail?series_id=7720137581140118552",
+          "observedDate": "2026-12-24",
+          "heat": 84070000
+        },
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/27098128803fb9e918e0f142a3958fee~tplv-81nmtwyey9-superreso-aifit%3A1200%3A0.image?lk3s=253f70db&x-expires=1803255497&x-signature=%2FvEB2XSi8ITEttZ6DNlwq9C1la8%3D"
+      },
+      {
+        "id": "7719786166068710424",
+        "titleZh": "《查寝那晚，302的锁开了》",
+        "titleEn": "The Night Room 302 Was Unlocked",
+        "url": "https://hongguoduanju.com/detail?series_id=7719786166068710424",
+        "noteZh": "红果官网12/18上线；12/24详情页热度5261万（非抖音播放）。63集，宿舍失踪引出校园悬疑旧案。抖音首发日期、全片工艺待核。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Hongguo listing date 2026-12-18; Dec 24 official detail-page heat 52,610,000, not Douyin plays. 63 episodes; a dormitory disappearance reopens a campus mystery. Douyin release date and film craft unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-25T00:00:00.000Z",
+        "publishedAt": "2026-12-18",
+        "datePrecision": "day",
+        "evidenceUrl": "https://hongguoduanju.com/detail?series_id=7719786166068710424",
+        "source": "https://hongguoduanju.com/detail?series_id=7719786166068710424",
+        "metricsEvidence": {
+          "source": "Hongguo official series detail heat",
+          "url": "https://hongguoduanju.com/detail?series_id=7719786166068710424",
+          "observedDate": "2026-12-24",
+          "heat": 52610000
+        },
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ae4cfadb634ab2caf75d158042213746~tplv-81nmtwyey9-superreso-aifit%3A1200%3A0.image?lk3s=253f70db&x-expires=1803254616&x-signature=cOz3WpetFKD8QYQbBo%2FUalX7d00%3D"
+      },
+      {
+        "id": "7720597154535853118",
+        "titleZh": "《非遗游神：我扮神明斩妖魔》",
+        "titleEn": "The Folk Deity Performer",
+        "url": "https://hongguoduanju.com/detail?series_id=7720597154535853118",
+        "noteZh": "红果官网12/21上线；12/24详情页热度5357万（非抖音播放）。100集，非遗表演与都市奇幻结合。抖音首发日期、全片工艺待核。",
+        "noteEn": "Hongguo listing date 2026-12-21; Dec 24 official detail-page heat 53,570,000, not Douyin plays. 100 episodes; folk performance and urban fantasy. Douyin release date and film craft unverified.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-28T00:00:00.000Z",
+        "publishedAt": "2026-12-21",
+        "datePrecision": "day",
+        "evidenceUrl": "https://hongguoduanju.com/detail?series_id=7720597154535853118",
+        "source": "https://hongguoduanju.com/detail?series_id=7720597154535853118",
+        "metricsEvidence": {
+          "source": "Hongguo official series detail heat",
+          "url": "https://hongguoduanju.com/detail?series_id=7720597154535853118",
+          "observedDate": "2026-12-24",
+          "heat": 53570000
+        },
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9b75ca47d91b0e06781bb931bd571663~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803261859&x-signature=dYBejHXdmtd8G7Ij2WYmvNJup10%3D",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-6c048fa0291e.jpg"
+      },
+      {
+        "id": "7720186393309219864",
+        "titleZh": "《直播探奇：哀牢山钓上罕世奇物三》",
+        "titleEn": "Livestreaming the Unknown, season 3",
+        "url": "https://hongguoduanju.com/detail?series_id=7720186393309219864",
+        "noteZh": "红果官网12/20上线；12/24详情页热度4850万（非抖音播放）。87集，直播作为民俗怪谈和冒险的叙事视点。抖音首发日期、全片工艺待核。 封面未成功验证，暂以文字展示。",
+        "noteEn": "Hongguo listing date 2026-12-20; Dec 24 official detail-page heat 48,500,000, not Douyin plays. 87 episodes; livestreaming as the viewpoint for folklore and adventure. Douyin release date and film craft unverified. Cover not verified; text-only for now.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-27T00:00:00.000Z",
+        "publishedAt": "2026-12-20",
+        "datePrecision": "day",
+        "evidenceUrl": "https://hongguoduanju.com/detail?series_id=7720186393309219864",
+        "source": "https://hongguoduanju.com/detail?series_id=7720186393309219864",
+        "metricsEvidence": {
+          "source": "Hongguo official series detail heat",
+          "url": "https://hongguoduanju.com/detail?series_id=7720186393309219864",
+          "observedDate": "2026-12-24",
+          "heat": 48500000
+        },
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/be02006abb7fb43b0a4215f24e2f899d~tplv-81nmtwyey9-superreso-aifit%3A1200%3A0.image?lk3s=253f70db&x-expires=1803262313&x-signature=ExX8gpu6tHTNVXDm%2F8Tjzus8Tmw%3D"
+      },
+      {
+        "id": "7720556375754935321",
+        "titleZh": "《半生账第四季》",
+        "titleEn": "The Account Book of Half a Lifetime, season 4",
+        "url": "https://hongguoduanju.com/detail?series_id=7720556375754935321",
+        "noteZh": "红果官网12/21上线；12/24详情页热度4690万（非抖音播放）。101集，以旧账本为50岁女性重新生活的叙事线索。抖音首发日期、全片工艺待核。",
+        "noteEn": "Hongguo listing date 2026-12-21; Dec 24 official detail-page heat 46,900,000, not Douyin plays. 101 episodes; a ledger becomes the narrative anchor for a 50-year-old woman's new life. Douyin release date and film craft unverified.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-28T00:00:00.000Z",
+        "publishedAt": "2026-12-21",
+        "datePrecision": "day",
+        "evidenceUrl": "https://hongguoduanju.com/detail?series_id=7720556375754935321",
+        "source": "https://hongguoduanju.com/detail?series_id=7720556375754935321",
+        "metricsEvidence": {
+          "source": "Hongguo official series detail heat",
+          "url": "https://hongguoduanju.com/detail?series_id=7720556375754935321",
+          "observedDate": "2026-12-24",
+          "heat": 46900000
+        },
+        "coverSource": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a5989a5b58c62386fa433b695887f100~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803262321&x-signature=WlDZhXjTRVheRN724%2B5LwkpXWIE%3D",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-8c45d571fed9.jpg"
+      }
+    ],
+    "tiktok": [
+      {
+        "id": "7721980047954939156",
+        "titleZh": "布罗利对战比鲁斯｜可灵 4.5 动画二创",
+        "titleEn": "Broly vs Beerus | Kling 4.5 fan animation",
+        "handle": "yapayzekaserisi",
+        "publishedAt": "2026-12-22",
+        "url": "https://www.tiktok.com/@yapayzekaserisi/video/7721980047954939156",
+        "source": "https://ttanon.com/@yapayzekaserisi/video/7721980047954939156",
+        "evidenceUrl": "https://www.24vids.com/video/broly-vs-beerus-its-incredible-how-kling-45-preview-maintains-fluid-motion-and-p-tt-7721980047954939156",
+        "noteZh": "12/24 24vids 第三方同帖快照：300 万播放、395,600 赞；非 TikTok 原生实时指标。作者说明用可灵 4.5 Preview 制作快速旋转的动作场面；龙珠角色二创，版权及完整审片待核。",
+        "noteEn": "Dec 24 third-party same-post 24vids snapshot: 3M views, 395,600 likes; not native live metrics. Creator describes Kling 4.5 Preview for fast spinning action. Dragon Ball fan animation; native date, rights and full footage review pending.",
+        "seenAt": "2026-12-24T02:17:55Z",
+        "validUntil": "2026-12-27T02:17:55Z",
+        "coverSource": "https://ttanon.com/i/c/7721980047954939156-720.webp",
+        "coverCredit": "24vids 同一 TikTok ID 对应的公开封面 / 24vids public preview matched to the exact TikTok video ID",
+        "metricsEvidence": {
+          "source": "24vids third-party snapshot",
+          "url": "https://www.24vids.com/video/broly-vs-beerus-its-incredible-how-kling-45-preview-maintains-fluid-motion-and-p-tt-7721980047954939156",
+          "observedDate": "2026-12-24",
+          "views": 3000000,
+          "likes": 395600
+        },
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-327c9870d658.jpg"
+      },
+      {
+        "id": "7720170318353992973",
+        "titleZh": "五条悟对战程肖宇｜涩谷",
+        "titleEn": "Gojo vs Sung Jin-Woo in Shibuya",
+        "handle": "fan_anime5776",
+        "publishedAt": "2026-12-17",
+        "url": "https://www.tiktok.com/@fan_anime5776/video/7720170318353992973",
+        "source": "https://www.24vids.com/video/gojo-vs-sung-jinwoo-in-shibuya-made-with-kling-45-preview-who-wins-kling-p-tt-7720170318353992973",
+        "noteZh": "近七天补入。12/24 24vids 同帖第三方快照：470 万播放、614,900 赞。作者标注可灵 4.5 Preview；咒术回战与我独自升级跨界角色的同人二创，非官方。镜像日期 12/17（时区未说明）；原生首发、指标、作者归属和完整审片待核。",
+        "noteEn": "Seven-day backfill. Dec 24 24vids same-post third-party snapshot: 4.7M views, 614,900 likes. Caption credits Kling 4.5 Preview; unofficial Jujutsu Kaisen / Solo Leveling fan crossover. Mirror date Dec 17, time zone unreported; native date, metrics, authorship and footage review pending.",
+        "seenAt": "2026-12-24T02:17:55Z",
+        "validUntil": "2026-12-24T07:23:44Z",
+        "coverSource": "https://ttanon.com/i/c/7720170318353992973-720.webp",
+        "coverCredit": "24vids 同一 TikTok ID 对应的公开封面 / 24vids public preview matched to the exact TikTok video ID",
+        "metricsEvidence": {
+          "source": "24vids third-party snapshot",
+          "url": "https://www.24vids.com/video/gojo-vs-sung-jinwoo-in-shibuya-made-with-kling-45-preview-who-wins-kling-p-tt-7720170318353992973",
+          "observedDate": "2026-12-24",
+          "views": 4700000,
+          "likes": 614900
+        },
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-04cfe7253170.jpg"
+      },
+      {
+        "id": "7720176411457096990",
+        "titleZh": "鼬对战乙骨｜第二声钟",
+        "titleEn": "Itachi vs Yuta — The Second Bell",
+        "url": "https://www.tiktok.com/@casperiggyfanpage/video/7720176411457096990",
+        "noteZh": "近七天补入。12/24 24vids 同帖第三方快照：180 万播放、333,000 赞。作者标注可灵 4.5，1分29秒，同人角色战斗；原生首发时间、数据、创作者归属及成片待核。 视频 ID 可推得时间，但不作为平台原生首发确认。",
+        "noteEn": "Seven-day backfill. Dec 24 same-post 24vids snapshot: 1.8M views, 333,000 likes. Caption attributes the 1:29 fan fight to Kling 4.5; native date, metrics, creator attribution and film review pending.",
+        "seenAt": "2026-12-24T02:20:00Z",
+        "validUntil": "2026-12-24T07:47:23Z",
+        "publishedAt": "2026-12-17",
+        "evidenceUrl": "https://www.24vids.com/video/itachi-vs-yuta-the-second-bell-what-happens-when-the-man-who-can-copy-any-p-tt-7720176411457096990",
+        "coverSource": "https://ttanon.com/i/c/7720176411457096990-720.webp",
+        "metricsEvidence": {
+          "source": "24vids third-party snapshot",
+          "url": "https://www.24vids.com/video/itachi-vs-yuta-the-second-bell-what-happens-when-the-man-who-can-copy-any-p-tt-7720176411457096990",
+          "observedDate": "2026-12-24",
+          "views": 1800000,
+          "likes": 333000
+        },
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-cd168ffe2ac2.jpg"
+      }
+    ],
+    "bilibili": [
+      {
+        "id": "BV1JvSAzSE7a",
+        "titleZh": "《我妈结婚那天》",
+        "titleEn": "The Day My Mum Got Married",
+        "url": "https://www.bilibili.com/video/BV1JvSAzSE7a",
+        "noteZh": "哼我超凶的哦。第三方记录12/23首次上榜，1,598,185播放快照；非原生实时数据，首发日期、封面、成片待核。不把上榜日当首发。",
+        "noteEn": "By 哼我超凶的哦. Third-party chart first saw it Dec 23; snapshot 1,598,185 views. Original upload date, artwork and full film unverified; chart date is not publication.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-27T02:18:00.000Z",
+        "evidenceUrl": "https://www.yaobufei.com/radar/item.php?id=2000460874&kind=video&platform=bilibili",
+        "source": "https://www.yaobufei.com/radar/item.php?id=2000460874&kind=video&platform=bilibili",
+        "metricsEvidence": {
+          "source": "Yaobufei third-party chart snapshot",
+          "url": "https://www.yaobufei.com/radar/item.php?id=2000460874&kind=video&platform=bilibili",
+          "observedDate": "2026-12-24",
+          "views": 1598185
+        }
+      },
+      {
+        "id": "BV1zymSzGEaZ",
+        "titleZh": "当你梦见在商场被丧尸包围｜第一人称一镜到底",
+        "titleEn": "POV one-shot: zombies in a shopping mall",
+        "url": "https://www.bilibili.com/video/BV1zymSzGEaZ",
+        "noteZh": "人群当中钻出壹个光头。第三方12/22榜单快照1,652,721播放；第一人称一镜到底恐怖片。原生首发、图、成片待核。",
+        "noteEn": "By 人群当中钻出壹个光头. Dec 22 third-party chart snapshot: 1,652,721 views; first-person one-shot horror. Original release, artwork and playback pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-27T02:18:00.000Z",
+        "evidenceUrl": "https://getanydata.com/tools/hot-search/bilibili/videos/2026-12-22/",
+        "source": "https://getanydata.com/tools/hot-search/bilibili/videos/2026-12-22/",
+        "metricsEvidence": {
+          "source": "AnyData third-party chart snapshot",
+          "url": "https://getanydata.com/tools/hot-search/bilibili/videos/2026-12-22/",
+          "observedDate": "2026-12-22",
+          "views": 1652721
+        }
+      },
+      {
+        "id": "BV1XDUJzSEvg",
+        "titleZh": "《万家一巷》第一回｜一根面，三百里",
+        "titleEn": "Wanjia Lane, episode 1: one noodle, three hundred li",
+        "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+        "noteZh": "令狐本狐ovo。第三方记录12/20发布，5:06；12/22上午约339200播放。江南巷子、三代家人和有灵性的器物；作者称AI辅助。原生日期、封面、全片待核。",
+        "noteEn": "Linghu Benhu. Third-party record dates the 5:06 film to Dec 20 and reports 339,200 views Dec 22. A Jiangnan lane connects generations through magical household objects. Native date, artwork and playback pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-27T00:00:00.000Z",
+        "publishedAt": "2026-12-20",
+        "datePrecision": "day",
+        "evidenceUrl": "https://popularinchina.com/trending/bilibili/wanjia-xiang-animation-one-noodle",
+        "source": "https://popularinchina.com/trending/bilibili/wanjia-xiang-animation-one-noodle",
+        "metricsEvidence": {
+          "source": "Popular in China third-party snapshot",
+          "url": "https://popularinchina.com/trending/bilibili/wanjia-xiang-animation-one-noodle",
+          "observedDate": "2026-12-22",
+          "views": 339200
+        }
+      },
+      {
+        "id": "BV1F3UtzJEwB",
+        "titleZh": "《斗战胜佛》",
+        "titleEn": "The Victorious Fighting Buddha",
+        "url": "https://www.bilibili.com/video/BV1F3UtzJEwB",
+        "noteZh": "陶冶AI，第三方记录12/18发布、7:53；12/21快照约69.6万播放。作者称GPT 6.3 Astra、Kling4.5约10小时制作，非独立效率验证。原生日期、封面、成片待核。",
+        "noteEn": "Taoye AI. Third-party listing gives Dec 18, 7:53 and a Dec 21 snapshot of 696,000 views. Creator reports GPT 6.3 Astra + Kling 4.5 and a ten-hour workflow. Native metadata, artwork and film review pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-25T00:00:00.000Z",
+        "publishedAt": "2026-12-18",
+        "datePrecision": "day",
+        "evidenceUrl": "https://popularinchina.com/trending/bilibili/victorious-fighting-buddha-ai-chinese-animation",
+        "source": "https://popularinchina.com/trending/bilibili/victorious-fighting-buddha-ai-chinese-animation",
+        "metricsEvidence": {
+          "source": "Popular in China third-party snapshot",
+          "url": "https://popularinchina.com/trending/bilibili/victorious-fighting-buddha-ai-chinese-animation",
+          "observedDate": "2026-12-21",
+          "views": 696000
+        }
+      },
+      {
+        "id": "BV1vvUVziEht",
+        "titleZh": "《西游动画短片》｜GPT6.3 × Kling 4.5",
+        "titleEn": "Journey to the West short | GPT6.3 × Kling 4.5",
+        "url": "https://www.bilibili.com/video/BV1vvUVziEht",
+        "noteZh": "爱神北海。第三方记录12/19发布、8:07；12/22快照48.37万播放。作者称3小时完成，非独立验证。原生元数据、封面和成片待核。",
+        "noteEn": "Ai Shen Beihai. Third-party record gives Dec 19, 8:07; Dec 22 snapshot 483,700 views. Creator claims three hours of production, not independently verified. Native metadata, artwork and film review pending.",
+        "seenAt": "2026-12-24T02:18:00Z",
+        "validUntil": "2026-12-26T00:00:00.000Z",
+        "publishedAt": "2026-12-19",
+        "datePrecision": "day",
+        "evidenceUrl": "https://popularinchina.com/trending/bilibili/ai-journey-to-the-west-gpt-kling",
+        "source": "https://popularinchina.com/trending/bilibili/ai-journey-to-the-west-gpt-kling",
+        "metricsEvidence": {
+          "source": "Popular in China third-party snapshot",
+          "url": "https://popularinchina.com/trending/bilibili/ai-journey-to-the-west-gpt-kling",
+          "observedDate": "2026-12-22",
+          "views": 483700
+        }
+      }
+    ],
+    "xhs": [],
+    "tutorials": [
+      {
+        "titleZh": "Higgsfield｜Muse Video 2 导演工作流",
+        "titleEn": "Higgsfield | Muse Video 2 Directing Workflow",
+        "url": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+        "noteZh": "12 月 24 日 YouTube 原生公开数据 63,985 次观看，播放器视频流 3840×2160。官方教程描述 22 项步骤，从项目设定、人物情绪、故事连续性到运镜、B-roll 与 DaVinci 剪辑。供应商推广。详细观看教程待补。 ",
+        "noteEn": "Dec 24 native YouTube public player snapshot: 63,985 views, 3840×2160 video stream. Official tutorial describes 22 steps from the project bible, acting and story continuity to camera, B-roll and DaVinci editing. Vendor promotion. Detailed tutorial viewing pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-27T02:17:42.000Z",
+        "publishedAt": "2026-12-24T00:51:48+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+          "observedDate": "2026-12-24",
+          "views": 63985
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+        "coverSource": "https://i.ytimg.com/vi/s2-LIwEI2cQ/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-2e115aa7f9fc.jpg"
+      },
+      {
+        "titleZh": "JACK AI & TECH｜三模型科幻短片",
+        "titleEn": "JACK AI & TECH | Three Models, One Sci-Fi Short",
+        "url": "https://www.youtube.com/watch?v=zJ8L764S61U",
+        "noteZh": "12 月 24 日 YouTube 原生公开数据 63,859 次观看，播放器视频流 1920×1080。作者章节展示多参考、Seedance 2.6 对话、Flash 追逐、Kling 4.5 情绪表演与 CapCut 剪辑。影片与同名 Higgsfield 作品无关；有推广链接。详细观看教程待补。 ",
+        "noteEn": "Dec 24 native YouTube public player snapshot: 63,859 views, 1920×1080 video stream. Creator chapters detail multi-reference preparation, Seedance 2.6 dialogue, Flash chase, Kling 4.5 emotional performance and CapCut edit. Unrelated to Higgsfield's film of the same name; promotional links. Detailed tutorial viewing pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-27T02:17:42.000Z",
+        "publishedAt": "2026-12-22T21:02:24+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=zJ8L764S61U",
+          "observedDate": "2026-12-24",
+          "views": 63859
+        },
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=zJ8L764S61U",
+        "coverSource": "https://i.ytimg.com/vi/zJ8L764S61U/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-03c1a3b3bb18.jpg"
+      },
+      {
+        "titleZh": "kaye.creatives｜45 秒动作动画的三种画风",
+        "titleEn": "kaye.creatives | Three Styles for a 45s Animated Fight",
+        "url": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+        "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 346,536 次观看，播放器视频流 3840×2160。Claude + Anime Studio 动作短片，作者展示失败版本与修正、三种画风对照及积分总额；含推广。详细观看教程待补。 ",
+        "noteEn": "Seven-day backfill. Dec 24 native YouTube public player snapshot: 346,536 views, 3840×2160 video stream. Claude + Anime Studio fight short, with failed takes and corrections, three drawing styles and reported credit total; includes promotion. Detailed tutorial viewing pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-26T16:11:50.000Z",
+        "publishedAt": "2026-12-20T00:11:50+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+          "observedDate": "2026-12-24",
+          "views": 346536
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://www.youtube.com/watch?v=q8aNJMBPh_I",
+        "coverSource": "https://i.ytimg.com/vi/q8aNJMBPh_I/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-e270b86f1475.jpg"
+      },
+      {
+        "titleZh": "AI Madame｜不用 Blender 的 3D 预演运镜",
+        "titleEn": "AI Madame | 3D Previs Camera Control Without Blender",
+        "url": "https://www.youtube.com/watch?v=ei9iGH5S4FY",
+        "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 45,389 次观看，播放器视频流 3840×2160。作者展示 Astra/Codex → Three.js 预演 → HyperFrames → HappyWan 视频参考 → Topaz 的流程，附提示词与模板入口。详细观看教程待补。 ",
+        "noteEn": "Seven-day backfill. Dec 24 native YouTube public player snapshot: 45,389 views, 3840×2160 video stream. Author describes Astra/Codex → Three.js previz → HyperFrames → HappyWan video references → Topaz; linked prompts and templates. Detailed tutorial viewing pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-26T14:15:31.000Z",
+        "publishedAt": "2026-12-19T22:15:31+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=ei9iGH5S4FY",
+          "observedDate": "2026-12-24",
+          "views": 45389
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://skill-manager.ai-madame.academy/s/previz-to-happywan-guide",
+        "coverSource": "https://i.ytimg.com/vi/ei9iGH5S4FY/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-cd14a8152e87.jpg"
+      },
+      {
+        "titleZh": "Dan Kieft｜Kling 4.5 动画演示与提示词",
+        "titleEn": "Dan Kieft | Kling 4.5 Animation and Prompts",
+        "url": "https://www.youtube.com/watch?v=ytdJGdKAE7c",
+        "noteZh": "近七天补入。12 月 24 日 YouTube 原生公开数据 137,069 次观看，播放器视频流 3840×2160。作者演示 Kling 4.5 动画并提供提示词网站；含推广链接。详细观看教程待补。 ",
+        "noteEn": "Seven-day backfill. Dec 24 native YouTube public player snapshot: 137,069 views, 3840×2160 video stream. Creator demonstrates Kling 4.5 animation and links an example-prompt site; includes promotional links. Detailed tutorial viewing pending.",
+        "seenAt": "2026-12-24T02:17:42Z",
+        "validUntil": "2026-12-25T18:50:12.000Z",
+        "publishedAt": "2026-12-19T02:50:12+08:00",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=ytdJGdKAE7c",
+          "observedDate": "2026-12-24",
+          "views": 137069
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "evidenceUrl": "https://kling-4-5-ai-animation.vercel.app/",
+        "coverSource": "https://i.ytimg.com/vi/ytdJGdKAE7c/maxresdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-08081501bba9.jpg"
+      }
+    ],
+    "filmmakers": [
+      {
+        "titleZh": "Jordan Daniel Chesney｜犯罪与信仰故事",
+        "titleEn": "Jordan Daniel Chesney",
+        "url": "https://www.jdcentertainment.com/about",
+        "noteZh": "官方简介证实为拥有20多年传统导演经验的AI导演。12月22日发布《Pinch》，阳光下的圣诞犯罪故事；Instagram原生粉丝数未核，不作排名。",
+        "noteEn": "Official portfolio identifies a director with more than twenty years of experience. His Dec 22 Pinch is a sunlit Christmas crime short. Native Instagram followers unverified; unranked.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "publishedAt": "2026-12-22",
+        "evidenceUrl": "https://vimeo.com/1257371544",
+        "coverSource": "https://static.wixstatic.com/media/30f6d2_0fcdfaa12a2b492cb06abc40b6cb9101~mv2.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-d286f86a56e4.jpg"
+      },
+      {
+        "titleZh": "Julius Cea｜纸偶质感与家庭叙事",
+        "titleEn": "Julius Cea",
+        "url": "https://www.youtube.com/@julzcea",
+        "noteZh": "12月21日推出纸偶风格《TADAIMA》及《THE LAST SPRING》；12月23日作品报道提及Blender预演镜头的《BEAGLE PROBLEMS》，以动物视角和近景叙事。后者首发日期、Instagram原生粉丝数待核，不作排名。",
+        "noteEn": "Recent paper-craft films TADAIMA and THE LAST SPRING were reported for Dec 21; the Dec 23 journal highlights Blender-planned close-up comedy BEAGLE PROBLEMS. The latter's publication date and native Instagram follower count are unverified; unranked.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "evidenceUrl": "https://www.youtube.com/watch?v=3qpXEEWOhzg",
+        "coverSource": "https://i.ytimg.com/vi/3qpXEEWOhzg/hqdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-9669d1785a80.jpg"
+      },
+      {
+        "titleZh": "Karya Bang Jumawa｜印尼制作团队与类型叙事",
+        "titleEn": "Karya Bang Jumawa",
+        "url": "https://x.com/karyabangjumawa",
+        "noteZh": "团队由Nur Hidayat Monri与Aldo Prianandi组成；《OFF LEASH》获PixLight 2026大奖。近日作品《STRING》以跨年代的红气球讲述家庭关系。原始影片发布日期与Instagram原生粉丝数未核，不作排名。",
+        "noteEn": "Indonesian team of Nur Hidayat Monri and Aldo Prianandi; OFF LEASH won the PixLight 2026 Grand Prize. Recent STRING uses a balloon across decades to tell a family story. Exact publication date and native Instagram follower count unverified; unranked.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "evidenceUrl": "https://genwave.tv/en/video/3ebf8448-509c-415b-a837-edd9fbfb20ef",
+        "coverSource": "https://i.ytimg.com/vi/U66JHiPMfLo/hqdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-1e65d49fb8c0.jpg"
+      },
+      {
+        "titleZh": "Christopher Fryant｜科幻恐怖世界",
+        "titleEn": "Christopher Fryant",
+        "url": "https://www.chrisfryant.com/",
+        "noteZh": "官网公开Instagram @chrisfryant。12月22日发布科幻恐怖系列《Pneumatic》第一集；本人称使用真实手语，Cate Bligh参与剪辑和声音设计。Instagram原生粉丝数未核，不作排名。",
+        "noteEn": "Official website links Instagram @chrisfryant. On Dec 22 he released the first episode of sci-fi horror series Pneumatic, featuring real sign language according to the creator and edited by Cate Bligh, who also designed sound. Native Instagram follower count unverified; unranked.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "publishedAt": "2026-12-22",
+        "evidenceUrl": "https://x.com/cfryant/status/2135389997549175286",
+        "coverSource": "https://i.ytimg.com/vi/971FfrVm5nw/hqdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-98a49df52d99.jpg"
+      },
+      {
+        "titleZh": "Daniił Vołkaŭ｜虚构品牌与制度荒诞",
+        "titleEn": "Daniił Vołkaŭ",
+        "url": "https://daniilvolkau.myportfolio.com",
+        "noteZh": "12月22日发布11分钟短片合集《Invented Brands》，用15则虚构广告戏仿熟悉的电影类型；作者另有系列科幻及记忆题材作品。Instagram原生粉丝数未核，不作排名。",
+        "noteEn": "Released the eleven-minute Invented Brands anthology Dec 22, using fifteen fictional advertisements to parody familiar genres. Creator also builds recurring sci-fi and memory worlds. Native Instagram followers unverified; unranked.",
+        "seenAt": "2026-12-24T02:18:01Z",
+        "validUntil": "2026-12-27T02:18:01Z",
+        "publishedAt": "2026-12-22",
+        "evidenceUrl": "https://www.youtube.com/watch?v=0RTQAqehLAQ",
+        "coverSource": "https://i.ytimg.com/vi/0RTQAqehLAQ/hqdefault.jpg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-8b404e9fd0f4.jpg"
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "lane": "instagram",
+      "title": "年岁融化，新年萌芽",
+      "url": "https://www.instagram.com/reel/DhLXUYIt6Z_/",
+      "reason": "推广非成片、七天边界不明确或第三方热度低于门槛；不凑数"
+    },
+    {
+      "lane": "instagram",
+      "title": "成振宇对五条悟",
+      "url": "https://www.instagram.com/reel/DhB7RhnhkZl/",
+      "reason": "推广非成片、七天边界不明确或第三方热度低于门槛；不凑数"
+    },
+    {
+      "lane": "tiktok",
+      "title": "曼哈顿的那个冬天｜第九集",
+      "url": "https://www.tiktok.com/@dream.bygracey/video/7722242372020505877",
+      "reason": "推广非成片、七天边界不明确或第三方热度低于门槛；不凑数"
+    },
+    {
+      "lane": "tiktok",
+      "title": "没有你的五个圣诞",
+      "url": "https://www.tiktok.com/@digitalsophiaaa/video/7721000993344834849",
+      "reason": "推广非成片、七天边界不明确或第三方热度低于门槛；不凑数"
+    },
+    {
+      "lane": "tiktok",
+      "title": "孙悟空大战二郎神",
+      "url": "https://www.tiktok.com/@zsjcak/video/7720385494206483742",
+      "reason": "推广非成片、七天边界不明确或第三方热度低于门槛；不凑数"
+    }
+  ]
+}
