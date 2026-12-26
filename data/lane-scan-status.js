@@ -5,16 +5,16 @@ const LANE_SCAN_STATUS = Object.freeze({
     "scannedAt": "2026-12-26T02:55:29Z",
     "labelZh": "本轮新增 0 条已核、5 条待核",
     "labelEn": "0 verified + 5 pending",
-    "detailZh": "vidIQ第三方快照，原帖打不开；未核实时原生指标、封面及成片。",
-    "detailEn": "Third-party vidIQ snapshots; native posts unavailable; native counts, covers, film review pending."
+    "detailZh": "vidIQ第三方快照；5 条新增已补真实 Reel 封面和日期、类型；实时原生指标及成片待核。",
+    "detailEn": "Third-party vidIQ snapshots; all five new original covers recovered; native counts and film review pending."
   },
   "x": {
     "batch": "2026-12-26",
     "scannedAt": "2026-12-26T02:55:29Z",
     "labelZh": "本轮新增 0 条已核、5 条待核",
     "labelEn": "0 verified + 5 pending",
-    "detailZh": "作者原帖及公开镜像快照；原生转发与引用未核，不把镜像数据当正式。",
-    "detailEn": "Creator originals traced via public mirrors; native reposts and quotes not verified."
+    "detailZh": "5 条新增均有真实同作封面；作者原帖及公开镜像快照，原生指标未核。",
+    "detailEn": "Five new posts have same-work covers; native metrics not verified."
   },
   "reddit": {
     "batch": "2026-12-26",
@@ -37,8 +37,8 @@ const LANE_SCAN_STATUS = Object.freeze({
     "scannedAt": "2026-12-26T02:55:29Z",
     "labelZh": "本轮新增 0 条已核、5 条待核",
     "labelEn": "0 verified + 5 pending",
-    "detailZh": "原帖索引与精选入口核查；原生播放、封面、正片待核。",
-    "detailEn": "Exact post index and official curated route; native metrics, covers and film review pending."
+    "detailZh": "5 条新增已补准确的索引发布日期及题材；原生播放、封面、正片待核，列在有封面卡之后。",
+    "detailEn": "Dates and genre fields present; cover and native data pending, after illustrated cards."
   },
   "douyin_series": {
     "batch": "2026-12-26",
@@ -77,16 +77,16 @@ const LANE_SCAN_STATUS = Object.freeze({
     "scannedAt": "2026-12-26T02:55:29Z",
     "labelZh": "本轮新增 3 条已核、2 条待核",
     "labelEn": "3 verified + 2 pending",
-    "detailZh": "原作者章节、说明及制作流程；合格正式卡与其余待核分开。",
-    "detailEn": "Creator chapters and workflow descriptions; verified and pending entries kept separate."
+    "detailZh": "原作者章节、说明及制作流程；两条待核教程已补真实缩略图。",
+    "detailEn": "Creator chapters and workflow descriptions; both pending entries now have authentic thumbnails."
   },
   "filmmakers": {
     "batch": "2026-12-26",
     "scannedAt": "2026-12-26T02:55:29Z",
     "labelZh": "本轮新增 0 条已核、5 条待核",
     "labelEn": "0 verified + 5 pending",
-    "detailZh": "近期代表作与原始发布/主页对应；原生粉丝数未核，不作正式排名。",
-    "detailEn": "Recent works linked to original creators; native followers unverified, unranked."
+    "detailZh": "正式名单置顶；待核电影人统一在最底部，不作正式排名。",
+    "detailEn": "Verified directory first; all pending filmmakers at the bottom, unranked."
   }
 });
 
@@ -131,37 +131,84 @@ const LANE_SCAN_STATUS = Object.freeze({
     }
     return node;
   }
-  function card(row, index) {
+  const fallbackType = {instagram:["短片 / 题材待核","Short / genre pending"],x:["作品类型待核","Genre pending"],reddit:["作品类型待核","Genre pending"],youtube:["横屏短片 / 题材待核","Landscape short / genre pending"],douyin:["短片 / 题材待核","Short / genre pending"],douyin_series:["AI短剧","AI series"],tiktok:["短片 / 题材待核","Short / genre pending"],bilibili:["作品类型待核","Genre pending"],xhs:["作品类型待核","Genre pending"],tutorials:["AI制作教程","AI production tutorial"],filmmakers:["AI电影人","AI filmmaker"]};
+  function formatShanghai(s) {
+    if (typeof s!=="string") return "";
+    if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
+    const d=new Date(s);
+    if (!Number.isFinite(d.getTime())) return "";
+    return new Intl.DateTimeFormat("sv-SE", {timeZone:"Asia/Shanghai",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d);
+  }
+  function formatDuration(s) {
+    const m=typeof s==="string"&&s.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/);
+    return !m ? (s||"") : [m[1],String(m[2]||0).padStart(m[1]?2:1,"0"),String(m[3]||0).padStart(2,"0")].filter(Boolean).join(":");
+  }
+  function metaFor(row,lane) {
+    const m=row.cardMeta||{}, ev=typeof row.metricsEvidence==="object"&&row.metricsEvidence||{}, defaults=fallbackType[lane]||fallbackType.x;
+    const date=m.date||formatShanghai(ev.hongguoFirstVisible||row.publishedAt||row.publishedDate);
+    const dateBasis=m.dateBasis||(date?(lane==="douyin_series"?"hongguo":lane==="filmmakers"?"representative":"published"):"unknown");
+    const specs=[["nativeViews","播放","Views"],["views",lane==="x"?"浏览":"播放","Views"],["likes","点赞","Likes"],["comments","评论","Comments"],["shares","分享","Shares"],["reposts","转发","Reposts"],["quotes","引用","Quotes"],["heat",lane==="douyin_series"?"红果热度":"热度","Heat"],["karma","社区榜分数","Score"],["score","分数","Score"],["favorites","收藏","Saves"]];
+    const vals=specs.filter(([k])=>Number.isFinite(ev[k])&&!(k==="views"&&Number.isFinite(ev.nativeViews))&&!(lane==="douyin_series"&&["views","nativeViews"].includes(k))).map(([k,z,e])=>({labelZh:z,labelEn:e,value:ev[k]}));
+    const url=publicUrl(row.url);const handle=lane==="x"||lane==="tiktok" ? (url?.pathname.split("/")[1]||"").replace(/^@?/,"@") : "";
+    return {date,dateBasis,checkedDate:m.checkedDate||formatShanghai(ev.observedAt||ev.observedDate||row.seenAt).slice(0,10),typeZh:m.typeZh||row.typeZh||defaults[0],typeEn:m.typeEn||row.typeEn||defaults[1],author:m.author||row.author||ev.channel||row.handle||handle||(lane==="filmmakers"?row.titleEn:"作者待核"),metrics:m.metrics||vals,sourceZh:m.sourceZh||ev.source||"来源及指标见说明",sourceEn:m.sourceEn||ev.source||"See verification notes",duration:formatDuration(m.duration||ev.duration),dimensions:m.dimensions||ev.videoOrientation||""};
+  }
+  function card(row, index, lane) {
     const a = document.createElement("a");
     a.className = "tile";
     a.dataset.pendingWork = "1";
     a.href = publicUrl(row.url).href;
     a.target = "_blank";
     a.rel = "noopener noreferrer";
-    const cover = publicUrl(row.cover);
+    const info=metaFor(row,lane), cover=publicUrl(row.cover);
+    const metrics=info.metrics||[];
+    const primary=metrics.find(m=>["播放","浏览","红果热度","热度","社区榜分数","分数"].includes(m.labelZh))||metrics[0];
+    const formatValue = v=>Number.isFinite(v)?new Intl.NumberFormat("en-US").format(v):"—";
+    const badgeText=lane==="filmmakers"?"待核验电影人 · 不作排名":"新增 · 待核验";
     if (cover) {
-      const frame = document.createElement("div");
-      frame.className = "cover";
-      const img = document.createElement("img");
-      img.src = cover.href;
-      img.alt = row.titleZh;
-      img.loading = "lazy";
-      img.referrerPolicy = "no-referrer";
-      img.addEventListener("error", () => { frame.hidden = true; }, {once:true});
-      frame.append(img);
+      const frame=document.createElement("div"); frame.className="cover";
+      const img=document.createElement("img"); img.src=cover.href;img.alt=row.titleZh;img.loading="lazy";img.referrerPolicy="no-referrer";
+      if(row.coverCredit)img.title=row.coverCredit;
+      const flag=localized(document.createElement("div"),"待核验","Pending");flag.className="flag";
+      const play=localized(document.createElement("div"),"打开原帖 ↗","Open original ↗");play.className="play";
+      if(primary){
+        const view=document.createElement("div");view.className="views";
+        view.textContent=formatValue(primary.value)+" ";const name=document.createElement("small");name.textContent=primary.labelZh;view.append(name);frame.append(view);
+      }
+      frame.prepend(img);frame.append(flag,play);
+      img.addEventListener("error",()=>{
+        frame.hidden=true;a.classList.add("pending-no-cover");
+        a.dataset.coverUnavailable="1";
+        const warning=localized(document.createElement("div"),"原封面加载失败 · 请打开原帖","Original cover failed to load · open post");
+        warning.className="pending-cover-warning";a.insertBefore(warning,a.firstChild);
+      },{once:true});
       a.append(frame);
+    } else {
+      a.classList.add("pending-no-cover");
+      a.dataset.coverUnavailable="1";
+      const warning=localized(document.createElement("div"),"真实封面待补 · 不计为完整卡片","Original cover pending · not a complete card");warning.className="pending-cover-warning";
+      warning.style.cssText="padding:10px 12px;font-size:12px;color:var(--mute);border-bottom:1px solid var(--line)";
+      a.append(warning);
     }
-    const meta = document.createElement("div");
-    meta.className = "meta";
-    const badge = localized(document.createElement("div"), "新增 · 待核验", "New · Verification pending");
-    badge.style.cssText = "color:var(--gold);font-size:12px;margin-bottom:6px";
-    const title = localized(document.createElement("div"), row.titleZh, row.titleEn);
-    title.className = "handle";
-    if (index === 0) title.dataset.newWorkFirst = "1";
-    const note = localized(document.createElement("p"), row.noteZh, row.noteEn);
-    note.className = "note";
-    meta.append(badge, title, note);
-    a.append(meta);
+    const meta = document.createElement("div"); meta.className="meta";
+    const badge=localized(document.createElement("div"),badgeText,lane==="filmmakers"?"Pending filmmaker · Unranked":"New · Verification pending");
+    badge.style.cssText="color:var(--gold);font-size:12px;margin-bottom:6px";
+    const handle=localized(document.createElement("div"),info.author,info.author==="作者待核"?"Creator pending":"");handle.className="handle";
+    const title=localized(document.createElement("div"),row.titleZh,row.titleEn);title.className="note";title.style.fontWeight="600";
+    if(index===0) title.dataset.newWorkFirst="1";
+    const rowbar=document.createElement("div");rowbar.className="row";
+    const dateLabel=info.dateBasis==="hongguo"?"红果上线 / 首次可见":info.dateBasis==="representative"?"代表作发布日期":"发布日期";
+    const dateEn=info.dateBasis==="hongguo"?"Hongguo first visible":info.dateBasis==="representative"?"Work date":"Published";
+    const date=localized(document.createElement("span"),dateLabel+"："+(info.date||"待核"),dateEn+": "+(info.date||"unverified"));date.className="pending-date";rowbar.append(date);
+    if(info.duration){const dur=document.createElement("span");dur.textContent="时长 "+info.duration;rowbar.append(dur);}
+    if(info.dimensions){const res=document.createElement("span");res.textContent=info.dimensions;rowbar.append(res);}
+    const types=document.createElement("div");types.className="tags pending-types";const type=document.createElement("span");type.className="tag";localized(type,info.typeZh,info.typeEn);types.append(type);
+    const nums=document.createElement("div");nums.className="row pending-metrics";nums.style.marginTop="9px";
+    if(metrics.length){
+      for(const metric of metrics){const val=document.createElement("span");const b=document.createElement("b");b.textContent=formatValue(metric.value);val.textContent=metric.labelZh+" ";val.append(b);nums.append(val);}
+    }else{nums.textContent=lane==="filmmakers"?"原生粉丝数待核 · 不作排名":"原平台热度待核";}
+    const source=localized(document.createElement("div"),info.sourceZh+(info.checkedDate?" · 核查 "+info.checkedDate:""),info.sourceEn+(info.checkedDate?" · checked "+info.checkedDate:""));source.style.cssText="font-size:11px;color:var(--mute);margin:7px 0";
+    const note=localized(document.createElement("p"),row.noteZh,row.noteEn);note.className="note";
+    meta.append(badge,handle,title,rowbar,types,nums,source,note);a.append(meta);
     return a;
   }
   function install(payload) {
@@ -196,23 +243,32 @@ const LANE_SCAN_STATUS = Object.freeze({
           const ranked = new Set(Array.from(grid.querySelectorAll("a[href]")).map(a=>key(a.href)));
           const fresh = rows.filter(r=>!ranked.has(key(r.url)));
           jump.hidden = !fresh.length;
-          localized(jump,"看本轮新增（"+fresh.length+" 条待核）","See new works ("+fresh.length+" pending)");
+          const illustrated=fresh.filter(r=>publicUrl(r.cover)), missing=fresh.filter(r=>!publicUrl(r.cover));
+          localized(jump,"看本轮新增（"+illustrated.length+" 条有封面"+(missing.length?"，"+missing.length+" 条封面待补":"")+"）","New works ("+illustrated.length+" with cover"+(missing.length?", "+missing.length+" cover pending":"")+")");
           if (!fresh.length) return;
           const cols = Array.from(grid.children).filter(el => el.classList.contains("col"));
           const newest = defaultMode()==="new";
-          if (cols.length) {
+          // The verified filmmaker directory is always the first visible content. All unranked candidates follow.
+          if(lane==="filmmakers"){
+            const shelf=document.createElement("section");shelf.dataset.pendingWork="shelf";shelf.className="fm-pending-shelf";shelf.style.cssText="margin-top:32px;border-top:1px solid var(--line);padding-top:18px";
+            const heading=localized(document.createElement("h2"),"待核验电影人 · 不作排名","Pending filmmakers · unranked");heading.style.cssText="margin:6px 0 16px";
+            const wrap=document.createElement("div");wrap.className="fm-grid";[...illustrated,...missing].forEach((row,i)=>wrap.append(card(row,i,lane)));shelf.append(heading,wrap);grid.append(shelf);
+          } else if (cols.length) {
             const buckets=cols.map(()=>document.createDocumentFragment());
-            fresh.forEach((row,i)=>buckets[i%cols.length].append(card(row,i)));
+            illustrated.forEach((row,i)=>buckets[i%cols.length].append(card(row,i,lane)));
             cols.forEach((col,i)=>newest?col.prepend(buckets[i]):col.append(buckets[i]));
+            // Unavailable covers are still traceable, but only below the real illustrated grid.
+            missing.forEach((row,i)=>cols[i%cols.length].append(card(row,i+illustrated.length,lane)));
           } else if (grid.classList.contains("grid")) {
             const w=innerWidth, n=w>1200?4:w>820?3:w>520?2:1;
             const created=Array.from({length:Math.min(n,fresh.length)},()=>{
               const col=document.createElement("div");col.className="col";col.dataset.pendingWork="column";return col;
             });
-            fresh.forEach((row,i)=>created[i%created.length].append(card(row,i)));
+            [...illustrated,...missing].forEach((row,i)=>created[i%created.length].append(card(row,i,lane)));
             grid.prepend(...created);
           } else {
-            for (const row of [...fresh].reverse()) grid.prepend(card(row,0));
+            for (const row of [...illustrated].reverse()) grid.prepend(card(row,0,lane));
+            for (const row of missing) grid.append(card(row,0,lane));
           }
         } finally {
           observer.observe(grid,{childList:true,subtree:true});
