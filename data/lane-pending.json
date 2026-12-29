@@ -10298,8 +10298,8 @@
         "author": "@shion_movie_creator",
         "metrics": [
           {
-            "labelZh": "第三方快照观看",
-            "labelEn": "Third-party snapshot views",
+            "labelZh": "观看（原帖嵌入）",
+            "labelEn": "Views (native embed)",
             "value": 493648
           },
           {
@@ -10313,9 +10313,9 @@
             "value": 833
           }
         ],
-        "sourceZh": "原帖公开嵌入；第三方首发快照",
-        "sourceEn": "Native public embed; dated third-party post snapshot",
-        "duration": 175.053,
+        "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+        "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
+        "duration": "2:55",
         "dimensions": null
       },
       "windowType": "backfill7",
@@ -10351,8 +10351,8 @@
         "author": "@byflorss",
         "metrics": [
           {
-            "labelZh": "第三方快照观看",
-            "labelEn": "Third-party snapshot views",
+            "labelZh": "观看（原帖嵌入）",
+            "labelEn": "Views (native embed)",
             "value": 838158
           },
           {
@@ -10366,9 +10366,9 @@
             "value": 46
           }
         ],
-        "sourceZh": "原帖公开嵌入；第三方首发快照",
-        "sourceEn": "Native public embed; dated third-party post snapshot",
-        "duration": 23.791,
+        "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+        "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
+        "duration": "0:24",
         "dimensions": null
       },
       "windowType": "backfill7",
@@ -10404,8 +10404,8 @@
         "author": "@lenarivieras",
         "metrics": [
           {
-            "labelZh": "第三方快照观看",
-            "labelEn": "Third-party snapshot views",
+            "labelZh": "观看（原帖嵌入）",
+            "labelEn": "Views (native embed)",
             "value": 331825
           },
           {
@@ -10419,9 +10419,9 @@
             "value": 164
           }
         ],
-        "sourceZh": "原帖公开嵌入；第三方首发快照",
-        "sourceEn": "Native public embed; dated third-party post snapshot",
-        "duration": 23.4,
+        "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+        "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
+        "duration": "0:23",
         "dimensions": null
       },
       "windowType": "backfill7",
@@ -10457,8 +10457,8 @@
         "author": "@velialabs",
         "metrics": [
           {
-            "labelZh": "第三方快照观看",
-            "labelEn": "Third-party snapshot views",
+            "labelZh": "观看（原帖嵌入）",
+            "labelEn": "Views (native embed)",
             "value": 2791383
           },
           {
@@ -10472,9 +10472,9 @@
             "value": 455
           }
         ],
-        "sourceZh": "原帖公开嵌入；第三方首发快照",
-        "sourceEn": "Native public embed; dated third-party post snapshot",
-        "duration": 38.334,
+        "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+        "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
+        "duration": "0:38",
         "dimensions": null
       },
       "windowType": "backfill7",
@@ -10510,8 +10510,8 @@
         "author": "@cinematic.grace_",
         "metrics": [
           {
-            "labelZh": "第三方快照观看",
-            "labelEn": "Third-party snapshot views",
+            "labelZh": "观看（原帖嵌入）",
+            "labelEn": "Views (native embed)",
             "value": 2694684
           },
           {
@@ -10525,9 +10525,9 @@
             "value": 573
           }
         ],
-        "sourceZh": "原帖公开嵌入；第三方首发快照",
-        "sourceEn": "Native public embed; dated third-party post snapshot",
-        "duration": 43.208,
+        "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+        "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
+        "duration": "0:43",
         "dimensions": null
       },
       "windowType": "backfill7",
@@ -10563,8 +10563,8 @@
         "author": "@throughwhatlens",
         "metrics": [
           {
-            "labelZh": "第三方快照观看",
-            "labelEn": "Third-party snapshot views",
+            "labelZh": "观看（原帖嵌入）",
+            "labelEn": "Views (native embed)",
             "value": 217338
           },
           {
@@ -10578,9 +10578,9 @@
             "value": 1391
           }
         ],
-        "sourceZh": "原帖公开嵌入；第三方首发快照",
-        "sourceEn": "Native public embed; dated third-party post snapshot",
-        "duration": 99.612,
+        "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+        "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
+        "duration": "1:40",
         "dimensions": null
       },
       "windowType": "backfill7",

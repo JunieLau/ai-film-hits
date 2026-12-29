@@ -5,8 +5,8 @@ const LANE_SCAN_STATUS = Object.freeze({
     "scannedAt": "2026-12-29T03:00:47Z",
     "labelZh": "本轮新增 0 条已核、6 条有封面待核",
     "labelEn": "0 verified + 6 illustrated pending + 0 cover-missing leads",
-    "detailZh": "公开嵌入已核原生互动；第三方日期、播放及真实封面，完整审片待核。",
-    "detailEn": "Native embed engagement; third-party publication/views and genuine covers; film review pending."
+    "detailZh": "公开嵌入已核原生互动及观看；第三方核查发布日期、真实封面，完整审片待核。",
+    "detailEn": "Native embed engagement and views; third-party publication date and genuine covers; film review pending."
   },
   "x": {
     "batch": "2026-12-29",
@@ -156,6 +156,7 @@ const LANE_SCAN_STATUS = Object.freeze({
     const a = document.createElement("a");
     a.className = "tile";
     a.dataset.pendingWork = "1";
+    if(Date.parse(row.seenAt)===Date.parse(LANE_SCAN_STATUS[lane]?.scannedAt))a.dataset.pendingCurrent="1";
     a.href = publicUrl(row.url).href;
     a.target = "_blank";
     a.rel = "noopener noreferrer";
@@ -244,7 +245,13 @@ const LANE_SCAN_STATUS = Object.freeze({
           const fresh = rows.filter(r=>!ranked.has(key(r.url)));
           jump.hidden = !fresh.length;
           const illustrated=fresh.filter(r=>publicUrl(r.cover)), missing=fresh.filter(r=>!publicUrl(r.cover));
-          localized(jump,"看本轮新增（"+illustrated.length+" 条有封面"+(missing.length?"，"+missing.length+" 条封面待补":"")+"）","New works ("+illustrated.length+" with cover"+(missing.length?", "+missing.length+" cover pending":"")+")");
+          const scan=LANE_SCAN_STATUS[lane];
+          const isCurrent=r=>scan?.scannedAt&&Date.parse(r.seenAt)===Date.parse(scan.scannedAt);
+          const currentIllustrated=illustrated.filter(isCurrent).length,currentMissing=missing.filter(isCurrent).length;
+          const formalNew=[...grid.querySelectorAll("a.tile:not([data-pending-work]) .flag")].filter(el=>el.textContent.includes("本批新增")).length;
+          const earlier=fresh.length-currentIllustrated-currentMissing;
+          if(currentIllustrated||currentMissing||formalNew) localized(jump,"看本轮新增（"+(formalNew?formalNew+" 条已核，":"")+currentIllustrated+" 条有封面待核"+(currentMissing?"，"+currentMissing+" 条封面待补":"")+(earlier?"；另有 "+earlier+" 条旧待核":"")+"）","This round ("+(formalNew?formalNew+" verified, ":"")+currentIllustrated+" illustrated pending"+(currentMissing?", "+currentMissing+" cover pending":"")+(earlier?"; "+earlier+" prior leads":"")+")");
+          else localized(jump,"查看近期待核（"+illustrated.length+" 条有封面"+(missing.length?"，"+missing.length+" 条封面待补":"")+"）","Recent pending ("+illustrated.length+" illustrated"+(missing.length?", "+missing.length+" cover pending":"")+")");
           if (!fresh.length) return;
           const cols = Array.from(grid.children).filter(el => el.classList.contains("col"));
           const newest = defaultMode()==="new";
@@ -276,7 +283,7 @@ const LANE_SCAN_STATUS = Object.freeze({
       }
       const observer = new MutationObserver(apply);
       jump.addEventListener("click",()=>{
-        const first=grid.querySelector("a[data-pending-work]");
+        const first=[...grid.querySelectorAll("a.tile:not([data-pending-work]) .flag")].find(el=>el.textContent.includes("本批新增"))?.closest("a")||grid.querySelector("a[data-pending-current]")||grid.querySelector("a[data-pending-work]");
         (first||grid).scrollIntoView({behavior:"smooth",block:"start"});
       });
       apply();

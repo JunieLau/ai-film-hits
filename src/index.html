@@ -294,8 +294,8 @@ const YT_TREND_DATE = "2026-10-28 → 10-31";
 const YT_TREND_ZH = "窗口 10/28–31：只收上传日在窗内且播放≥5万的 AI 片，+10。长篇 AI 连续剧/长片（巴基斯坦言情、尼莱坞、国风玄幻漫剧）冲量最大，同人 IP（海贼王、哈利波特、Jailer 3 概念预告）紧随；赞助片、非 AI、教程与解说已拒。";
 const YT_TREND = "Window Oct 28–31: AI films uploaded in-window with ≥50k views only, +10. Long-form AI serials/features (Pakistani romance, Nollywood, xianxia anime) pull the most views, followed by fan-IP shorts (One Piece, Harry Potter, Jailer 3 concept trailer). Sponsored, non-AI, tutorials and commentary rejected.";
 
-const UPDATED = "Dec 7, Beijing · 12 new across both passes · IG 5, Reddit 2, YouTube 1, tutorials 4. Remaining lanes short.";
-const UPDATED_ZH = "12 月 7 日（北京时间）· 两轮共新增 12 条：Instagram 5、Reddit 2、YouTube 1、教程 4；仍有栏目未达 5 条。";
+const UPDATED = "Dec 29, Shanghai · partial update: 5 verified tutorials, 49 illustrated unverified leads, 8 cover-missing leads; Reddit short 3 and Xiaohongshu short 5.";
+const UPDATED_ZH = "12月29日（北京时间）· 部分更新：5 条已核教程，49 条真实封面待核线索、8 条无封面待补；Reddit 差3、小红书差5。";
 const LATEST_BATCH = "2026-12-07-recheck"; /* badge "本批新增" when post.batch === LATEST_BATCH */
 /* IG rule: Instagram hides share counts logged-out, so a hit needs high views AND likes >= 10K AND comments >= 100. */
 const REELS = 
@@ -2327,8 +2327,8 @@ const INSIGHTS = [
 ]
 /* ===== X AI VIDEO HITS · APPEND ONLY: merge by tweet id into X_POSTS; never wipe.
    cover = img/x_<postId>.jpg; views = impression_count; reposts = retweet+quote; rule: reposts >= 100. ===== */
-const X_UPDATED = "Oct 31, 2026 10:28 CST";
-const X_UPDATED_ZH = "2026-10-31 10:28（北京时间）";
+const X_UPDATED = "Dec 29 · 6 illustrated pending leads, native engagement/film review pending";
+const X_UPDATED_ZH = "12月29日 · 新增6条有封面待核，原生转发/引用及审片未核";
 const X_POSTS = 
 [
 {"id": "2126707162491609489", "platform": "x", "publishedAt": "2026-11-28T15:57:54.503Z", "date": "Nov 28, 2026", "sourceUrl": "https://x.com/2xJaxon/status/2126707162491609489", "url": "https://x.com/2xJaxon/status/2126707162491609489", "cover": "img/x_2126707162491609489.jpg", "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2126690330166628352/img/A6khOmWmsYjmtBMW.jpg", "addedAt": "2026-12-01T14:35:59Z", "metricsAt": "2026-12-01T14:35:59Z", "batch": "2026-12-01-strict72", "windowType": "strict-72-hours", "flag": "72-hour first release", "flagZh": "72 小时内首发", "handle": "2xJaxon", "followers": "—", "views": "3.23M", "likes": "17,659", "likesRaw": 17659, "reposts": "2,829", "replies": "723", "duration": "3:14", "note": "COPS Episode 3: Game of Goons", "noteZh": "《COPS》第三集：电影反派集体开会", "whyZh": "把来自不同电影的反派拉进同一间指挥室，靠他们彼此的关系和对白制造冲突，不只是角色混剪。创作者标注 PixVerse。", "whyEn": "A crossover parody that puts familiar movie villains in the same command room and lets their rivalries drive the scene. The creator credits PixVerse.", "tags": ["AI Series", "Parody", "PixVerse"], "metricsSrc": "X public syndication: likes and conversation count. Public mirror snapshot: views and reposts (excluding quotes).", "metricsMirror": "https://www.nitter.cf/rapulsmith"},
@@ -3888,8 +3888,8 @@ const X_INSIGHTS = [
   { tZh:"关键词会漏无 AI 文案的帖", t:"Keyword search misses caption-less AI", pZh:"本轮再次证明：不写 AI 的爆款只能靠创作者主页扫到（如概念广告级动作片）。", p:"Again: hits that never say “AI” only show up via creator sweeps (e.g. spec-ad action cuts)." },
   { tZh:"只追加、不覆盖", t:"Append-only — never overwrite", pZh:"Oct 23 批次卡片全部保留；指标可原地刷新，行不删除。", p:"Oct 23 rows all kept; metrics may refresh in place, rows never deleted." }
 ]
-const REDDIT_UPDATED = "Dec 7 · Two seven-day backfills across both passes.";
-const REDDIT_UPDATED_ZH = "12 月 7 日 · 两轮共补入 2 条近七天作品。";
+const REDDIT_UPDATED = "Dec 29 · 2 illustrated pending leads, 3 cover-missing (short 3)";
+const REDDIT_UPDATED_ZH = "12月29日 · 新增2条有封面待核，3条封面待补（差3）";
 const REDDIT_NOTE_ZH = "窗口 10/28–10/31（北京时间），扫描 r/aivideo、r/ChatGPT、r/StableDiffusion 等 AI 版块的视频帖；Reddit 直连不可达，数据来自 arctic-shift；分数为归档抓取时数字。";
 const REDDIT_NOTE = "Window Oct 28–31 (China time): AI video posts from r/aivideo, r/ChatGPT, r/StableDiffusion and more; Reddit blocked, data from arctic-shift; scores as captured.";
 const REDDIT_POSTS = 
@@ -5659,8 +5659,8 @@ const REDDIT_POSTS =
    Future batches: merge new hits; NEVER wipe YT_POSTS.
    Also refresh YT_TREND_ZH / YT_TREND each update, and keep whyZh/whyEn on every card.
    CANE MAN (20GbzQQyvsU, Sep 15) restored by request after the 09-20 date filter removed it. ===== */
-const YT_UPDATED = "Dec 7 · One recent 4K landscape film.";
-const YT_UPDATED_ZH = "12 月 7 日 · 补入 1 条近期横屏 4K 短片。";
+const YT_UPDATED = "Dec 29 · 5 landscape pending films with verified native views and dimensions";
+const YT_UPDATED_ZH = "12月29日 · 新增5条实际横屏待核短片，已核原站播放及流尺寸";
 const YT_NOTE_ZH = "硬门槛：上传日在 10/28–10/31（北京时间）窗口内且播放 ≥5 万；本批以 AI 长篇剧集与同人 IP 为主。播放/点赞来自 YouTube 公开数据（yt-dlp），无编造。";
 const YT_NOTE = "Hard floor: uploaded within Oct 28–31 (China time) and ≥50K views; this batch is mostly long-form AI serials and fan-IP shorts. Views/likes from public YouTube data (yt-dlp); nothing invented.";
 const YT_POSTS = 
@@ -9814,9 +9814,9 @@ const FILMMAKERS =
 /* ===== AI TUTORIALS (v23) · APPEND ONLY: merge new tutorials by id, never delete rows.
    Each refresh: add ~10 most-viewed AI filmmaking / AI video-making tutorials (any platform),
    rewrite TREND_TUTORIAL*, set batch/addedAt. Covers: img/tut_<videoId>.jpg ===== */
-const TUT_UPDATED = "Dec 26 · 3 verified workflow tutorials added";
-const TUT_UPDATED_ZH = "12月26日 · 新增 3 条已核教程，具体制作流程见卡片";
-const TUT_LATEST_BATCH = "2026-12-26";
+const TUT_UPDATED = "Dec 29 · 5 verified production tutorials added";
+const TUT_UPDATED_ZH = "12月29日 · 新增5条已核制作教程，具体章节见卡片";
+const TUT_LATEST_BATCH = "2026-12-29";
 const TREND_TUTORIAL_DATE = "2026-11-26";
 const TREND_TUTORIAL_ZH = "新增两条：Seedance 草稿与高清实测；Claude + Blender + Unreal 城市渲染（近七天补入）。";
 const TREND_TUTORIAL = "Two additions: a Seedance draft-to-final test and a Blender-to-Unreal city-rendering case (seven-day backfill).";
