@@ -1,92 +1,92 @@
 // Scan time is separate from card addition time.
 const LANE_SCAN_STATUS = Object.freeze({
   "instagram": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "vidIQ第三方快照；5 条新增已补真实 Reel 封面和日期、类型；实时原生指标及成片待核。",
-    "detailEn": "Third-party vidIQ snapshots; all five new original covers recovered; native counts and film review pending."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、6 条有封面待核",
+    "labelEn": "0 verified + 6 illustrated pending + 0 cover-missing leads",
+    "detailZh": "公开嵌入已核原生互动；第三方日期、播放及真实封面，完整审片待核。",
+    "detailEn": "Native embed engagement; third-party publication/views and genuine covers; film review pending."
   },
   "x": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "5 条新增均有真实同作封面；作者原帖及公开镜像快照，原生指标未核。",
-    "detailEn": "Five new posts have same-work covers; native metrics not verified."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、6 条有封面待核",
+    "labelEn": "0 verified + 6 illustrated pending + 0 cover-missing leads",
+    "detailZh": "作者原帖与真实封面已定位；第三方数据非实时原生，原生转发/引用及审片待核。",
+    "detailEn": "Creator originals and matched covers; third-party snapshots, native repost/quotes and review pending."
   },
   "reddit": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "社区原帖及作者链接缩略图；原生分数和完整审片未核。",
-    "detailEn": "Community originals and creator-linked thumbnails; native scores and full film review pending."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、2 条有封面待核、3 条无封面线索",
+    "labelEn": "0 verified + 2 illustrated pending + 3 cover-missing leads",
+    "detailZh": "社区周榜和原帖索引、作者跨站作品已查；仅两条真实同作封面，原生分数和审片待核；其余无封面底部候选不计。",
+    "detailEn": "Community weekly/index/creator cross-post routes; only two matched covers, native scores and review pending; cover-missing leads uncounted."
   },
   "youtube": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "已核原生视频数据、日期及真实横屏尺寸；未完成的质量核验单列待核。",
-    "detailEn": "Native video metrics, dates and landscape dimensions verified; unresolved craft review remains pending."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、5 条有封面待核",
+    "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
+    "detailZh": "原页真实横屏视频流、日期、5万以上播放和封面已核；审片待核。",
+    "detailEn": "Actual landscape streams, date, >50k views and authentic cover confirmed; film review pending."
   },
   "douyin": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "5 条新增已补准确的索引发布日期及题材；原生播放、封面、正片待核，列在有封面卡之后。",
-    "detailEn": "Dates and genre fields present; cover and native data pending, after illustrated cards."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、5 条有封面待核、5 条无封面线索",
+    "labelEn": "0 verified + 5 illustrated pending + 5 cover-missing leads",
+    "detailZh": "五条真实同作封面与第三方单条热度；原生指标、日期及质量未核。另有五条无封面线索不计。",
+    "detailEn": "Five matched covers and third-party per-post metrics; native dates/metrics/film quality pending. Five cover-missing leads uncounted."
   },
   "douyin_series": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "红果官方单剧榜与剧页、原海报；热度非抖音播放，首发和工艺待核。",
-    "detailEn": "Hongguo official title-level heat and posters; not Douyin views, premiere or craft proof."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、5 条有封面待核",
+    "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
+    "detailZh": "红果官方新剧榜、日期、真实海报及热度已核，明确非抖音播放；抖音首发及审片待核。",
+    "detailEn": "Hongguo official recent chart, launch date, poster and heat verified, not Douyin playback; Douyin date and review pending."
   },
   "tiktok": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "vidIQ第三方同条快照；官方oEmbed未返回封面，原生指标及制作归属待核。",
-    "detailEn": "Third-party vidIQ snapshots; official oEmbed lacked cover; native metrics and production attribution pending."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、6 条有封面待核",
+    "labelEn": "0 verified + 6 illustrated pending + 0 cover-missing leads",
+    "detailZh": "五条原帖公开数据及一条第三方快照、同作真实封面；审片未完成，低于门槛者明确标注待核。",
+    "detailEn": "Five native public post snapshots plus one third-party snapshot, all matched art; film review and lower engagement noted."
   },
   "bilibili": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "原条目索引和第三方雷达；原生实时指标与封面未核，不能列入正式榜。",
-    "detailEn": "Exact BV IDs and third-party radar; native metrics and covers unavailable, unranked."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、7 条有封面待核",
+    "labelEn": "0 verified + 7 illustrated pending + 0 cover-missing leads",
+    "detailZh": "第三方雷达定位真实原帖、封面及单条数据；原页受限，原始发布时间和原生热度待核。",
+    "detailEn": "Third-party radar linked specific native posts, authentic cover and per-post counts; publication/native metrics pending due original page limits."
   },
   "xhs": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、0 条待核，差 5 条",
-    "labelEn": "0 verified + 0 pending / 5 below target",
-    "detailZh": "公开搜索、话题榜与行业报道只有旧作或非单条话题，未找到新原帖。",
-    "detailEn": "Public search, topic charts and coverage found old works or topics only; no new individual original."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、0 条有封面待核",
+    "labelEn": "0 verified + 0 illustrated pending + 0 cover-missing leads",
+    "detailZh": "原站搜索、第三方日榜、逐条标题和合作作者反查均未获得本轮确切小红书原帖；没有用其他平台替代。",
+    "detailEn": "Native search, public daily snapshots and exact recent creator/title reverse-search produced no traceable current Xiaohongshu post; no substitution."
   },
   "tutorials": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 3 条已核、2 条待核",
-    "labelEn": "3 verified + 2 pending",
-    "detailZh": "原作者章节、说明及制作流程；两条待核教程已补真实缩略图。",
-    "detailEn": "Creator chapters and workflow descriptions; both pending entries now have authentic thumbnails."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 5 条已核、0 条有封面待核",
+    "labelEn": "5 verified + 0 illustrated pending + 0 cover-missing leads",
+    "detailZh": "作者公开视频原始时间、视频流、指标、封面和具体课程章节可核，未称逐章观看。",
+    "detailEn": "Native player date, actual dimensions, metrics, cover and creator chapters verified; no claim of full viewing."
   },
   "filmmakers": {
-    "batch": "2026-12-26",
-    "scannedAt": "2026-12-26T02:55:29Z",
-    "labelZh": "本轮新增 0 条已核、5 条待核",
-    "labelEn": "0 verified + 5 pending",
-    "detailZh": "正式名单置顶；待核电影人统一在最底部，不作正式排名。",
-    "detailEn": "Verified directory first; all pending filmmakers at the bottom, unranked."
+    "batch": "2026-12-29",
+    "scannedAt": "2026-12-29T03:00:47Z",
+    "labelZh": "本轮新增 0 条已核、7 条有封面待核",
+    "labelEn": "0 verified + 7 illustrated pending + 0 cover-missing leads",
+    "detailZh": "Wonder/OpenArt 五位合作导演及反查两位既有爆款作者；原生粉丝已核但未达到正式目录要求，真实代表作封面排在正式名单下方。",
+    "detailEn": "Five Wonder/OpenArt directors plus two reverse-indexed creators; native followers confirmed below directory benchmark, authentic representative covers unranked at bottom."
   }
 });
 
