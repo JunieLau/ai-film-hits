@@ -11,7 +11,7 @@
       "coverMissing": 0,
       "coverage": "limited",
       "visibleGapToFive": 0,
-      "gapReason": "公开嵌入已核原生互动；第三方日期、播放及真实封面，完整审片待核。（完整可看新增距5条差0）",
+      "gapReason": "原帖公开嵌入互动及观看已核，发布日期第三方来源；真实封面已核，完整审片待核。（完整可看新增距5条差0）",
       "routes": [
         {
           "url": "https://viralspot.ai/profile_audit/shion_movie_creator",
@@ -1122,12 +1122,12 @@
           "typeZh": "校园连载动画",
           "typeEn": "Serialized school animation",
           "author": "@shion_movie_creator",
-          "sourceZh": "原帖公开嵌入；第三方首发快照",
-          "sourceEn": "Native public embed; dated third-party post snapshot",
+          "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+          "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
           "metrics": [
             {
-              "labelZh": "第三方快照观看",
-              "labelEn": "Third-party snapshot views",
+              "labelZh": "观看（原帖嵌入）",
+              "labelEn": "Views (native embed)",
               "value": 493648
             },
             {
@@ -1141,7 +1141,7 @@
               "value": 833
             }
           ],
-          "duration": 175.053,
+          "duration": "2:55",
           "dimensions": null
         },
         "windowType": "backfill7",
@@ -1175,12 +1175,12 @@
           "typeZh": "爱情喜剧",
           "typeEn": "Romcom",
           "author": "@byflorss",
-          "sourceZh": "原帖公开嵌入；第三方首发快照",
-          "sourceEn": "Native public embed; dated third-party post snapshot",
+          "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+          "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
           "metrics": [
             {
-              "labelZh": "第三方快照观看",
-              "labelEn": "Third-party snapshot views",
+              "labelZh": "观看（原帖嵌入）",
+              "labelEn": "Views (native embed)",
               "value": 838158
             },
             {
@@ -1194,7 +1194,7 @@
               "value": 46
             }
           ],
-          "duration": 23.791,
+          "duration": "0:24",
           "dimensions": null
         },
         "windowType": "backfill7",
@@ -1228,12 +1228,12 @@
           "typeZh": "亲情",
           "typeEn": "Family",
           "author": "@lenarivieras",
-          "sourceZh": "原帖公开嵌入；第三方首发快照",
-          "sourceEn": "Native public embed; dated third-party post snapshot",
+          "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+          "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
           "metrics": [
             {
-              "labelZh": "第三方快照观看",
-              "labelEn": "Third-party snapshot views",
+              "labelZh": "观看（原帖嵌入）",
+              "labelEn": "Views (native embed)",
               "value": 331825
             },
             {
@@ -1247,7 +1247,7 @@
               "value": 164
             }
           ],
-          "duration": 23.4,
+          "duration": "0:23",
           "dimensions": null
         },
         "windowType": "backfill7",
@@ -1281,12 +1281,12 @@
           "typeZh": "情感短片",
           "typeEn": "Relationship short",
           "author": "@velialabs",
-          "sourceZh": "原帖公开嵌入；第三方首发快照",
-          "sourceEn": "Native public embed; dated third-party post snapshot",
+          "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+          "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
           "metrics": [
             {
-              "labelZh": "第三方快照观看",
-              "labelEn": "Third-party snapshot views",
+              "labelZh": "观看（原帖嵌入）",
+              "labelEn": "Views (native embed)",
               "value": 2791383
             },
             {
@@ -1300,7 +1300,7 @@
               "value": 455
             }
           ],
-          "duration": 38.334,
+          "duration": "0:38",
           "dimensions": null
         },
         "windowType": "backfill7",
@@ -1334,12 +1334,12 @@
           "typeZh": "剧情反转",
           "typeEn": "Twist drama",
           "author": "@cinematic.grace_",
-          "sourceZh": "原帖公开嵌入；第三方首发快照",
-          "sourceEn": "Native public embed; dated third-party post snapshot",
+          "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+          "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
           "metrics": [
             {
-              "labelZh": "第三方快照观看",
-              "labelEn": "Third-party snapshot views",
+              "labelZh": "观看（原帖嵌入）",
+              "labelEn": "Views (native embed)",
               "value": 2694684
             },
             {
@@ -1353,7 +1353,7 @@
               "value": 573
             }
           ],
-          "duration": 43.208,
+          "duration": "0:43",
           "dimensions": null
         },
         "windowType": "backfill7",
@@ -1387,12 +1387,12 @@
           "typeZh": "温暖奇幻",
           "typeEn": "Heartwarming fantasy",
           "author": "@throughwhatlens",
-          "sourceZh": "原帖公开嵌入；第三方首发快照",
-          "sourceEn": "Native public embed; dated third-party post snapshot",
+          "sourceZh": "Instagram 原帖公开嵌入数据；首发日期第三方核查",
+          "sourceEn": "Native Instagram public embed metrics; third-party publication timestamp",
           "metrics": [
             {
-              "labelZh": "第三方快照观看",
-              "labelEn": "Third-party snapshot views",
+              "labelZh": "观看（原帖嵌入）",
+              "labelEn": "Views (native embed)",
               "value": 217338
             },
             {
@@ -1406,7 +1406,7 @@
               "value": 1391
             }
           ],
-          "duration": 99.612,
+          "duration": "1:40",
           "dimensions": null
         },
         "windowType": "backfill7",
