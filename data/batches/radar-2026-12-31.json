@@ -1019,7 +1019,7 @@
           ],
           "sourceZh": "原平台公开嵌入数据；日期第三方",
           "sourceEn": "Native public embed metrics; day from third party",
-          "duration": 90.022,
+          "duration": "1:30",
           "dimensions": "1080×1920"
         },
         "dateEvidenceUrl": "https://picmany.com/reel/DhleoBiM8y4",
@@ -1073,7 +1073,7 @@
           ],
           "sourceZh": "原平台公开嵌入数据；日期第三方",
           "sourceEn": "Native public embed metrics; day from third party",
-          "duration": 90,
+          "duration": "1:30",
           "dimensions": "1080×1920"
         },
         "dateEvidenceUrl": "https://picmany.com/reel/Dhi4FAouZak",
@@ -1127,7 +1127,7 @@
           ],
           "sourceZh": "原平台公开嵌入数据；日期第三方",
           "sourceEn": "Native public embed metrics; day from third party",
-          "duration": 176.75,
+          "duration": "2:57",
           "dimensions": "603×1072"
         },
         "dateEvidenceUrl": "https://picmany.com/reel/DhlRpc5OTq4",
@@ -1181,7 +1181,7 @@
           ],
           "sourceZh": "原平台公开嵌入数据；日期第三方",
           "sourceEn": "Native public embed metrics; day from third party",
-          "duration": 35.06,
+          "duration": "0:35",
           "dimensions": "1215×2160"
         },
         "dateEvidenceUrl": "https://picmany.com/reel/DhkupGUBOom",
@@ -1235,7 +1235,7 @@
           ],
           "sourceZh": "原平台公开嵌入数据；日期第三方",
           "sourceEn": "Native public embed metrics; day from third party",
-          "duration": 40.052,
+          "duration": "0:40",
           "dimensions": "1215×2160"
         },
         "dateEvidenceUrl": "https://picmany.com/reel/Dhi_gWYz80j",
@@ -1289,7 +1289,7 @@
           ],
           "sourceZh": "原平台公开嵌入数据；日期第三方",
           "sourceEn": "Native public embed metrics; day from third party",
-          "duration": 37.666,
+          "duration": "0:38",
           "dimensions": "494×876"
         },
         "dateEvidenceUrl": "https://picmany.com/reel/DhithyCN1cX",
@@ -1343,7 +1343,7 @@
           ],
           "sourceZh": "原平台公开嵌入数据；日期第三方",
           "sourceEn": "Native public embed metrics; day from third party",
-          "duration": 81.848,
+          "duration": "1:22",
           "dimensions": "1215×2160"
         },
         "dateEvidenceUrl": "https://picmany.com/reel/DhldpbUBFyg",
@@ -1619,7 +1619,7 @@
           "metrics": [],
           "sourceZh": "Karasukami报道与作者公开说明（原生指标待核）",
           "sourceEn": "Karasukami coverage and creator statement; native counters pending",
-          "duration": 5400,
+          "duration": "1:30:00",
           "dimensions": null
         },
         "metricsEvidence": {
@@ -1655,7 +1655,7 @@
           "metrics": [],
           "sourceZh": "Karasukami报道与作者公开说明（原生指标待核）",
           "sourceEn": "Karasukami coverage and creator statement; native counters pending",
-          "duration": 6180,
+          "duration": "1:43:00",
           "dimensions": null
         },
         "metricsEvidence": {
@@ -3010,7 +3010,7 @@
           "shares": 8865
         },
         "cardMeta": {
-          "date": "2026-12-29T11:30:00+08:00",
+          "date": "2026-12-29 11:30",
           "dateBasis": "published",
           "checkedDate": "2026-12-31",
           "typeZh": "原创奇幻讽刺动画",
@@ -3045,7 +3045,7 @@
           ],
           "sourceZh": "B站原帖公开数据（12月31日）",
           "sourceEn": "Native public Bilibili page, Dec 31",
-          "duration": 517,
+          "duration": "8:37",
           "dimensions": null
         },
         "coverVerifiedAt": "2026-12-31T02:30:41Z"
@@ -3072,7 +3072,7 @@
           "shares": 11481
         },
         "cardMeta": {
-          "date": "2026-12-29T12:29:00+08:00",
+          "date": "2026-12-29 12:29",
           "dateBasis": "published",
           "checkedDate": "2026-12-31",
           "typeZh": "奇幻伪纪录片",
@@ -3107,7 +3107,7 @@
           ],
           "sourceZh": "B站原帖公开数据（12月31日）",
           "sourceEn": "Native public Bilibili page, Dec 31",
-          "duration": 255,
+          "duration": "4:15",
           "dimensions": null
         },
         "coverVerifiedAt": "2026-12-31T02:30:41Z"
@@ -3134,7 +3134,7 @@
           "shares": 2214
         },
         "cardMeta": {
-          "date": "2026-12-29T11:00:00+08:00",
+          "date": "2026-12-29 11:00",
           "dateBasis": "published",
           "checkedDate": "2026-12-31",
           "typeZh": "奇幻异世界连载",
@@ -3169,7 +3169,7 @@
           ],
           "sourceZh": "B站原帖公开数据（12月31日）",
           "sourceEn": "Native public Bilibili page, Dec 31",
-          "duration": 236,
+          "duration": "3:56",
           "dimensions": null
         },
         "coverVerifiedAt": "2026-12-31T02:30:41Z"
@@ -3196,7 +3196,7 @@
           "shares": 2067
         },
         "cardMeta": {
-          "date": "2026-12-28T12:01:39+08:00",
+          "date": "2026-12-28 12:01",
           "dateBasis": "published",
           "checkedDate": "2026-12-31",
           "typeZh": "中式志怪动画",
@@ -3231,7 +3231,7 @@
           ],
           "sourceZh": "B站原帖公开数据（12月31日）",
           "sourceEn": "Native public Bilibili page, Dec 31",
-          "duration": 473,
+          "duration": "7:53",
           "dimensions": null
         },
         "coverVerifiedAt": "2026-12-31T02:30:41Z"
@@ -3258,7 +3258,7 @@
           "shares": 3270
         },
         "cardMeta": {
-          "date": "2026-12-29T18:30:00+08:00",
+          "date": "2026-12-29 18:30",
           "dateBasis": "published",
           "checkedDate": "2026-12-31",
           "typeZh": "赛博朋克同人动画",
@@ -3293,7 +3293,7 @@
           ],
           "sourceZh": "B站原帖公开数据（12月31日）",
           "sourceEn": "Native public Bilibili page, Dec 31",
-          "duration": 229,
+          "duration": "3:49",
           "dimensions": null
         },
         "coverVerifiedAt": "2026-12-31T02:30:41Z"
@@ -3699,7 +3699,7 @@
           ],
           "sourceZh": "IG原帖公开嵌入；代表作日期第三方",
           "sourceEn": "Native embed metrics; date from third-party record",
-          "duration": 81.848,
+          "duration": "1:22",
           "dimensions": "1215×2160"
         },
         "metricsEvidence": {
