@@ -1,0 +1,3720 @@
+{
+  "batch": "2026-12-31",
+  "scannedAt": "2026-12-31T02:30:41Z",
+  "timezone": "Asia/Shanghai",
+  "status": "partial",
+  "sections": {
+    "instagram": {
+      "added": 0,
+      "visiblePendingAdded": 7,
+      "newCoverCount": 7,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "原帖公开嵌入核播放、点赞及评论、真实封面；首发日第三方同帖记录，分享及审片仍待核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://picmany.com/reel/DhleoBiM8y4",
+          "result": "Public per-post date and creator discovery."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhleoBiM8y4/embed/",
+          "result": "Native public matching embed with observed metrics and image."
+        }
+      ],
+      "pending": [
+        {
+          "id": "instagram:DhleoBiM8y4",
+          "url": "https://www.instagram.com/reel/DhleoBiM8y4/",
+          "source": "https://www.instagram.com/reel/DhleoBiM8y4/embed/",
+          "validUntil": "2027-01-05T16:00:00Z",
+          "noteZh": "Instagram原帖嵌入原生快照（12/31）：324,255播放、33,817赞、146评论。女孩必须踩住影子来限制某种存在的移动；日本语音、英文字幕，作者明确为原创短片。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+          "publishedAt": "2026-12-30",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "instagram:Dhi4FAouZak",
+          "url": "https://www.instagram.com/reel/Dhi4FAouZak/",
+          "source": "https://www.instagram.com/reel/Dhi4FAouZak/embed/",
+          "validUntil": "2027-01-04T16:00:00Z",
+          "noteZh": "Instagram原帖嵌入原生快照（12/31）：336,601播放、37,996赞、158评论。只有两个人的电梯却显示超载，以日常安全提示构成悬疑钩子。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "instagram:DhlRpc5OTq4",
+          "url": "https://www.instagram.com/reel/DhlRpc5OTq4/",
+          "source": "https://www.instagram.com/reel/DhlRpc5OTq4/embed/",
+          "validUntil": "2027-01-05T16:00:00Z",
+          "noteZh": "Instagram原帖嵌入原生快照（12/31）：1,561,909播放、225,959赞、404评论。作者标注动作连载第6集，在Higgsfield使用Seedance 2.5制作。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+          "publishedAt": "2026-12-30",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "instagram:DhkupGUBOom",
+          "url": "https://www.instagram.com/reel/DhkupGUBOom/",
+          "source": "https://www.instagram.com/reel/DhkupGUBOom/embed/",
+          "validUntil": "2027-01-05T16:00:00Z",
+          "noteZh": "Instagram原帖嵌入原生快照（12/31）：1,267,677播放、107,518赞、845评论。作者提问他是否还会救他们；原帖封面标为TRUST ME第1部。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+          "publishedAt": "2026-12-30",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "instagram:Dhi_gWYz80j",
+          "url": "https://www.instagram.com/reel/Dhi_gWYz80j/",
+          "source": "https://www.instagram.com/reel/Dhi_gWYz80j/embed/",
+          "validUntil": "2027-01-04T16:00:00Z",
+          "noteZh": "Instagram原帖嵌入原生快照（12/31）：2,365,702播放、410,950赞、1,020评论。作者写道小心你称为猎物的对象；原帖封面标为THE DOG & WOLF第3部。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "instagram:DhithyCN1cX",
+          "url": "https://www.instagram.com/reel/DhithyCN1cX/",
+          "source": "https://www.instagram.com/reel/DhithyCN1cX/embed/",
+          "validUntil": "2027-01-04T16:00:00Z",
+          "noteZh": "Instagram原帖嵌入原生快照（12/31）：906,604播放、200,832赞、223评论。墨西哥图拉巨石雕像进入日常城市空间的创意反差，作者标注墨西哥及Higgsfield。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "instagram:DhldpbUBFyg",
+          "url": "https://www.instagram.com/reel/DhldpbUBFyg/",
+          "source": "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+          "validUntil": "2027-01-05T16:00:00Z",
+          "noteZh": "Instagram原帖嵌入原生快照（12/31）：63,128播放、11,195赞、204评论。原创动画第一集第四场，作者用手套反转作为悬念。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+          "publishedAt": "2026-12-30",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "x": {
+      "added": 0,
+      "visiblePendingAdded": 6,
+      "newCoverCount": 6,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "EvalCases公开逐帖快照及作者官网作品说明定位原帖，真实同作封面已核；原生转发/引用及独立审片待核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://www.evalcases.com/cases/animated-hotel-nightmare-horror-short",
+          "result": "Exact X post, dated snapshot, metrics and matched thumbnail."
+        },
+        {
+          "url": "https://x.com/YaseenK7212/status/2137923521053618188",
+          "result": "Original link located, public native metrics inaccessible."
+        }
+      ],
+      "pending": [
+        {
+          "id": "x:2137923521053618188",
+          "url": "https://x.com/YaseenK7212/status/2137923521053618188",
+          "source": "https://www.evalcases.com/cases/animated-hotel-nightmare-horror-short",
+          "validUntil": "2027-01-05T14:47:42.774000Z",
+          "noteZh": "从旅馆床上熟睡的情侣转入水下噩梦场景；Kling 4.5 Preview 制作。 EvalCases近似快照：1300000浏览、5400点赞、465转发、64回复、2400收藏。X原生指标和完整审片未核。",
+          "publishedAt": "2026-12-29T22:47:42.774000+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "x:2137914853520269700",
+          "url": "https://x.com/sophiawithai/status/2137914853520269700",
+          "source": "https://www.evalcases.com/cases/lucky-girl-escapes-gangsters-and-hornets",
+          "validUntil": "2027-01-05T14:13:16.273000Z",
+          "noteZh": "喜剧以女孩浑然不觉的好运躲过危险为核心；Seedance 2.5 制作。 EvalCases近似快照：1200000浏览、4100点赞、276转发、21回复、1500收藏。X原生指标和完整审片未核。",
+          "publishedAt": "2026-12-29T22:13:16.273000+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "x:2137647802457137450",
+          "url": "https://x.com/wcaianime/status/2137647802457137450",
+          "source": "https://www.evalcases.com/cases/ssj4-goku-vs-goku-black-finale",
+          "validUntil": "2027-01-04T20:32:06.338000Z",
+          "noteZh": "Kling 4.5 Preview 制作的非官方动画对决，终局为超四悟空与黑悟空之战。 EvalCases近似快照：872100浏览、9400点赞、1100转发、140回复、3600收藏。X原生指标和完整审片未核。",
+          "publishedAt": "2026-12-29T04:32:06.338000+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "x:2137483964302639190",
+          "url": "https://x.com/SarcasticAnnabe/status/2137483964302639190",
+          "source": "https://www.evalcases.com/cases/mega-charizard-battle-kling",
+          "validUntil": "2027-01-04T09:41:04.278000Z",
+          "noteZh": "Kling 4.5 Preview 制作的喷火龙两种超级进化形态对决；非官方动画。 EvalCases近似快照：1500000浏览、12500点赞、1100转发、67回复、3100收藏。X原生指标和完整审片未核。",
+          "publishedAt": "2026-12-28T17:41:04.278000+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "x:2136980189309485546",
+          "url": "https://x.com/emberclips_ai/status/2136980189309485546",
+          "source": "https://karasukami.com/news/emberclips-claude-opus-56-higgsfield-iliad-15h-anime/",
+          "validUntil": "2027-01-03T00:19:14.960000Z",
+          "noteZh": "近七天补入。作者自述将《伊利亚特》全24卷以 Claude Opus 5.6 与 Higgsfield Anime Studio 制作成90分钟动画；原生数字与全片待核。",
+          "publishedAt": "2026-12-27T08:19:14.960000+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "x:2136947595197214846",
+          "url": "https://x.com/Ezjie2/status/2136947595197214846",
+          "source": "https://karasukami.com/news/ezjie2-kling-45-demon-slayer-sunrise-countdown-103min-movie/",
+          "validUntil": "2027-01-02T22:09:43.918000Z",
+          "noteZh": "近七天补入。作者自述用 Kling 4.5 等工具制作103分钟的非官方《鬼灭之刃》动画，首发和时长仅据作者公开说明；原生数字及完整审片待核。",
+          "publishedAt": "2026-12-27T06:09:43.918000+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "reddit": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "社区原帖及Redlisten公开快照，EmbedEZ同帖视觉核验；原生实时分数、首次发布及审片待核，排除确认是非作者无授权转载的一条。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://redlisten.com/r/aivideos?format=json",
+          "result": "Dec31 public cached community scores, timestamps and original IDs."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1yxglnj/hotshot_showcase/",
+          "result": "Native community showcase discovery."
+        },
+        {
+          "url": "https://www.reddit.com/r/aivideos/comments/1ywzh7q/a_mothers_instinct/",
+          "result": "Matched original community post and public EmbedEZ artwork; native score unavailable."
+        }
+      ],
+      "pending": [
+        {
+          "id": "reddit:1ywzh7q",
+          "url": "https://www.reddit.com/r/aivideos/comments/1ywzh7q/a_mothers_instinct/",
+          "source": "https://redlisten.com/r/aivideos?format=json",
+          "validUntil": "2027-01-03T02:29:44.361903Z",
+          "noteZh": "以鸟巢、母鸟与长大的鹰为情感线索，评论围绕亲情与保护。 Reddit帖发布于北京时间2026-12-30 11:16；Redlisten 12月31日00:53快照：1,579净分、82评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "reddit:1ythpdo",
+          "url": "https://www.reddit.com/r/aivideos/comments/1ythpdo/appear_to_be_more_than_you_actually_are/",
+          "source": "https://redlisten.com/r/aivideos?format=json",
+          "validUntil": "2027-01-01T10:44:00Z",
+          "noteZh": "雪地中的狮子保护羔羊，角色关系以勇气与善意展开。Reddit正文标作者 @ismail.aoutoul；其X账号12月25日发布同作，Seedance 2.6 / Higgsfield。 Reddit帖发布于北京时间2026-12-26 03:19；Redlisten 12月31日00:53快照：4,268净分、508评论；原生实时热度和完整审片待核。 作者X同帖时间为北京时间12月25日18:44，据公开第三方索引，IG更早首发的可能性待核。",
+          "publishedAt": "2026-12-25T18:44:00+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "reddit:1ytdber",
+          "url": "https://www.reddit.com/r/aivideos/comments/1ytdber/saitama_vs_the_mask/",
+          "source": "https://redlisten.com/r/aivideos?format=json",
+          "validUntil": "2027-01-01T15:44:21.377000Z",
+          "noteZh": "以日式动漫角色与美式卡通角色碰撞的非官方同人短片，突出卡通物理和荒诞动作。 Reddit帖发布于北京时间2026-12-25 23:44；Redlisten 12月31日00:53快照：3,682净分、103评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "reddit:1ytzbp0",
+          "url": "https://www.reddit.com/r/aivideos/comments/1ytzbp0/the_cartoon_is_called_tom_and_jerry_not_tom_vs/",
+          "source": "https://redlisten.com/r/aivideos?format=json",
+          "validUntil": "2027-01-02T12:23:23.898000Z",
+          "noteZh": "猫鼠不再互斗，改为温情相伴；以童年角色衰老转向怀旧情感。Reddit正文已标原作者，IG首发仍需核。 Reddit帖发布于北京时间2026-12-26 20:23；Redlisten 12月31日00:53快照：2,905净分、147评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "reddit:1ytruc3",
+          "url": "https://www.reddit.com/r/aivideos/comments/1ytruc3/way_better_than_any_avengers_crossover/",
+          "source": "https://redlisten.com/r/aivideos?format=json",
+          "validUntil": "2027-01-02T04:25:28.901000Z",
+          "noteZh": "把历代网络名梗放进圣诞团圆饭、礼物与卡拉OK场景，社区讨论聚焦怀旧和结局。 Reddit帖发布于北京时间2026-12-26 12:25；Redlisten 12月31日00:53快照：4,629净分、176评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "youtube": {
+      "added": 0,
+      "visiblePendingAdded": 6,
+      "newCoverCount": 6,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "原生YouTube近期搜索及11条频道RSS；逐片核原页发布时间、播放、实际横屏视频流和真实封面；5条超过5万播放、1条接近5万，审片仍待核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://www.youtube.com/results?search_query=AI%20short%20film%202026&sp=EgIIAw%253D%253D",
+          "result": "Native film search and 17 query variants; candidate-specific watch page metadata."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+          "result": "Native original watch page and actual landscape dimensions."
+        }
+      ],
+      "pending": [
+        {
+          "id": "VWuggKd2i3c",
+          "url": "https://www.youtube.com/watch?v=VWuggKd2i3c",
+          "source": "https://www.youtube.com/watch?v=VWuggKd2i3c",
+          "validUntil": "2027-01-04T23:00:38Z",
+          "noteZh": "72小时内；12月31日原页播放 48,855；播放器实际视频流 3840×2160，9:48。作者故事简介设定为外星舰队五十年后重返地球，科学家质疑人类准备的方向。观看量接近但尚未达到5万爆款线，质量待审。",
+          "publishedAt": "2026-12-29T07:00:38+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "Yp0WOdt-flc",
+          "url": "https://www.youtube.com/watch?v=Yp0WOdt-flc",
+          "source": "https://www.youtube.com/watch?v=Yp0WOdt-flc",
+          "validUntil": "2027-01-03T05:16:10Z",
+          "noteZh": "近七天补入；12月31日原页播放 56,251；播放器实际视频流 3840×2158，14:41。作者明确为英语对白及 AI 生成影像，夫妻因假期安排争执，孩子加入家庭团聚。考察家庭叙事与细微人物反应，实际镜头质量待核。",
+          "publishedAt": "2026-12-27T13:16:10+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "2pra6WORgHI",
+          "url": "https://www.youtube.com/watch?v=2pra6WORgHI",
+          "source": "https://www.youtube.com/watch?v=2pra6WORgHI",
+          "validUntil": "2027-01-02T14:44:35Z",
+          "noteZh": "近七天补入；12月31日原页播放 120,899；播放器实际视频流 1920×1080，15:33。作者明确说明 AI 制作，来访文明愿共享知识，一场外交危机却引发艰难的道德选择。具体视觉完成度待核。",
+          "publishedAt": "2026-12-26T22:44:35+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "ZkehcuPsmIc",
+          "url": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+          "source": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+          "validUntil": "2027-01-01T19:52:52Z",
+          "noteZh": "近七天补入；12月31日原页播放 1,012,663；播放器实际视频流 3840×2160，13:48。Dreamina 官方成片：67岁愿望翻译员为了孩子寄来的愿望跨越严寒。官方说明使用 Seedance 2.6、HappyWan 等模型；未独立审片。",
+          "publishedAt": "2026-12-26T03:52:52+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "E7GS_2oCSMg",
+          "url": "https://www.youtube.com/watch?v=E7GS_2oCSMg",
+          "source": "https://www.youtube.com/watch?v=E7GS_2oCSMg",
+          "validUntil": "2027-01-01T00:36:27Z",
+          "noteZh": "近七天补入；12月31日原页播放 91,423；播放器实际视频流 1920×1080，5:25。作者说明是 AI 辅助制作的原创悬疑短片，Elena 进入偏远森林遭遇未知秘密，现实与谜团逐渐交错。完整度与实际镜头待核。",
+          "publishedAt": "2026-12-25T08:36:27+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "YrRIRIDl3Og",
+          "url": "https://www.youtube.com/watch?v=YrRIRIDl3Og",
+          "source": "https://www.youtube.com/watch?v=YrRIRIDl3Og",
+          "validUntil": "2026-12-31T20:02:53Z",
+          "noteZh": "近七天补入；12月31日原页播放 891,803；播放器实际视频流 1920×1080，2:30。作者明确声明为非官方 AI 同人讽刺作品，将科技巨头的竞争和 AI 工作危机用动漫式奇幻情节表现。不是人物真实言行；实际审片待核。",
+          "publishedAt": "2026-12-25T04:02:53+08:00",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "douyin": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "深海雷达中英文同帖快照定位发布日期及单条点赞、封面；原页及官方嵌入未给原生热度。5条独立原帖含《地府实习生》两集共用官方来源的系列图，均标待核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "result": "Per-post third-party counts, titles and matched covers."
+        },
+        {
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-31/",
+          "result": "Corresponding dated public English radar."
+        },
+        {
+          "url": "https://www.douyin.com/video/7724593322840378674",
+          "result": "Native indexed date for alternate candidate, authentic cover could not be verified."
+        },
+        {
+          "url": "https://open.douyin.com/player/video?vid=7723618527692770596&autoplay=0",
+          "result": "Official public player shell returned 200, unavailable native stats/playback."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7723618527692770596",
+          "url": "https://www.douyin.com/video/7723618527692770596",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "validUntil": "2027-01-01T16:00:00Z",
+          "noteZh": "近七天补入。12月31日第三方深海雷达记录25万赞；英文版显示发布日期2026-12-26（第三方、日粒度，原站日期仍待核）。年兽回家救母，却被小女孩错认作抓娘的贼。 同作品封面已核，原生播放/点赞及独立审片待核。",
+          "publishedAt": "2026-12-26",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7723464497939221787",
+          "url": "https://www.douyin.com/video/7723464497939221787",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "validUntil": "2027-01-01T16:00:00Z",
+          "noteZh": "近七天补入。12月31日第三方深海雷达记录32.3万赞；英文版显示发布日期2026-12-26（第三方、日粒度，原站日期仍待核）。地府接连有鬼消失，实习生循线追查人间招魂事件。 同作品封面已核，原生播放/点赞及独立审片待核。 两个独立分集原帖沿用同一官方系列式样的第三方封面；此处不代表已核独立分集画面。",
+          "publishedAt": "2026-12-26",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7722985626911460644",
+          "url": "https://www.douyin.com/video/7722985626911460644",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "validUntil": "2026-12-31T16:00:00Z",
+          "noteZh": "近七天补入。12月31日第三方深海雷达记录63.4万赞；英文版显示发布日期2026-12-25（第三方、日粒度，原站日期仍待核）。以轮回与来生的设定追问如何看待当下。 同作品封面已核，原生播放/点赞及独立审片待核。 两个独立分集原帖沿用同一官方系列式样的第三方封面；此处不代表已核独立分集画面。",
+          "publishedAt": "2026-12-25",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7723493944633429298",
+          "url": "https://www.douyin.com/video/7723493944633429298",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-28/",
+          "validUntil": "2027-01-01T16:00:00Z",
+          "noteZh": "近七天补入。12月28日第三方深海雷达记录8.56万赞；英文版显示发布日期2026-12-26（第三方、日粒度，原站日期仍待核）。作者标明为原创民间怪谈悬疑动画，第1、2集连播。 同作品封面已核，原生播放/点赞及独立审片待核。",
+          "publishedAt": "2026-12-26",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7723047637951335716",
+          "url": "https://www.douyin.com/video/7723047637951335716",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-27/",
+          "validUntil": "2026-12-31T16:00:00Z",
+          "noteZh": "近七天补入。12月27日第三方深海雷达记录8.93万赞；英文版显示发布日期2026-12-25（第三方、日粒度，原站日期仍待核）。新婚之日发生变故，主人公被卷入御鬼师与复仇的故事。 同作品封面已核，原生播放/点赞及独立审片待核。",
+          "publishedAt": "2026-12-25",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "douyin_series": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "红果12月31日官方AI新剧榜及各剧页核上线、热度及真实海报；红果非抖音数据，制作方及抖音原帖和审片待核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "result": "Official current AI new drama chart and matching detail pages."
+        },
+        {
+          "url": "https://www.soduanju.com/bangdan/index.html",
+          "result": "Independent chart discovery, not treated as native Douyin metrics."
+        }
+      ],
+      "pending": [
+        {
+          "id": "7723121278277651481",
+          "url": "https://hongguoduanju.com/detail?series_id=7723121278277651481",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2027-01-05T16:00:00Z",
+          "noteZh": "红果2026-12-31 AI剧新剧榜第7名，热度5349万、点赞16.4万、收藏8.9万，均为红果指标而非抖音播放。剧页注明2026-12-30上线（日粒度），116集。杨梅罗征战欧洲赛场，追求世界杯梦想，并面对转会选择。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+          "publishedAt": "2026-12-30",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7724270404189047832",
+          "url": "https://hongguoduanju.com/detail?series_id=7724270404189047832",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2027-01-05T16:00:00Z",
+          "noteZh": "红果2026-12-31 AI剧新剧榜第9名，热度5288万、点赞10.4万、收藏5.9万，均为红果指标而非抖音播放。剧页注明2026-12-30上线（日粒度），178集。吴北以医术和特殊能力追查家族秘密，并接受西域王陵任务。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+          "publishedAt": "2026-12-30",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7723122790630444094",
+          "url": "https://hongguoduanju.com/detail?series_id=7723122790630444094",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2027-01-04T16:00:00Z",
+          "noteZh": "红果2026-12-31 AI剧新剧榜第11名，热度25270万、点赞12.8万、收藏7.4万，均为红果指标而非抖音播放。剧页注明2026-12-29上线（日粒度），80集。陈长安以才学通过考试，继而参与朝堂博弈与边关事件。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7723596043459234878",
+          "url": "https://hongguoduanju.com/detail?series_id=7723596043459234878",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2027-01-04T16:00:00Z",
+          "noteZh": "红果2026-12-31 AI剧新剧榜第15名，热度4871万、点赞9.4万、收藏4.4万，均为红果指标而非抖音播放。剧页注明2026-12-29上线（日粒度），130集。九十年代末川北县城，麦苗面对丈夫遇险与家庭重担，守住小商店。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "7723431858788109336",
+          "url": "https://hongguoduanju.com/detail?series_id=7723431858788109336",
+          "source": "https://hongguoduanju.com/rank/new-ai-drama",
+          "validUntil": "2027-01-04T16:00:00Z",
+          "noteZh": "红果2026-12-31 AI剧新剧榜第16名，热度4829万、点赞8.5万、收藏4.9万，均为红果指标而非抖音播放。剧页注明2026-12-29上线（日粒度），209集。宋璃与女儿念念因身世、错认及失忆分离，母女能否相认成为悬念。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "tiktok": {
+      "added": 0,
+      "visiblePendingAdded": 6,
+      "newCoverCount": 6,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "第三方单帖播放快照与日期、同作封面；官方oEmbed核对应播放器，原站WAF受限，原生数据/全片待核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+          "result": "Specific per-post snapshot dates and counts."
+        },
+        {
+          "url": "https://www.tiktok.com/@outblack_studios/video/7724610876451392807",
+          "result": "Native public page WAF limits metrics."
+        },
+        {
+          "url": "https://www.tiktok.com/oembed?url=https%3A%2F%2Fwww.tiktok.com%2F%40outblack_studios%2Fvideo%2F7724610876451392807",
+          "result": "Official matching player metadata via oEmbed; no full viewing claimed."
+        }
+      ],
+      "pending": [
+        {
+          "id": "tiktok:7724610876451392807",
+          "url": "https://www.tiktok.com/@outblack_studios/video/7724610876451392807",
+          "source": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+          "validUntil": "2027-01-05T06:35:22Z",
+          "noteZh": "第三方 Gary AI 情报站 2026-12-30 日刊单条快照约1,340,000播放（非当天原平台实时）。作者说明为跨作品的AI同人对战，海报标注NEXUS Clash of Worlds。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "tiktok:7723294317476941095",
+          "url": "https://www.tiktok.com/@onebigif/video/7723294317476941095",
+          "source": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+          "validUntil": "2027-01-01T17:26:27Z",
+          "noteZh": "第三方 Gary AI 情报站 2026-12-30 日刊单条快照约1,400,000播放（非当天原平台实时）。作者声明非官方AI同人，以救援情节重写Marineford；原图可见GARP & SABO SAVES ACE。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+          "publishedAt": "2026-12-26",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "tiktok:7723175272303922471",
+          "url": "https://www.tiktok.com/@daily.dreammovies/video/7723175272303922471",
+          "source": "https://lab.ytdeepsea.com/en/radar/2026-12-29/",
+          "validUntil": "2027-01-01T09:44:29Z",
+          "noteZh": "第三方 Gary AI 情报站 2026-12-29 日刊单条快照约771,000播放（非当天原平台实时）。作者标注Higgsfield AI制作，原帖封面为室内男女对戏场景；第一部。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+          "publishedAt": "2026-12-25",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "tiktok:7723529441795689742",
+          "url": "https://www.tiktok.com/@fufujihh/video/7723529441795689742",
+          "source": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+          "validUntil": "2027-01-02T08:38:51Z",
+          "noteZh": "第三方 Gary AI 情报站 2026-12-28 日刊单条快照约2,570,000播放（非当天原平台实时）。原帖标题以家庭差别待遇为钩子，作者标注AI故事，源海报标THE FAMILY ATM。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+          "publishedAt": "2026-12-26",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "tiktok:7723532398670941453",
+          "url": "https://www.tiktok.com/@dramamovie4961/video/7723532398670941453",
+          "source": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+          "validUntil": "2027-01-02T08:50:19Z",
+          "noteZh": "第三方 Gary AI 情报站 2026-12-28 日刊单条快照约1,480,000播放（非当天原平台实时）。西语家庭冲突和反转短片，作者标注AI故事，源海报写EL CAJERO DE LA CASA。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+          "publishedAt": "2026-12-26",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "tiktok:7722710498571046175",
+          "url": "https://www.tiktok.com/@aprilai.channel/video/7722710498571046175",
+          "source": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+          "validUntil": "2026-12-31T03:40:56Z",
+          "noteZh": "第三方 Gary AI 情报站 2026-12-28 日刊单条快照约1,080,000播放（非当天原平台实时）。作者注明在PixVerse用Kling 4.5 Preview制作，跨动漫救援情节；封面标AKI LIVES。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+          "publishedAt": "2026-12-24",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "bilibili": {
+      "added": 0,
+      "visiblePendingAdded": 5,
+      "newCoverCount": 5,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "B站原帖videoData核发布日期、热度、作者与真实封面；五条均在72小时内，未复核完整影片，待核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "result": "Initial discovery and reverse lookup of native post IDs."
+        },
+        {
+          "url": "https://www.bilibili.com/video/BV1JU2wz3Exb/",
+          "result": "Native public page exact date, metrics, art and creator confirmed; independent review pending."
+        },
+        {
+          "url": "https://www.bilibili.com/v/popular/all/",
+          "result": "Alternative official popular routes and exact title matches."
+        },
+        {
+          "url": "https://getanydata.com/zh/tools/hot-search/bilibili/videos/2026-12-31/",
+          "result": "Independent current chart discovery, followed by native metadata verification."
+        }
+      ],
+      "pending": [
+        {
+          "id": "bilibili:BV1JU2wz3Exb",
+          "url": "https://www.bilibili.com/video/BV1JU2wz3Exb/",
+          "source": "https://www.bilibili.com/video/BV1JU2wz3Exb/",
+          "validUntil": "2027-01-05T03:30:00Z",
+          "noteZh": "12月31日原帖公开数据：1,522,106 播放、120,434 赞、2,228 评论、8,865 分享。72小时内。作者将主角光环设为一份后台全职工作；8分37秒原创可灵动画，讽刺劳动制度。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "bilibili:BV1Xt2PzYEwc",
+          "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc/",
+          "source": "https://www.bilibili.com/video/BV1Xt2PzYEwc/",
+          "validUntil": "2027-01-05T04:29:00Z",
+          "noteZh": "12月31日原帖公开数据：2,058,619 播放、238,978 赞、7,365 评论、11,481 分享。72小时内。作者简介标注LibTV制作；高山牧场的绯铃角魔、花期与花蜜构成架空生态纪录片设定。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "bilibili:BV1sF2PzQEf2",
+          "url": "https://www.bilibili.com/video/BV1sF2PzQEf2/",
+          "source": "https://www.bilibili.com/video/BV1sF2PzQEf2/",
+          "validUntil": "2027-01-05T03:00:00Z",
+          "noteZh": "12月31日原帖公开数据：546,003 播放、72,486 赞、1,200 评论、2,214 分享。72小时内。原作者标注updream制作，原帖标签为剑与魔法及异世界；236秒的第二部分。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "bilibili:BV1je2WzcEtq",
+          "url": "https://www.bilibili.com/video/BV1je2WzcEtq/",
+          "source": "https://www.bilibili.com/video/BV1je2WzcEtq/",
+          "validUntil": "2027-01-04T04:01:39Z",
+          "noteZh": "12月31日原帖公开数据：1,140,029 播放、61,570 赞、1,156 评论、2,067 分享。72小时内。原创志怪IP；作者设定朝廷敕封妖怪成地方守护神，香火愿力可通天门；Seko平台可灵4.5 Preview。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+          "publishedAt": "2026-12-28",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "bilibili:BV1ux2FzEEbk",
+          "url": "https://www.bilibili.com/video/BV1ux2FzEEbk/",
+          "source": "https://www.bilibili.com/video/BV1ux2FzEEbk/",
+          "validUntil": "2027-01-05T10:30:00Z",
+          "noteZh": "12月31日原帖公开数据：457,274 播放、44,632 赞、1,326 评论、3,270 分享。72小时内。原作者说明将《鸣潮》角色置于电子幽灵式赛博朋克世界观，使用可灵4.5。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+          "publishedAt": "2026-12-29",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "xhs": {
+      "added": 0,
+      "visiblePendingAdded": 2,
+      "newCoverCount": 2,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 3,
+      "gapReason": "12月24–31日雷达和官方活动/原帖反查只定位两条真实同作封面；第三方12月26日单帖快照，原生日期、数据与审片受限。（可看新增距5条差3）",
+      "routes": [
+        {
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+          "result": "Two specific original note links and matched source artwork, third-party likes."
+        },
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b2a37e80000000009016b86",
+          "result": "Original page access unavailable."
+        },
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b2a1af6000000000f028ce6",
+          "result": "Second note identified; original page access unavailable."
+        },
+        {
+          "url": "https://www.orangeaistudio.com/orangedream/",
+          "result": "Independent public curated source returned HTTP503; no new evidence."
+        }
+      ],
+      "pending": [
+        {
+          "id": "xhs:6b2a37e80000000009016b86",
+          "url": "https://www.xiaohongshu.com/explore/6b2a37e80000000009016b86",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+          "validUntil": "2027-01-03T02:28:40Z",
+          "noteZh": "第三方 Gary 雷达12月26日单帖快照：约 6.5 万 赞（非小红书原生实时数据）。同作品封面呈现一名流泪的拟人水果女孩及镜中形象。 原帖访问受限，首发日期、原生点赞及正片复核待核；不将发现日当作发布日。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "xhs:6b2a1af6000000000f028ce6",
+          "url": "https://www.xiaohongshu.com/explore/6b2a1af6000000000f028ce6",
+          "source": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+          "validUntil": "2027-01-03T02:28:40Z",
+          "noteZh": "第三方 Gary 雷达12月26日单帖快照：4,996 赞（非小红书原生实时数据）。真实海报题名《橘子女孩的八个男朋友》，七彩水果角色群像；尚未达到正式榜热度判定。 原帖访问受限，首发日期、原生点赞及正片复核待核；不将发现日当作发布日。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    },
+    "tutorials": {
+      "added": 5,
+      "visiblePendingAdded": 0,
+      "newCoverCount": 5,
+      "coverMissing": 0,
+      "coverage": "complete",
+      "visibleGapToFive": 0,
+      "gapReason": "YouTube原始简介、具体章节及可复用制作步骤、原始画幅及真实封面核实；五条专业流程入库，未声称逐章听核。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://www.youtube.com/results?search_query=AI%20filmmaking%20tutorial%20cinematic%20workflow&sp=EgIIAw%253D%253D",
+          "result": "Native tutorial search and official channel RSS."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=F3Iu_DtAhSM",
+          "result": "Creator chapters and actual landscape stream verified."
+        }
+      ],
+      "pending": []
+    },
+    "filmmakers": {
+      "added": 0,
+      "visiblePendingAdded": 6,
+      "newCoverCount": 6,
+      "coverMissing": 0,
+      "coverage": "limited",
+      "visibleGapToFive": 0,
+      "gapReason": "反查105条历史IG作品、合作名单及合作者；5位候选导演和1家新增工作室，真实代表作封面，核验缺项明确，均排在正式目录下方。（可看新增距5条差0）",
+      "routes": [
+        {
+          "url": "https://higgsfield.ai/creator-partnership-program",
+          "result": "Official creative partnership roster and case interviews."
+        },
+        {
+          "url": "https://higgsfield.ai/blog/egor-kuzmin-stadium-screens",
+          "result": "Official case and dated creator follower count."
+        },
+        {
+          "url": "https://joinwonder.film/",
+          "result": "Official partner routes checked against current roster."
+        },
+        {
+          "url": "https://pixverse.ai/en/blog/pixverse-originals-turning-original-ideas-into-official-productions",
+          "result": "Official partner filmmakers compared against formal and pending roster."
+        },
+        {
+          "url": "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+          "result": "Higgsfield collaboration reverse-index: native owner follower count and selected work metrics for Studio Nukegara; individual credit pending."
+        }
+      ],
+      "pending": [
+        {
+          "id": "egor-kuzmin",
+          "url": "https://www.instagram.com/egorkuzminxr/",
+          "source": "https://www.instagram.com/egorkuzminxr/",
+          "validUntil": "2027-01-03T02:28:00Z",
+          "noteZh": "经 Higgsfield 10 月20日官方专访确认 IG 粉丝11.4万（2026年10月）；Social Blade 12月30日抓取快照为127,888，非原生即时数据。合作创作者为莫斯科体育场制作中世纪战斗影像；本人估计首场 86,000 人现场观看，非社交播放，首发日和代表作原帖指标待核，暂不排名。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "eric-hsiao",
+          "url": "https://www.instagram.com/hard8.co/",
+          "source": "https://www.instagram.com/hard8.co/",
+          "validUntil": "2027-01-03T02:28:00Z",
+          "noteZh": "代表作日期为作者注明的电影节提交日期，非首发。Higgsfield 官方11月1日创作者专访及作者官网确认导演署名，六分钟科幻剧情，借冷资源经济讲祖母归宿与孩子的抉择；IG 主页登录墙，原生粉丝与影片播放待核，不排名。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "soungyun-park",
+          "url": "https://www.instagram.com/hamstoasto/",
+          "source": "https://www.instagram.com/hamstoasto/",
+          "validUntil": "2027-01-03T02:28:00Z",
+          "noteZh": "Higgsfield 官方12月专访确认其为《MUTE》编剧导演剪辑，Woojin Park 为 AI 视觉导演；片长11:47、2026年11月已在首尔伙伴活动介绍制作（不是首发日期）。剧情借听障主角的认知和宽恕展开，细腻的90年代日式胶片色调。原生IG粉丝、播放和精确首发日待核，不排名。",
+          "publishedAt": null,
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "rafael-franca",
+          "url": "https://www.instagram.com/eoh_franca/",
+          "source": "https://www.instagram.com/eoh_franca/",
+          "validUntil": "2027-01-03T02:28:00Z",
+          "noteZh": "PicMany 12/29 第三方快照 39,115 粉丝（未达目录常规10万）；作者原生嵌入在12/7归档时显示10,892赞、80评论，非当前实时值。代表作已在本站收录，此处补导演档案；以恐怖悬念转入荒诞喜剧。其公开简介为AI电影人及Higgsfield合作创作者，当前原生粉丝待核，不排名。",
+          "publishedAt": "2026-12-05T22:45:48Z",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "aldo-jones",
+          "url": "https://www.instagram.com/aldo.jones/",
+          "source": "https://www.instagram.com/aldo.jones/",
+          "validUntil": "2027-01-03T02:28:00Z",
+          "noteZh": "此前12/1原生嵌入记录该原帖 68,838 赞（历史非实时值），当前原生 IG 粉丝被登录墙阻挡；本人 YouTube 8/18 发布原创科幻侦探短片 BRADDOCK P.I.，明确署名导演、设计及AI方向。以夸张视觉反差改造经典场景。代表作已经入影片栏；此处仅补作者档案，暂不排名。",
+          "publishedAt": "2026-11-28T17:03:32.115Z",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        },
+        {
+          "id": "studio.nukegara",
+          "url": "https://www.instagram.com/studio.nukegara/",
+          "source": "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+          "validUntil": "2027-01-03T02:27:25Z",
+          "noteZh": "12月31日IG原帖公开嵌入作者字段显示144,747粉丝；联合作品《NUKEGARA》第一集第4场同帖63,128播放、11,195赞、204评论。合作方创作者反查，原始同作封面已核。12月30日首发日为PicMany第三方记录；具体个人导演署名、独立审片和长期代表作数据尚未核，暂作工作室观察，不作为个人导演排名。",
+          "publishedAt": "2026-12-30",
+          "nextCheck": "复核明确缺项；不延长发现时间及有效期。"
+        }
+      ]
+    }
+  },
+  "additions": {
+    "instagram": [],
+    "x": [],
+    "reddit": [],
+    "youtube": [],
+    "douyin": [],
+    "douyin_series": [],
+    "tiktok": [],
+    "bilibili": [],
+    "xhs": [],
+    "tutorials": [
+      {
+        "platform": "YouTube",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T21:01:59+08:00",
+        "url": "https://www.youtube.com/watch?v=F3Iu_DtAhSM",
+        "title": "GPT Ada vs Claude Opus 5.6: code-based filmmaking",
+        "titleZh": "GPT Ada 与 Claude Opus 5.6：Blender 代码影像制作",
+        "views": "19,606",
+        "viewsRaw": 19606,
+        "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=F3Iu_DtAhSM",
+        "metricsAt": "2026-12-31T02:29:59Z",
+        "tags": [
+          "Procedural 3D pipeline"
+        ],
+        "creator": "Higgsfield Animation",
+        "level": "pro",
+        "topicZh": "程序化 3D 管线",
+        "topicEn": "Procedural 3D pipeline",
+        "learnZh": "官方章节给出 4:14 MCP连接、4:46 场景、5:32 纹理、5:50 动作参考、6:38 渲染；7:06 起另一个 Opus 5.6 拳击案例（12:52 布料、15:06 剪辑和音效）。作者称 VEIL 使用 GPT Ada；另以 HappyWan/Kling 4.5 为动作参考，不是纯视频生成。文件及提示词入口附原视频，厂商官方推广。 依据作者原始简介/章节，未独立逐章听核。",
+        "learnEn": "Official chapters detail MCP connection (4:14), scene (4:46), texture (5:32), motion reference (5:50), render (6:38), and a separate Opus 5.6 boxing case (7:06) including cloth simulation (12:52) and edit/SFX (15:06). Creator credits GPT Ada for VEIL; HappyWan/Kling 4.5 motion references support the pipeline. Vendor tutorial with files and prompts linked. Based on creator description and chapters; no independent full audio review.",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "likes": "N/A",
+        "comments": "N/A",
+        "duration": "16:20",
+        "windowType": "72-hour",
+        "batch": "2026-12-31",
+        "addedAt": "2026-12-31T02:30:41Z",
+        "flagZh": "本批新增",
+        "flag": "New this update",
+        "coverSource": "https://i.ytimg.com/vi/F3Iu_DtAhSM/maxresdefault.jpg",
+        "id": "yt_F3Iu_DtAhSM",
+        "orientation": "landscape",
+        "whyZh": "官方章节给出 4:14 MCP连接、4:46 场景、5:32 纹理、5:50 动作参考、6:38 渲染；7:06 起另一个 Opus 5.6 拳击案例（12:52 布料、15:06 剪辑和音效）。作者称 VEIL 使用 GPT Ada；另以 HappyWan/Kling 4.5 为动作参考，不是纯视频生成。文件及提示词入口附原视频，厂商官方推广。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 3840×2160，16:20，12月31日原页观看 19,606。",
+        "whyEn": "Official chapters detail MCP connection (4:14), scene (4:46), texture (5:32), motion reference (5:50), render (6:38), and a separate Opus 5.6 boxing case (7:06) including cloth simulation (12:52) and edit/SFX (15:06). Creator credits GPT Ada for VEIL; HappyWan/Kling 4.5 motion references support the pipeline. Vendor tutorial with files and prompts linked. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 3840×2160, 16:20; 19,606 native watch-page views on Dec 31.",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-f40ff7f6783a.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "platform": "YouTube",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T18:00:37+08:00",
+        "url": "https://www.youtube.com/watch?v=AXJh58ABgdk",
+        "title": "Magnific Illusion: preserve motion while replacing characters",
+        "titleZh": "Magnific Illusion：替换角色同时保留原镜头动作",
+        "views": "8,028",
+        "viewsRaw": 8028,
+        "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=AXJh58ABgdk",
+        "metricsAt": "2026-12-31T02:29:59Z",
+        "tags": [
+          "Character replacement / Shot continuity"
+        ],
+        "creator": "Thomas Creates",
+        "level": "pro",
+        "topicZh": "角色替换／镜头连续性",
+        "topicEn": "Character replacement / Shot continuity",
+        "learnZh": "作者示范 Creative 模式换服饰、同一骑马镜头的多角色版本，以及 Precision 模式与 Lip Sync 更换同镜两位演员；GPT 2.6 参考图、Seedance 2.5 原视频。关注原运动、摄影机和背景的保存。Magnific 赞助。 依据作者原始简介/章节，未独立逐章听核。",
+        "learnEn": "Creator details wardrobe changes in Creative mode, alternate characters from one riding clip, and Precision/Lip Sync replacement of two actors. GPT 2.6 reference sheets and Seedance 2.5 source clips. Focus on retaining movement, camera and background; sponsored by Magnific. Based on creator description and chapters; no independent full audio review.",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "likes": "N/A",
+        "comments": "N/A",
+        "duration": "15:30",
+        "windowType": "72-hour",
+        "batch": "2026-12-31",
+        "addedAt": "2026-12-31T02:30:41Z",
+        "flagZh": "本批新增",
+        "flag": "New this update",
+        "coverSource": "https://i.ytimg.com/vi/AXJh58ABgdk/maxresdefault.jpg",
+        "id": "yt_AXJh58ABgdk",
+        "orientation": "landscape",
+        "whyZh": "作者示范 Creative 模式换服饰、同一骑马镜头的多角色版本，以及 Precision 模式与 Lip Sync 更换同镜两位演员；GPT 2.6 参考图、Seedance 2.5 原视频。关注原运动、摄影机和背景的保存。Magnific 赞助。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 1920×1080，15:30，12月31日原页观看 8,028。",
+        "whyEn": "Creator details wardrobe changes in Creative mode, alternate characters from one riding clip, and Precision/Lip Sync replacement of two actors. GPT 2.6 reference sheets and Seedance 2.5 source clips. Focus on retaining movement, camera and background; sponsored by Magnific. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 1920×1080, 15:30; 8,028 native watch-page views on Dec 31.",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-5a5be9def8a7.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "platform": "YouTube",
+        "date": "Dec 29, 2026",
+        "publishedAt": "2026-12-29T23:13:29+08:00",
+        "url": "https://www.youtube.com/watch?v=gAdMoQnENs4",
+        "title": "Make a Wish: four-cut review and director feedback",
+        "titleZh": "《Make a Wish》：四轮动画修改与导演反馈",
+        "views": "46,247",
+        "viewsRaw": 46247,
+        "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=gAdMoQnENs4",
+        "metricsAt": "2026-12-31T02:29:59Z",
+        "tags": [
+          "Animation production / Cut iteration"
+        ],
+        "creator": "Higgsfield Animation",
+        "level": "pro",
+        "topicZh": "动画制作／反复审片",
+        "topicEn": "Animation production / Cut iteration",
+        "learnZh": "官方章节含 0:59 剧本、1:26–6:32 人物与场景、7:35 Montage Desk Skill、9:03 初剪、10:18 导演反馈、11:58 光线与逃跑、14:44 重做追逐、16:47 跨四版统一修改。适合学习导演反馈循环，不是“一键 AI”效果宣传；厂商官方教程。 依据作者原始简介/章节，未独立逐章听核。",
+        "learnEn": "Official chapters cover script (0:59), character/location designs (1:26–6:32), Montage Desk (7:35), first cut (9:03), notes (10:18), lighting/escape fixes (11:58), chase revision (14:44), and a cross-cut fix (16:47). Learn the review loop; vendor-produced workflow. Based on creator description and chapters; no independent full audio review.",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "likes": "N/A",
+        "comments": "N/A",
+        "duration": "17:40",
+        "windowType": "72-hour",
+        "batch": "2026-12-31",
+        "addedAt": "2026-12-31T02:30:41Z",
+        "flagZh": "本批新增",
+        "flag": "New this update",
+        "coverSource": "https://i.ytimg.com/vi/gAdMoQnENs4/maxresdefault.jpg",
+        "id": "yt_gAdMoQnENs4",
+        "orientation": "landscape",
+        "whyZh": "官方章节含 0:59 剧本、1:26–6:32 人物与场景、7:35 Montage Desk Skill、9:03 初剪、10:18 导演反馈、11:58 光线与逃跑、14:44 重做追逐、16:47 跨四版统一修改。适合学习导演反馈循环，不是“一键 AI”效果宣传；厂商官方教程。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 3840×2160，17:40，12月31日原页观看 46,247。",
+        "whyEn": "Official chapters cover script (0:59), character/location designs (1:26–6:32), Montage Desk (7:35), first cut (9:03), notes (10:18), lighting/escape fixes (11:58), chase revision (14:44), and a cross-cut fix (16:47). Learn the review loop; vendor-produced workflow. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 3840×2160, 17:40; 46,247 native watch-page views on Dec 31.",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-e6c579656f08.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "platform": "YouTube",
+        "date": "Dec 31, 2026",
+        "publishedAt": "2026-12-31T00:18:45+08:00",
+        "url": "https://www.youtube.com/watch?v=6ft1RlMjpmI",
+        "title": "Five-model video benchmark: realism, acting and motion",
+        "titleZh": "五大视频模型：按真实感、表演和运动进行同题测试",
+        "views": "4,060",
+        "viewsRaw": 4060,
+        "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=6ft1RlMjpmI",
+        "metricsAt": "2026-12-31T02:29:59Z",
+        "tags": [
+          "Shot tests / Model evaluation"
+        ],
+        "creator": "JSFILMZ",
+        "level": "pro",
+        "topicZh": "镜头测试／模型评估",
+        "topicEn": "Shot tests / Model evaluation",
+        "learnZh": "作者通过 Claude 与 Higgsfield MCP 建立测试评分表（3:50），按电影质感（4:18）、物理模拟（24:09）、表演和口型（25:03）、代码到视频（27:16）等类别比较五种模型。评分是作者实验并非独立通用排名；含 Higgsfield 推广。 依据作者原始简介/章节，未独立逐章听核。",
+        "learnEn": "Creator uses Claude and Higgsfield MCP to build a scorecard (3:50), testing five video models for cinematic realism (4:18), physics (24:09), acting/lip sync (25:03), and code-to-video (27:16). Creator-specific test, not a universal independent ranking; promotion disclosed. Based on creator description and chapters; no independent full audio review.",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "likes": "N/A",
+        "comments": "N/A",
+        "duration": "31:02",
+        "windowType": "72-hour",
+        "batch": "2026-12-31",
+        "addedAt": "2026-12-31T02:30:41Z",
+        "flagZh": "本批新增",
+        "flag": "New this update",
+        "coverSource": "https://i.ytimg.com/vi/6ft1RlMjpmI/maxresdefault.jpg",
+        "id": "yt_6ft1RlMjpmI",
+        "orientation": "landscape",
+        "whyZh": "作者通过 Claude 与 Higgsfield MCP 建立测试评分表（3:50），按电影质感（4:18）、物理模拟（24:09）、表演和口型（25:03）、代码到视频（27:16）等类别比较五种模型。评分是作者实验并非独立通用排名；含 Higgsfield 推广。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 1920×1080，31:02，12月31日原页观看 4,060。",
+        "whyEn": "Creator uses Claude and Higgsfield MCP to build a scorecard (3:50), testing five video models for cinematic realism (4:18), physics (24:09), acting/lip sync (25:03), and code-to-video (27:16). Creator-specific test, not a universal independent ranking; promotion disclosed. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 1920×1080, 31:02; 4,060 native watch-page views on Dec 31.",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-48cdf39b46ba.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "platform": "YouTube",
+        "date": "Dec 29, 2026",
+        "publishedAt": "2026-12-29T16:22:29+08:00",
+        "url": "https://www.youtube.com/watch?v=WIL8H4kVYSM",
+        "title": "Six-panel doodle to a finished New Year AI short",
+        "titleZh": "从六格手绘分镜到新年 AI 短片",
+        "views": "52,664",
+        "viewsRaw": 52664,
+        "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=WIL8H4kVYSM",
+        "metricsAt": "2026-12-31T02:29:59Z",
+        "tags": [
+          "Storyboard / Budget planning"
+        ],
+        "creator": "동네형들 Area bro",
+        "level": "pro",
+        "topicZh": "分镜／预算规划",
+        "topicEn": "Storyboard / Budget planning",
+        "learnZh": "韩语实操，作者公开六格手绘分镜与 480p 草稿（3:13）、Seedance 2.6 六镜（5:03）、Flash 快镜（6:17）、CapCut 剪辑（7:51）、费用记录（9:25）。作者自报约45分钟、共7,174积分，不能保证其他项目同价；CapCut 付费推广。 依据作者原始简介/章节，未独立逐章听核。",
+        "learnEn": "Korean-language practical case: six-panel doodle, 480p drafts (3:13), six shots with Seedance 2.6 (5:03), Flash fast shots (6:17), CapCut edit (7:51), and tracked cost (9:25). Creator reports about 45 minutes and 7,174 credits; not a universal quote. Paid CapCut collaboration. Based on creator description and chapters; no independent full audio review.",
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "likes": "N/A",
+        "comments": "N/A",
+        "duration": "11:36",
+        "windowType": "72-hour",
+        "batch": "2026-12-31",
+        "addedAt": "2026-12-31T02:30:41Z",
+        "flagZh": "本批新增",
+        "flag": "New this update",
+        "coverSource": "https://i.ytimg.com/vi/WIL8H4kVYSM/maxresdefault.jpg",
+        "id": "yt_WIL8H4kVYSM",
+        "orientation": "landscape",
+        "whyZh": "韩语实操，作者公开六格手绘分镜与 480p 草稿（3:13）、Seedance 2.6 六镜（5:03）、Flash 快镜（6:17）、CapCut 剪辑（7:51）、费用记录（9:25）。作者自报约45分钟、共7,174积分，不能保证其他项目同价；CapCut 付费推广。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 3840×2160，11:36，12月31日原页观看 52,664。",
+        "whyEn": "Korean-language practical case: six-panel doodle, 480p drafts (3:13), six shots with Seedance 2.6 (5:03), Flash fast shots (6:17), CapCut edit (7:51), and tracked cost (9:25). Creator reports about 45 minutes and 7,174 credits; not a universal quote. Paid CapCut collaboration. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 3840×2160, 11:36; 52,664 native watch-page views on Dec 31.",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-8f242d9d569a.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "filmmakers": []
+  },
+  "publishedPending": {
+    "instagram": [
+      {
+        "id": "instagram:DhleoBiM8y4",
+        "titleZh": "《SHADOW TAG》｜影踏み",
+        "titleEn": "SHADOW TAG",
+        "url": "https://www.instagram.com/reel/DhleoBiM8y4/",
+        "noteZh": "Instagram原帖嵌入原生快照（12/31）：324,255播放、33,817赞、146评论。女孩必须踩住影子来限制某种存在的移动；日本语音、英文字幕，作者明确为原创短片。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+        "noteEn": "Native Instagram embed snapshot, Dec 31: 324,255 views, 33,817 likes, 146 comments. The girl must stay on its shadow to keep something from moving; Japanese audio with English subtitles. Creator credits an original short. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T16:00:00Z",
+        "publishedDate": "2026-12-30",
+        "metricsEvidence": {
+          "source": "Native Instagram public embed",
+          "url": "https://www.instagram.com/reel/DhleoBiM8y4/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "views": 324255,
+          "likes": 33817,
+          "comments": 146
+        },
+        "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/983002631_1913132369870801_729470496575647496_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2Mzc4ODkzMDU5MzcwNTE0NDE5MTMxMzIzNTk4NzA4MDI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=F0Cad1E4lPoQ7kNvwGXFFSC&_nc_oc=AdprZmU5vyRGYf6al5ZsUwG-r6wki2CQQ5-LxBtUo0lTdfTOMNUCB5P7wK-8_o50TJ1cCytmc3MWMR7KvAtNtE31&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=d-OZxGTDnOrbWDsAlSk0vg&_nc_ss=7f30f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQblmVhv2VT6jt7nj6HRxy5Y84udxBPuig43dNdLXkyJlw&oe=6B3BA0CF",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/DhleoBiM8y4/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "cardMeta": {
+          "date": "2026-12-30",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "黑暗幻想动画",
+          "typeEn": "Dark fantasy anime",
+          "author": "@kagefumistudio",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 324255
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 33817
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 146
+            }
+          ],
+          "sourceZh": "原平台公开嵌入数据；日期第三方",
+          "sourceEn": "Native public embed metrics; day from third party",
+          "duration": 90.022,
+          "dimensions": "1080×1920"
+        },
+        "dateEvidenceUrl": "https://picmany.com/reel/DhleoBiM8y4",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-f5ab8ae3f721.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "instagram:Dhi4FAouZak",
+        "titleZh": "《OVERLOAD》｜电梯超载",
+        "titleEn": "OVERLOAD",
+        "url": "https://www.instagram.com/reel/Dhi4FAouZak/",
+        "noteZh": "Instagram原帖嵌入原生快照（12/31）：336,601播放、37,996赞、158评论。只有两个人的电梯却显示超载，以日常安全提示构成悬疑钩子。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+        "noteEn": "Native Instagram embed snapshot, Dec 31: 336,601 views, 37,996 likes, 158 comments. An elevator with two people exceeds its weight limit; everyday safety signage becomes the suspense hook. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T16:00:00Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Native Instagram public embed",
+          "url": "https://www.instagram.com/reel/Dhi4FAouZak/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "views": 336601,
+          "likes": 37996,
+          "comments": 158
+        },
+        "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/970774310_2191231475094746_9108621498087868438_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MzA1NjQ0ODcyNjg2NTU3MjIxOTEyMzE0NzE3NjE0MTM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=Zcgutk4GMGgQ7kNvwEloYXt&_nc_oc=AdpVsU8OhhAqXj8KKxgzVFt56_i61ml7lrhUjxQEyqzG4-auTczteU5Ze2kp3anwcoCFC6wguINkSywO8hhpJmPc&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=OMeKOlsDJqosLe-kpOiiFw&_nc_ss=7f30f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYKbmyAKrJoJTYqHovISyVZxTnjyuY7eBcMyWNFzJstow&oe=6B3B8E16",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/Dhi4FAouZak/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "cardMeta": {
+          "date": "2026-12-29",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "恐怖动画短片",
+          "typeEn": "Horror anime short",
+          "author": "@kagefumistudio",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 336601
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 37996
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 158
+            }
+          ],
+          "sourceZh": "原平台公开嵌入数据；日期第三方",
+          "sourceEn": "Native public embed metrics; day from third party",
+          "duration": 90,
+          "dimensions": "1080×1920"
+        },
+        "dateEvidenceUrl": "https://picmany.com/reel/Dhi4FAouZak",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-469915fd8cb6.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "instagram:DhlRpc5OTq4",
+        "titleZh": "《WHEN IT’S DONE》第6集",
+        "titleEn": "WHEN IT’S DONE — EP 06",
+        "url": "https://www.instagram.com/reel/DhlRpc5OTq4/",
+        "noteZh": "Instagram原帖嵌入原生快照（12/31）：1,561,909播放、225,959赞、404评论。作者标注动作连载第6集，在Higgsfield使用Seedance 2.5制作。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+        "noteEn": "Native Instagram embed snapshot, Dec 31: 1,561,909 views, 225,959 likes, 404 comments. Episode six of the action series, credited to Seedance 2.5 on Higgsfield. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T16:00:00Z",
+        "publishedDate": "2026-12-30",
+        "metricsEvidence": {
+          "source": "Native Instagram public embed",
+          "url": "https://www.instagram.com/reel/DhlRpc5OTq4/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "views": 1561909,
+          "likes": 225959,
+          "comments": 404
+        },
+        "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/989283454_1190685960557371_5093580567812465289_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MzczMTg1NDA4NTc5ODU4NDExOTA2ODU5NTM4OTA3MDU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjYwMy5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=wE4q3UDK6_gQ7kNvwEJgnMq&_nc_oc=AdoIuX3yy6zJXarA1z-kweVw3S1B6IQJj76cXC28XTUUlAIRKPEMMMSgmnMAXJeuD1ZI_h9fF-IecggcP-Cifbay&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=oJl5RGkVJIW5s7FaArbv5A&_nc_ss=7f70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZQsY_bYkOeUTCsJFn-BqK16fGooLDAF_Sc-9-IOSAAnA&oe=6B3BA659",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/DhlRpc5OTq4/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "cardMeta": {
+          "date": "2026-12-30",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "动作剧情动画",
+          "typeEn": "Action drama animation",
+          "author": "@redeagleanimation",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1561909
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 225959
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 404
+            }
+          ],
+          "sourceZh": "原平台公开嵌入数据；日期第三方",
+          "sourceEn": "Native public embed metrics; day from third party",
+          "duration": 176.75,
+          "dimensions": "603×1072"
+        },
+        "dateEvidenceUrl": "https://picmany.com/reel/DhlRpc5OTq4",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-e9baef649bb8.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "instagram:DhkupGUBOom",
+        "titleZh": "《TRUST ME》第1部",
+        "titleEn": "TRUST ME — PART 1",
+        "url": "https://www.instagram.com/reel/DhkupGUBOom/",
+        "noteZh": "Instagram原帖嵌入原生快照（12/31）：1,267,677播放、107,518赞、845评论。作者提问他是否还会救他们；原帖封面标为TRUST ME第1部。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+        "noteEn": "Native Instagram embed snapshot, Dec 31: 1,267,677 views, 107,518 likes, 845 comments. Caption asks whether he would save them again; native cover identifies TRUST ME Part 1. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T16:00:00Z",
+        "publishedDate": "2026-12-30",
+        "metricsEvidence": {
+          "source": "Native Instagram public embed",
+          "url": "https://www.instagram.com/reel/DhkupGUBOom/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "views": 1267677,
+          "likes": 107518,
+          "comments": 845
+        },
+        "coverSource": "https://scontent-sin6-2.cdninstagram.com/v/t51.82787-15/988161579_17877644133694693_48284325223512475_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzU3Nzg5ODIxMTQwNDMyNjE3ODc3NjQ0MTMwNjk0Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTUuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=P0AEpw0aSOAQ7kNvwGB5mI0&_nc_oc=AdoZH4_rpUKew0ufAIMU-9cVVtZIBGbVBbuJr68hMlnBWIqWiI0oPXDHStC0gWwmelbLxzXhwNbrqtE5Pc2pCPBC&_nc_zt=23&_nc_ht=scontent-sin6-2.cdninstagram.com&_nc_gid=7uMwYaLDS6C4Mxv9c8GZAw&_nc_ss=7f70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbcK92sMM-oSYwLPyyxmeRLJSvSharJfwrH-GEFabvRuQ&oe=6B3B75B4",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/DhkupGUBOom/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "cardMeta": {
+          "date": "2026-12-30",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "寓言动物动画",
+          "typeEn": "Animal fable animation",
+          "author": "@rfsnai",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1267677
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 107518
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 845
+            }
+          ],
+          "sourceZh": "原平台公开嵌入数据；日期第三方",
+          "sourceEn": "Native public embed metrics; day from third party",
+          "duration": 35.06,
+          "dimensions": "1215×2160"
+        },
+        "dateEvidenceUrl": "https://picmany.com/reel/DhkupGUBOom",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-4d5456da650b.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "instagram:Dhi_gWYz80j",
+        "titleZh": "《THE DOG & WOLF》第3部",
+        "titleEn": "THE DOG & WOLF — PART 3",
+        "url": "https://www.instagram.com/reel/Dhi_gWYz80j/",
+        "noteZh": "Instagram原帖嵌入原生快照（12/31）：2,365,702播放、410,950赞、1,020评论。作者写道小心你称为猎物的对象；原帖封面标为THE DOG & WOLF第3部。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+        "noteEn": "Native Instagram embed snapshot, Dec 31: 2,365,702 views, 410,950 likes, 1,020 comments. Caption cautions about whom you call prey; the native cover identifies THE DOG & WOLF Part 3. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T16:00:00Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Native Instagram public embed",
+          "url": "https://www.instagram.com/reel/Dhi_gWYz80j/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "views": 2365702,
+          "likes": 410950,
+          "comments": 1020
+        },
+        "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/982423231_17877640851694693_4608972452632620926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MzA4OTExMzgzMzY1NTU4NzE3ODc3NjQwODQ4Njk0Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTUuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=AW2IReLB1fUQ7kNvwGRwesC&_nc_oc=Adp0YzoYyQUttocl2sIiwtPkCMDO3KRLaTpumBW-xlzxTTB3Rok3GLxQNpVbdJPUEMqknXZ2u_3WfsuBTqEkYuEt&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=69SgghIw1eqtTZW4QG1Qhg&_nc_ss=7f70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQb9wqgF3DBxM_rLWJ0OftNw1pcTRCYmk7pD7dxzp5L5Kw&oe=6B3BA514",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/Dhi_gWYz80j/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "cardMeta": {
+          "date": "2026-12-29",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "寓言动物动画",
+          "typeEn": "Animal fable animation",
+          "author": "@rfsnai",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 2365702
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 410950
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 1020
+            }
+          ],
+          "sourceZh": "原平台公开嵌入数据；日期第三方",
+          "sourceEn": "Native public embed metrics; day from third party",
+          "duration": 40.052,
+          "dimensions": "1215×2160"
+        },
+        "dateEvidenceUrl": "https://picmany.com/reel/Dhi_gWYz80j",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-9e37fdf75ed1.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "instagram:DhithyCN1cX",
+        "titleZh": "《Atlantes de vacaciones》｜巨像度假",
+        "titleEn": "Atlantes de vacaciones",
+        "url": "https://www.instagram.com/reel/DhithyCN1cX/",
+        "noteZh": "Instagram原帖嵌入原生快照（12/31）：906,604播放、200,832赞、223评论。墨西哥图拉巨石雕像进入日常城市空间的创意反差，作者标注墨西哥及Higgsfield。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+        "noteEn": "Native Instagram embed snapshot, Dec 31: 906,604 views, 200,832 likes, 223 comments. Surreal juxtaposition of Mexican Atlantes statues and ordinary city life; creator credits Higgsfield. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T16:00:00Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Native Instagram public embed",
+          "url": "https://www.instagram.com/reel/DhithyCN1cX/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "views": 906604,
+          "likes": 200832,
+          "comments": 223
+        },
+        "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/983239393_1509412618065334_8245044362148649914_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2MzAxMDA0NzQwMTYxMzA3OTE1MDk0MTI2MTQ3MzIwMDE%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjQ5NC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=fZV6ggCgab0Q7kNvwEMfm4F&_nc_oc=AdrzuABhOVNYHDkmt8UItyY0hPwkYHmxlEzUvVCQEaObfe5dQUJyodTmyNpmAENGnN9uC_n0S7qh_hy4ibT_Qm9q&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=5W8eNJt8iE1ECT43WOWTNA&_nc_ss=7f70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQbFOAC4JwQ1M4XLj9viTPaUcGsfLQT0xCzu_5RUFpg1FA&oe=6B3BA5A5",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/DhithyCN1cX/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "cardMeta": {
+          "date": "2026-12-29",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "超现实喜剧短片",
+          "typeEn": "Surreal comedy short",
+          "author": "@obscuradore",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 906604
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 200832
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 223
+            }
+          ],
+          "sourceZh": "原平台公开嵌入数据；日期第三方",
+          "sourceEn": "Native public embed metrics; day from third party",
+          "duration": 37.666,
+          "dimensions": "494×876"
+        },
+        "dateEvidenceUrl": "https://picmany.com/reel/DhithyCN1cX",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-dd88ee5cb1c1.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "instagram:DhldpbUBFyg",
+        "titleZh": "《NUKEGARA》第一集第4场",
+        "titleEn": "NUKEGARA — EP 01, Scene 4",
+        "url": "https://www.instagram.com/reel/DhldpbUBFyg/",
+        "noteZh": "Instagram原帖嵌入原生快照（12/31）：63,128播放、11,195赞、204评论。原创动画第一集第四场，作者用手套反转作为悬念。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
+        "noteEn": "Native Instagram embed snapshot, Dec 31: 63,128 views, 11,195 likes, 204 comments. Original anime episode one, scene four; caption introduces a suspenseful reversal involving gloves. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T16:00:00Z",
+        "publishedDate": "2026-12-30",
+        "metricsEvidence": {
+          "source": "Native Instagram public embed",
+          "url": "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "views": 63128,
+          "likes": 11195,
+          "comments": 204
+        },
+        "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/961630811_1449332957016509_2224804145214859769_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2Mzc4NDYyODk0NTk2ODI4ODE0NDkzMzI5NTM2ODMxNzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTUuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=3Wir0wR8it0Q7kNvwHu7Z1g&_nc_oc=AdqisaIyJ__6oKaX9h8afHDmJWWYN0QuExHg1m7lKu6rWt8WJZ1wj1sfUJSr5R0dCqGYfgF9hGgSQEEH6BA9Y-z7&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=-Wj4uFFn5kqXKLsAkoucTg&_nc_ss=7f70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYWbdS4PInOEGyLL2WlK3-ZZ690cJnnyBilr5uhlpWtdA&oe=6B3B97E0",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "cardMeta": {
+          "date": "2026-12-30",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "黑暗幻想动画连载",
+          "typeEn": "Dark fantasy anime serial",
+          "author": "@studio.nukegara",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 63128
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 11195
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 204
+            }
+          ],
+          "sourceZh": "原平台公开嵌入数据；日期第三方",
+          "sourceEn": "Native public embed metrics; day from third party",
+          "duration": 81.848,
+          "dimensions": "1215×2160"
+        },
+        "dateEvidenceUrl": "https://picmany.com/reel/DhldpbUBFyg",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-5da306d631e3.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "x": [
+      {
+        "id": "x:2137923521053618188",
+        "titleZh": "旅馆里的梦魇",
+        "titleEn": "Animated Hotel Nightmare",
+        "url": "https://x.com/YaseenK7212/status/2137923521053618188",
+        "publishedDate": "2026-12-29",
+        "publishedAt": "2026-12-29T22:47:42.774000+08:00",
+        "noteZh": "从旅馆床上熟睡的情侣转入水下噩梦场景；Kling 4.5 Preview 制作。 EvalCases近似快照：1300000浏览、5400点赞、465转发、64回复、2400收藏。X原生指标和完整审片未核。",
+        "noteEn": "A sleeping couple in a hotel transitions into an underwater nightmare; made with Kling 4.5 Preview. Approximate EvalCases snapshot: 1300000 views, 5400 likes, 465 reposts, 64 replies, 2400 bookmarks. Native metrics and full film review pending.",
+        "cardMeta": {
+          "date": "2026-12-29 22:47",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "恐怖动画短片",
+          "typeEn": "Horror animation",
+          "author": "@YaseenK7212",
+          "metrics": [
+            {
+              "labelZh": "浏览",
+              "labelEn": "Views",
+              "value": 1300000
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 5400
+            },
+            {
+              "labelZh": "转发",
+              "labelEn": "Reposts",
+              "value": 465
+            },
+            {
+              "labelZh": "回复",
+              "labelEn": "Replies",
+              "value": 64
+            },
+            {
+              "labelZh": "收藏",
+              "labelEn": "Bookmarks",
+              "value": 2400
+            }
+          ],
+          "sourceZh": "EvalCases第三方快照（近似数；非实时原生）",
+          "sourceEn": "EvalCases rounded third-party snapshot, not live native",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "EvalCases rounded third-party snapshot, not live native",
+          "url": "https://www.evalcases.com/cases/animated-hotel-nightmare-horror-short",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://files.evalcases.com/cases/animated-hotel-nightmare-horror-short/x-poster-faba48cc30bb.jpg",
+        "coverEvidenceUrl": "https://www.evalcases.com/cases/animated-hotel-nightmare-horror-short",
+        "coverCredit": "Same-work source thumbnail, https://www.evalcases.com/cases/animated-hotel-nightmare-horror-short",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T14:47:42.774000Z",
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-20261231-6f83fdd0604b.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "x:2137914853520269700",
+        "titleZh": "幸运女孩误闯险境",
+        "titleEn": "Lucky Girl Escapes Gangsters",
+        "url": "https://x.com/sophiawithai/status/2137914853520269700",
+        "publishedDate": "2026-12-29",
+        "publishedAt": "2026-12-29T22:13:16.273000+08:00",
+        "noteZh": "喜剧以女孩浑然不觉的好运躲过危险为核心；Seedance 2.5 制作。 EvalCases近似快照：1200000浏览、4100点赞、276转发、21回复、1500收藏。X原生指标和完整审片未核。",
+        "noteEn": "Korean action comedy about an oblivious girl saved by extraordinary luck; Seedance 2.5. Approximate EvalCases snapshot: 1200000 views, 4100 likes, 276 reposts, 21 replies, 1500 bookmarks. Native metrics and full film review pending.",
+        "cardMeta": {
+          "date": "2026-12-29 22:13",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "动作喜剧短片",
+          "typeEn": "Action comedy",
+          "author": "@sophiawithai",
+          "metrics": [
+            {
+              "labelZh": "浏览",
+              "labelEn": "Views",
+              "value": 1200000
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 4100
+            },
+            {
+              "labelZh": "转发",
+              "labelEn": "Reposts",
+              "value": 276
+            },
+            {
+              "labelZh": "回复",
+              "labelEn": "Replies",
+              "value": 21
+            },
+            {
+              "labelZh": "收藏",
+              "labelEn": "Bookmarks",
+              "value": 1500
+            }
+          ],
+          "sourceZh": "EvalCases第三方快照（近似数；非实时原生）",
+          "sourceEn": "EvalCases rounded third-party snapshot, not live native",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "EvalCases rounded third-party snapshot, not live native",
+          "url": "https://www.evalcases.com/cases/lucky-girl-escapes-gangsters-and-hornets",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://files.evalcases.com/cases/lucky-girl-escapes-gangsters-and-hornets/x-poster-093f5763f3ae.jpg",
+        "coverEvidenceUrl": "https://www.evalcases.com/cases/lucky-girl-escapes-gangsters-and-hornets",
+        "coverCredit": "Same-work source thumbnail, https://www.evalcases.com/cases/lucky-girl-escapes-gangsters-and-hornets",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T14:13:16.273000Z",
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-20261231-a3ea82109381.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "x:2137647802457137450",
+        "titleZh": "超四悟空对决黑悟空",
+        "titleEn": "SSJ4 Goku VS Goku Black: Finale",
+        "url": "https://x.com/wcaianime/status/2137647802457137450",
+        "publishedDate": "2026-12-29",
+        "publishedAt": "2026-12-29T04:32:06.338000+08:00",
+        "noteZh": "Kling 4.5 Preview 制作的非官方动画对决，终局为超四悟空与黑悟空之战。 EvalCases近似快照：872100浏览、9400点赞、1100转发、140回复、3600收藏。X原生指标和完整审片未核。",
+        "noteEn": "Unofficial Kling 4.5 Preview fan fight finale between SSJ4 Goku and Goku Black. Approximate EvalCases snapshot: 872100 views, 9400 likes, 1100 reposts, 140 replies, 3600 bookmarks. Native metrics and full film review pending.",
+        "cardMeta": {
+          "date": "2026-12-29 04:32",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "同人动作动画",
+          "typeEn": "Fan action animation",
+          "author": "@wcaianime",
+          "metrics": [
+            {
+              "labelZh": "浏览",
+              "labelEn": "Views",
+              "value": 872100
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 9400
+            },
+            {
+              "labelZh": "转发",
+              "labelEn": "Reposts",
+              "value": 1100
+            },
+            {
+              "labelZh": "回复",
+              "labelEn": "Replies",
+              "value": 140
+            },
+            {
+              "labelZh": "收藏",
+              "labelEn": "Bookmarks",
+              "value": 3600
+            }
+          ],
+          "sourceZh": "EvalCases第三方快照（近似数；非实时原生）",
+          "sourceEn": "EvalCases rounded third-party snapshot, not live native",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "EvalCases rounded third-party snapshot, not live native",
+          "url": "https://www.evalcases.com/cases/ssj4-goku-vs-goku-black-finale",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://files.evalcases.com/cases/ssj4-goku-vs-goku-black-finale/x-poster-f862d6879098.jpg",
+        "coverEvidenceUrl": "https://www.evalcases.com/cases/ssj4-goku-vs-goku-black-finale",
+        "coverCredit": "Same-work source thumbnail, https://www.evalcases.com/cases/ssj4-goku-vs-goku-black-finale",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T20:32:06.338000Z",
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-20261231-ee64bb83a1e7.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "x:2137483964302639190",
+        "titleZh": "超级喷火龙双形态对决",
+        "titleEn": "Mega Charizard Y VS Mega Charizard X",
+        "url": "https://x.com/SarcasticAnnabe/status/2137483964302639190",
+        "publishedDate": "2026-12-28",
+        "publishedAt": "2026-12-28T17:41:04.278000+08:00",
+        "noteZh": "Kling 4.5 Preview 制作的喷火龙两种超级进化形态对决；非官方动画。 EvalCases近似快照：1500000浏览、12500点赞、1100转发、67回复、3100收藏。X原生指标和完整审片未核。",
+        "noteEn": "Unofficial Kling 4.5 Preview fan animation of Mega Charizard X and Y in battle. Approximate EvalCases snapshot: 1500000 views, 12500 likes, 1100 reposts, 67 replies, 3100 bookmarks. Native metrics and full film review pending.",
+        "cardMeta": {
+          "date": "2026-12-28 17:41",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "同人动作动画",
+          "typeEn": "Fan action animation",
+          "author": "@SarcasticAnnabe",
+          "metrics": [
+            {
+              "labelZh": "浏览",
+              "labelEn": "Views",
+              "value": 1500000
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 12500
+            },
+            {
+              "labelZh": "转发",
+              "labelEn": "Reposts",
+              "value": 1100
+            },
+            {
+              "labelZh": "回复",
+              "labelEn": "Replies",
+              "value": 67
+            },
+            {
+              "labelZh": "收藏",
+              "labelEn": "Bookmarks",
+              "value": 3100
+            }
+          ],
+          "sourceZh": "EvalCases第三方快照（近似数；非实时原生）",
+          "sourceEn": "EvalCases rounded third-party snapshot, not live native",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "EvalCases rounded third-party snapshot, not live native",
+          "url": "https://www.evalcases.com/cases/mega-charizard-battle-kling",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://files.evalcases.com/cases/mega-charizard-battle-kling/x-poster-103862d6c736.jpg",
+        "coverEvidenceUrl": "https://www.evalcases.com/cases/mega-charizard-battle-kling",
+        "coverCredit": "Same-work source thumbnail, https://www.evalcases.com/cases/mega-charizard-battle-kling",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T09:41:04.278000Z",
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-20261231-41e03f770f77.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "x:2136980189309485546",
+        "titleZh": "《伊利亚特》90分钟动画",
+        "titleEn": "The Iliad: 90-Minute Anime",
+        "url": "https://x.com/emberclips_ai/status/2136980189309485546",
+        "publishedDate": "2026-12-27",
+        "publishedAt": "2026-12-27T08:19:14.960000+08:00",
+        "noteZh": "近七天补入。作者自述将《伊利亚特》全24卷以 Claude Opus 5.6 与 Higgsfield Anime Studio 制作成90分钟动画；原生数字与全片待核。",
+        "noteEn": "Seven-day backfill. Creator reports adapting all 24 books of The Iliad into a 90-minute animation using Claude Opus 5.6 and Higgsfield Anime Studio; native metrics and film review pending.",
+        "cardMeta": {
+          "date": "2026-12-27 08:19",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "史诗动画长片",
+          "typeEn": "Epic animated feature",
+          "author": "@emberclips_ai",
+          "metrics": [],
+          "sourceZh": "Karasukami报道与作者公开说明（原生指标待核）",
+          "sourceEn": "Karasukami coverage and creator statement; native counters pending",
+          "duration": 5400,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "Karasukami coverage and creator statement; native counters pending",
+          "url": "https://karasukami.com/news/emberclips-claude-opus-56-higgsfield-iliad-15h-anime/",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://karasukami.com/assets/emberclips-claude-opus-56-higgsfield-iliad-15h-anime.jpg",
+        "coverEvidenceUrl": "https://karasukami.com/news/emberclips-claude-opus-56-higgsfield-iliad-15h-anime/",
+        "coverCredit": "Same-work source thumbnail, https://karasukami.com/news/emberclips-claude-opus-56-higgsfield-iliad-15h-anime/",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T00:19:14.960000Z",
+        "windowType": "backfill7d",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-20261231-639bf0e4b890.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "x:2136947595197214846",
+        "titleZh": "鬼灭之刃：日出倒数",
+        "titleEn": "Sunrise Countdown",
+        "url": "https://x.com/Ezjie2/status/2136947595197214846",
+        "publishedDate": "2026-12-27",
+        "publishedAt": "2026-12-27T06:09:43.918000+08:00",
+        "noteZh": "近七天补入。作者自述用 Kling 4.5 等工具制作103分钟的非官方《鬼灭之刃》动画，首发和时长仅据作者公开说明；原生数字及完整审片待核。",
+        "noteEn": "Seven-day backfill. Creator reports a 103-minute unofficial Demon Slayer animation using Kling 4.5 and other tools; runtime from creator account, native counters and film review pending.",
+        "cardMeta": {
+          "date": "2026-12-27 06:09",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "同人动画长片",
+          "typeEn": "Fan animated feature",
+          "author": "@Ezjie2",
+          "metrics": [],
+          "sourceZh": "Karasukami报道与作者公开说明（原生指标待核）",
+          "sourceEn": "Karasukami coverage and creator statement; native counters pending",
+          "duration": 6180,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "Karasukami coverage and creator statement; native counters pending",
+          "url": "https://karasukami.com/news/ezjie2-kling-45-demon-slayer-sunrise-countdown-103min-movie/",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://karasukami.com/assets/ezjie2-kling-45-demon-slayer-sunrise-countdown-103min-movie.jpg",
+        "coverEvidenceUrl": "https://karasukami.com/news/ezjie2-kling-45-demon-slayer-sunrise-countdown-103min-movie/",
+        "coverCredit": "Same-work source thumbnail, https://karasukami.com/news/ezjie2-kling-45-demon-slayer-sunrise-countdown-103min-movie/",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-02T22:09:43.918000Z",
+        "windowType": "backfill7d",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/x-20261231-e4142bfce4b0.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "reddit": [
+      {
+        "id": "reddit:1ywzh7q",
+        "titleZh": "母亲的本能",
+        "titleEn": "A Mother’s Instinct",
+        "url": "https://www.reddit.com/r/aivideos/comments/1ywzh7q/a_mothers_instinct/",
+        "noteZh": "以鸟巢、母鸟与长大的鹰为情感线索，评论围绕亲情与保护。 Reddit帖发布于北京时间2026-12-30 11:16；Redlisten 12月31日00:53快照：1,579净分、82评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+        "noteEn": "An animal story about a nest, mother bird and grown eagle; discussion focuses on care and protection. Reddit posted 2026-12-30 11:16 China time; third-party Redlisten snapshot Dec 31 00:53 CST: 1,579 score, 82 comments. Native live metrics and full review pending. Work premiere pending; Reddit post date is not treated as the premiere.",
+        "cardMeta": {
+          "date": "首发待核｜Reddit 2026-12-30 11:16",
+          "dateBasis": "unknown",
+          "checkedDate": "2026-12-31",
+          "typeZh": "动物叙事动画",
+          "typeEn": "Animal narrative animation",
+          "author": "u/pluggynaruk（发布者／作者待核）",
+          "metrics": [
+            {
+              "labelZh": "净分",
+              "labelEn": "Score",
+              "value": 1579
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 82
+            }
+          ],
+          "sourceZh": "Redlisten第三方周榜快照，非实时原生；Reddit原帖、EmbedEZ同作封面",
+          "sourceEn": "Redlisten third-party weekly snapshot; original Reddit post and same-work EmbedEZ thumbnail",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "Redlisten weekly snapshot, not native live",
+          "url": "https://redlisten.com/r/aivideos?format=json",
+          "observedAt": "2026-12-30T16:53:32.755Z",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://embedez.com/api/v2/redirect/search_6b35668f141c53f83a150fa2?path=content.media.0.thumbnail&pv=2",
+        "coverEvidenceUrl": "https://embedez.com/gallery/6b3566915449747d8d700baa",
+        "coverCredit": "Same-work thumbnail on EmbedEZ; exact Reddit title and poster confirmed",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:29:44.361903Z",
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/reddit-20261231-e6634324d608.jpg",
+        "redditPostDate": "2026-12-30T11:16:13.583000+08:00",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "reddit:1ythpdo",
+        "titleZh": "狮子和羔羊：勇气",
+        "titleEn": "The Lion and the Lamb",
+        "url": "https://www.reddit.com/r/aivideos/comments/1ythpdo/appear_to_be_more_than_you_actually_are/",
+        "noteZh": "雪地中的狮子保护羔羊，角色关系以勇气与善意展开。Reddit正文标作者 @ismail.aoutoul；其X账号12月25日发布同作，Seedance 2.6 / Higgsfield。 Reddit帖发布于北京时间2026-12-26 03:19；Redlisten 12月31日00:53快照：4,268净分、508评论；原生实时热度和完整审片待核。 作者X同帖时间为北京时间12月25日18:44，据公开第三方索引，IG更早首发的可能性待核。",
+        "noteEn": "A lion protects a lamb in a snowy setting. Reddit credits @ismail.aoutoul; the same work was shared on the creator’s X account Dec 25, made with Seedance 2.6 / Higgsfield. Reddit posted 2026-12-26 03:19 China time; third-party Redlisten snapshot Dec 31 00:53 CST: 4,268 score, 508 comments. Native live metrics and full review pending. The creator’s X post is dated Dec 25 18:44 CST according to the public third-party index; earlier IG premiere unverified.",
+        "cardMeta": {
+          "date": "2026-12-25 18:44（作者X）",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "情感叙事动画",
+          "typeEn": "Emotional narrative animation",
+          "author": "Ismail Aoutoul (@ismail.aoutoul); Reddit u/GreenMountain3826",
+          "metrics": [
+            {
+              "labelZh": "净分",
+              "labelEn": "Score",
+              "value": 4268
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 508
+            }
+          ],
+          "sourceZh": "Redlisten第三方周榜快照，非实时原生；Reddit原帖、EmbedEZ同作封面",
+          "sourceEn": "Redlisten third-party weekly snapshot; original Reddit post and same-work EmbedEZ thumbnail",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "Redlisten weekly snapshot, not native live",
+          "url": "https://redlisten.com/r/aivideos?format=json",
+          "observedAt": "2026-12-30T16:53:32.755Z",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://embedez.com/api/v2/redirect/search_6b2ff0b341c6cb6b4c20cd6c?path=content.media.0.thumbnail&pv=2",
+        "coverEvidenceUrl": "https://embedez.com/gallery/6b2ff0b45449747d8d6c73e1",
+        "coverCredit": "Same-work thumbnail on EmbedEZ; exact Reddit title and poster confirmed",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T10:44:00Z",
+        "windowType": "backfill7d",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/reddit-20261231-650f3fed4042.jpg",
+        "redditPostDate": "2026-12-26T03:19:42.277000+08:00",
+        "publishedDate": "2026-12-25",
+        "publishedAt": "2026-12-25T18:44:00+08:00",
+        "originalEvidenceUrl": "https://www.teapawt.org/Ismailao4/status/2136412753485029417",
+        "originalCreatorUrl": "https://x.com/Ismailao4/status/2136412753485029417",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "reddit:1ytdber",
+        "titleZh": "埼玉对决变相怪杰",
+        "titleEn": "Saitama VS The Mask",
+        "url": "https://www.reddit.com/r/aivideos/comments/1ytdber/saitama_vs_the_mask/",
+        "noteZh": "以日式动漫角色与美式卡通角色碰撞的非官方同人短片，突出卡通物理和荒诞动作。 Reddit帖发布于北京时间2026-12-25 23:44；Redlisten 12月31日00:53快照：3,682净分、103评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+        "noteEn": "Unofficial crossover short colliding anime with American cartoon physics and absurd action. Reddit posted 2026-12-25 23:44 China time; third-party Redlisten snapshot Dec 31 00:53 CST: 3,682 score, 103 comments. Native live metrics and full review pending. Work premiere pending; Reddit post date is not treated as the premiere.",
+        "cardMeta": {
+          "date": "首发待核｜Reddit 2026-12-25 23:44",
+          "dateBasis": "unknown",
+          "checkedDate": "2026-12-31",
+          "typeZh": "同人动作喜剧",
+          "typeEn": "Fan action comedy",
+          "author": "u/itc0nsumesmYMind（发布者／作者待核）",
+          "metrics": [
+            {
+              "labelZh": "净分",
+              "labelEn": "Score",
+              "value": 3682
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 103
+            }
+          ],
+          "sourceZh": "Redlisten第三方周榜快照，非实时原生；Reddit原帖、EmbedEZ同作封面",
+          "sourceEn": "Redlisten third-party weekly snapshot; original Reddit post and same-work EmbedEZ thumbnail",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "Redlisten weekly snapshot, not native live",
+          "url": "https://redlisten.com/r/aivideos?format=json",
+          "observedAt": "2026-12-30T16:53:32.755Z",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://embedez.com/api/v2/redirect/search_6b30d57e7b6388ea9e31124d?path=content.media.0.thumbnail&pv=2",
+        "coverEvidenceUrl": "https://embedez.com/gallery/6b30d5805449747d8d6d094e",
+        "coverCredit": "Same-work thumbnail on EmbedEZ; exact Reddit title and poster confirmed",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T15:44:21.377000Z",
+        "windowType": "backfill7d",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/reddit-20261231-030771d5c3b6.jpg",
+        "redditPostDate": "2026-12-25T23:44:21.377000+08:00",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "reddit:1ytzbp0",
+        "titleZh": "汤姆和杰瑞，老友不再相争",
+        "titleEn": "Tom and Jerry, Not Tom VS Jerry",
+        "url": "https://www.reddit.com/r/aivideos/comments/1ytzbp0/the_cartoon_is_called_tom_and_jerry_not_tom_vs/",
+        "noteZh": "猫鼠不再互斗，改为温情相伴；以童年角色衰老转向怀旧情感。Reddit正文已标原作者，IG首发仍需核。 Reddit帖发布于北京时间2026-12-26 20:23；Redlisten 12月31日00:53快照：2,905净分、147评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+        "noteEn": "Cat and mouse share a tender moment rather than fight, evoking nostalgia for aging childhood characters. Reddit credits creator; IG premiere pending. Reddit posted 2026-12-26 20:23 China time; third-party Redlisten snapshot Dec 31 00:53 CST: 2,905 score, 147 comments. Native live metrics and full review pending. Work premiere pending; Reddit post date is not treated as the premiere.",
+        "cardMeta": {
+          "date": "首发待核｜Reddit 2026-12-26 20:23",
+          "dateBasis": "unknown",
+          "checkedDate": "2026-12-31",
+          "typeZh": "怀旧情感同人短片",
+          "typeEn": "Nostalgic emotional fan short",
+          "author": "@mike.alekss（Reddit标注作者）；u/GreenMountain3826 发布",
+          "metrics": [
+            {
+              "labelZh": "净分",
+              "labelEn": "Score",
+              "value": 2905
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 147
+            }
+          ],
+          "sourceZh": "Redlisten第三方周榜快照，非实时原生；Reddit原帖、EmbedEZ同作封面",
+          "sourceEn": "Redlisten third-party weekly snapshot; original Reddit post and same-work EmbedEZ thumbnail",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "Redlisten weekly snapshot, not native live",
+          "url": "https://redlisten.com/r/aivideos?format=json",
+          "observedAt": "2026-12-30T16:53:32.755Z",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://embedez.com/api/v2/redirect/search_6b30d57f7b6388ea9e311266?path=content.media.0.thumbnail&pv=2",
+        "coverEvidenceUrl": "https://embedez.com/gallery/6b30d5815449747d8d6d0952",
+        "coverCredit": "Same-work thumbnail on EmbedEZ; exact Reddit title and poster confirmed",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-02T12:23:23.898000Z",
+        "windowType": "backfill7d",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/reddit-20261231-b13ed2d5ae1d.jpg",
+        "redditPostDate": "2026-12-26T20:23:23.898000+08:00",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "reddit:1ytruc3",
+        "titleZh": "网络名梗的圣诞团圆",
+        "titleEn": "Way Better Than Any Avengers Crossover",
+        "url": "https://www.reddit.com/r/aivideos/comments/1ytruc3/way_better_than_any_avengers_crossover/",
+        "noteZh": "把历代网络名梗放进圣诞团圆饭、礼物与卡拉OK场景，社区讨论聚焦怀旧和结局。 Reddit帖发布于北京时间2026-12-26 12:25；Redlisten 12月31日00:53快照：4,629净分、176评论；原生实时热度和完整审片待核。 作品真正首发待核，不把本帖时间当首发。",
+        "noteEn": "Internet meme icons come together for holiday dinner, gifts and karaoke; discussion points to nostalgia and the ending. Reddit posted 2026-12-26 12:25 China time; third-party Redlisten snapshot Dec 31 00:53 CST: 4,629 score, 176 comments. Native live metrics and full review pending. Work premiere pending; Reddit post date is not treated as the premiere.",
+        "cardMeta": {
+          "date": "首发待核｜Reddit 2026-12-26 12:25",
+          "dateBasis": "unknown",
+          "checkedDate": "2026-12-31",
+          "typeZh": "圣诞怀旧喜剧",
+          "typeEn": "Christmas nostalgia comedy",
+          "author": "u/Unhappy_Rutabaga_530（发布者／作者待核）",
+          "metrics": [
+            {
+              "labelZh": "净分",
+              "labelEn": "Score",
+              "value": 4629
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 176
+            }
+          ],
+          "sourceZh": "Redlisten第三方周榜快照，非实时原生；Reddit原帖、EmbedEZ同作封面",
+          "sourceEn": "Redlisten third-party weekly snapshot; original Reddit post and same-work EmbedEZ thumbnail",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": {
+          "source": "Redlisten weekly snapshot, not native live",
+          "url": "https://redlisten.com/r/aivideos?format=json",
+          "observedAt": "2026-12-30T16:53:32.755Z",
+          "observedDate": "2026-12-31"
+        },
+        "coverSource": "https://embedez.com/api/v2/redirect/search_6b30d57e7b6388ea9e31123f?path=content.media.0.thumbnail&pv=2",
+        "coverEvidenceUrl": "https://embedez.com/gallery/6b30d5805449747d8d6d094c",
+        "coverCredit": "Same-work thumbnail on EmbedEZ; exact Reddit title and poster confirmed",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-02T04:25:28.901000Z",
+        "windowType": "backfill7d",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/reddit-20261231-89640c427d90.jpg",
+        "redditPostDate": "2026-12-26T12:25:28.901000+08:00",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "youtube": [
+      {
+        "id": "VWuggKd2i3c",
+        "titleZh": "《我们已准备好》",
+        "titleEn": "WE ARE READY | Alien Invasion 2040",
+        "url": "https://www.youtube.com/watch?v=VWuggKd2i3c",
+        "noteZh": "72小时内；12月31日原页播放 48,855；播放器实际视频流 3840×2160，9:48。作者故事简介设定为外星舰队五十年后重返地球，科学家质疑人类准备的方向。观看量接近但尚未达到5万爆款线，质量待审。",
+        "noteEn": "Within 72 hours; Dec 31 native watch-page views 48,855; actual stream 3840×2160, 9:48. Creator synopsis: an extraterrestrial fleet returns fifty years later; a scientist questions what humanity prepared for. Near but below the 50k threshold; film review pending.",
+        "publishedAt": "2026-12-29T07:00:38+08:00",
+        "publishedDate": "2026-12-29",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T23:00:38Z",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=VWuggKd2i3c",
+          "observedDate": "2026-12-31",
+          "observedAt": "2026-12-31T02:29:59Z",
+          "views": 48855
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "videoDimensions": {
+          "width": 3840,
+          "height": 2160
+        },
+        "coverSource": "https://i.ytimg.com/vi/VWuggKd2i3c/maxresdefault.jpg",
+        "sourceEvidence": "https://www.youtube.com/watch?v=VWuggKd2i3c",
+        "cardMeta": {
+          "date": "2026-12-29 07:00",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "科幻／首次接触",
+          "typeEn": "Science fiction / First contact",
+          "author": "Next Millennia",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 48855
+            }
+          ],
+          "sourceZh": "原平台公开播放数据",
+          "sourceEn": "Original public platform views",
+          "duration": "9:48",
+          "dimensions": "3840×2160"
+        },
+        "coverCredit": "原作者同一视频封面",
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-20261231-7f048cc2948b.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "Yp0WOdt-flc",
+        "titleZh": "《再过一次圣诞》",
+        "titleEn": "One More for Christmas",
+        "url": "https://www.youtube.com/watch?v=Yp0WOdt-flc",
+        "noteZh": "近七天补入；12月31日原页播放 56,251；播放器实际视频流 3840×2158，14:41。作者明确为英语对白及 AI 生成影像，夫妻因假期安排争执，孩子加入家庭团聚。考察家庭叙事与细微人物反应，实际镜头质量待核。",
+        "noteEn": "Seven-day backfill; Dec 31 native watch-page views 56,251; actual stream 3840×2158, 14:41. Creator identifies English dialogue and AI-generated visuals; a couple disputes holiday plans as a child joins their family Christmas. Film quality pending.",
+        "publishedAt": "2026-12-27T13:16:10+08:00",
+        "publishedDate": "2026-12-27",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T05:16:10Z",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=Yp0WOdt-flc",
+          "observedDate": "2026-12-31",
+          "observedAt": "2026-12-31T02:29:59Z",
+          "views": 56251
+        },
+        "dimensions": [
+          3840,
+          2158
+        ],
+        "videoDimensions": {
+          "width": 3840,
+          "height": 2158
+        },
+        "coverSource": "https://i.ytimg.com/vi/Yp0WOdt-flc/maxresdefault.jpg",
+        "sourceEvidence": "https://www.youtube.com/watch?v=Yp0WOdt-flc",
+        "cardMeta": {
+          "date": "2026-12-27 13:16",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "家庭／浪漫剧情",
+          "typeEn": "Family / Romance",
+          "author": "Evan Mercer&Nico Bennett",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 56251
+            }
+          ],
+          "sourceZh": "原平台公开播放数据",
+          "sourceEn": "Original public platform views",
+          "duration": "14:41",
+          "dimensions": "3840×2158"
+        },
+        "coverCredit": "原作者同一视频封面",
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-20261231-ffb2b2da317a.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "2pra6WORgHI",
+        "titleZh": "《他们为和平而来，人类背叛了他们》",
+        "titleEn": "They Came in Peace — Humanity Betrayed Them",
+        "url": "https://www.youtube.com/watch?v=2pra6WORgHI",
+        "noteZh": "近七天补入；12月31日原页播放 120,899；播放器实际视频流 1920×1080，15:33。作者明确说明 AI 制作，来访文明愿共享知识，一场外交危机却引发艰难的道德选择。具体视觉完成度待核。",
+        "noteEn": "Seven-day backfill; Dec 31 native watch-page views 120,899; actual stream 1920×1080, 15:33. Creator identifies AI-powered filmmaking: peaceful visitors offer knowledge, leading to a diplomatic crisis and moral choices. Actual visual quality pending.",
+        "publishedAt": "2026-12-26T22:44:35+08:00",
+        "publishedDate": "2026-12-26",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-02T14:44:35Z",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=2pra6WORgHI",
+          "observedDate": "2026-12-31",
+          "observedAt": "2026-12-31T02:29:59Z",
+          "views": 120899
+        },
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "videoDimensions": {
+          "width": 1920,
+          "height": 1080
+        },
+        "coverSource": "https://i.ytimg.com/vi/2pra6WORgHI/maxresdefault.jpg",
+        "sourceEvidence": "https://www.youtube.com/watch?v=2pra6WORgHI",
+        "cardMeta": {
+          "date": "2026-12-26 22:44",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "科幻／外交惊悚",
+          "typeEn": "Sci-fi / Diplomatic thriller",
+          "author": "IMPERIUM CROWN PICTURES",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 120899
+            }
+          ],
+          "sourceZh": "原平台公开播放数据",
+          "sourceEn": "Original public platform views",
+          "duration": "15:33",
+          "dimensions": "1920×1080"
+        },
+        "coverCredit": "原作者同一视频封面",
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-20261231-7c25d48179db.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "ZkehcuPsmIc",
+        "titleZh": "《圣诞来信》",
+        "titleEn": "Santa Mail",
+        "url": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+        "noteZh": "近七天补入；12月31日原页播放 1,012,663；播放器实际视频流 3840×2160，13:48。Dreamina 官方成片：67岁愿望翻译员为了孩子寄来的愿望跨越严寒。官方说明使用 Seedance 2.6、HappyWan 等模型；未独立审片。",
+        "noteEn": "Seven-day backfill; Dec 31 native watch-page views 1,012,663; actual stream 3840×2160, 13:48. Official Dreamina film follows a 67-year-old wish interpreter on a wintry journey for a child’s wish. Creator credits Seedance 2.6 and HappyWan; independent film review pending.",
+        "publishedAt": "2026-12-26T03:52:52+08:00",
+        "publishedDate": "2026-12-26",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T19:52:52Z",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+          "observedDate": "2026-12-31",
+          "observedAt": "2026-12-31T02:29:59Z",
+          "views": 1012663
+        },
+        "dimensions": [
+          3840,
+          2160
+        ],
+        "videoDimensions": {
+          "width": 3840,
+          "height": 2160
+        },
+        "coverSource": "https://i.ytimg.com/vi/ZkehcuPsmIc/maxresdefault.jpg",
+        "sourceEvidence": "https://www.youtube.com/watch?v=ZkehcuPsmIc",
+        "cardMeta": {
+          "date": "2026-12-26 03:52",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "奇幻／节日剧情",
+          "typeEn": "Fantasy / Holiday drama",
+          "author": "Dreamina",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1012663
+            }
+          ],
+          "sourceZh": "原平台公开播放数据",
+          "sourceEn": "Original public platform views",
+          "duration": "13:48",
+          "dimensions": "3840×2160"
+        },
+        "coverCredit": "原作者同一视频封面",
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-20261231-e43ad396254e.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "E7GS_2oCSMg",
+        "titleZh": "《未知》",
+        "titleEn": "THE UNKNOWN",
+        "url": "https://www.youtube.com/watch?v=E7GS_2oCSMg",
+        "noteZh": "近七天补入；12月31日原页播放 91,423；播放器实际视频流 1920×1080，5:25。作者说明是 AI 辅助制作的原创悬疑短片，Elena 进入偏远森林遭遇未知秘密，现实与谜团逐渐交错。完整度与实际镜头待核。",
+        "noteEn": "Seven-day backfill; Dec 31 native watch-page views 91,423; actual stream 1920×1080, 5:25. Creator identifies an original AI-assisted mystery short: Elena encounters a hidden secret in an isolated forest and the boundary of reality blurs. Film review pending.",
+        "publishedAt": "2026-12-25T08:36:27+08:00",
+        "publishedDate": "2026-12-25",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T00:36:27Z",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=E7GS_2oCSMg",
+          "observedDate": "2026-12-31",
+          "observedAt": "2026-12-31T02:29:59Z",
+          "views": 91423
+        },
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "videoDimensions": {
+          "width": 1920,
+          "height": 1080
+        },
+        "coverSource": "https://i.ytimg.com/vi/E7GS_2oCSMg/maxresdefault.jpg",
+        "sourceEvidence": "https://www.youtube.com/watch?v=E7GS_2oCSMg",
+        "cardMeta": {
+          "date": "2026-12-25 08:36",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "悬疑／惊悚",
+          "typeEn": "Mystery / Thriller",
+          "author": "Unknown Frame Films",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 91423
+            }
+          ],
+          "sourceZh": "原平台公开播放数据",
+          "sourceEn": "Original public platform views",
+          "duration": "5:25",
+          "dimensions": "1920×1080"
+        },
+        "coverCredit": "原作者同一视频封面",
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-20261231-f0bf8aafde97.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "YrRIRIDl3Og",
+        "titleZh": "《乔布斯·宇智波归来》",
+        "titleEn": "Steve Jobs Uchiha Returns to Destroy AI",
+        "url": "https://www.youtube.com/watch?v=YrRIRIDl3Og",
+        "noteZh": "近七天补入；12月31日原页播放 891,803；播放器实际视频流 1920×1080，2:30。作者明确声明为非官方 AI 同人讽刺作品，将科技巨头的竞争和 AI 工作危机用动漫式奇幻情节表现。不是人物真实言行；实际审片待核。",
+        "noteEn": "Seven-day backfill; Dec 31 native watch-page views 891,803; actual stream 1920×1080, 2:30. Creator explicitly labels this an unofficial AI-generated fan parody of tech-industry competition and anxiety over automation. Fiction, not real comments by the people depicted; visual review pending.",
+        "publishedAt": "2026-12-25T04:02:53+08:00",
+        "publishedDate": "2026-12-25",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2026-12-31T20:02:53Z",
+        "metricsEvidence": {
+          "source": "YouTube public player",
+          "url": "https://www.youtube.com/watch?v=YrRIRIDl3Og",
+          "observedDate": "2026-12-31",
+          "observedAt": "2026-12-31T02:29:59Z",
+          "views": 891803
+        },
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "videoDimensions": {
+          "width": 1920,
+          "height": 1080
+        },
+        "coverSource": "https://i.ytimg.com/vi/YrRIRIDl3Og/maxresdefault.jpg",
+        "sourceEvidence": "https://www.youtube.com/watch?v=YrRIRIDl3Og",
+        "cardMeta": {
+          "date": "2026-12-25 04:02",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "科技讽刺／同人",
+          "typeEn": "Tech satire / Fan parody",
+          "author": "2Techies",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 891803
+            }
+          ],
+          "sourceZh": "原平台公开播放数据",
+          "sourceEn": "Original public platform views",
+          "duration": "2:30",
+          "dimensions": "1920×1080"
+        },
+        "coverCredit": "原作者同一视频封面",
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/youtube-20261231-a2bf6299243e.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "douyin": [
+      {
+        "id": "7723618527692770596",
+        "titleZh": "《年·话得反着听》第2集",
+        "titleEn": "Nian: What They Say Means the Opposite, Episode 2",
+        "url": "https://www.douyin.com/video/7723618527692770596",
+        "noteZh": "近七天补入。12月31日第三方深海雷达记录25万赞；英文版显示发布日期2026-12-26（第三方、日粒度，原站日期仍待核）。年兽回家救母，却被小女孩错认作抓娘的贼。 同作品封面已核，原生播放/点赞及独立审片待核。",
+        "noteEn": "Seven-day backfill. DeepSea Radar third-party snapshot, Dec 31: 250,000 likes; its English edition lists 2026-12-26 (day precision, native publication date unverified). A girl mistakes the Nian beast for a kidnapper when it rushes home to save its mother. Matching cover located; native views/likes and independent film review remain pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T16:00:00Z",
+        "publishedAt": "2026-12-26",
+        "datePrecision": "day",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-31/0e6a375b437a573b.jpg",
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-31/",
+        "metricsEvidence": {
+          "source": "Deep-Sea Radar third-party snapshot",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "observedDate": "2026-12-31",
+          "likes": 250000
+        },
+        "cardMeta": {
+          "date": "2026-12-26（第三方）",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "国风动画 / 奇幻喜剧",
+          "typeEn": "Chinese fantasy comedy animation",
+          "author": "百梦",
+          "metrics": [
+            {
+              "labelZh": "第三方快照赞",
+              "labelEn": "Third-party snapshot likes",
+              "value": 250000
+            }
+          ],
+          "sourceZh": "深海雷达 · 12-31第三方快照（日期及互动非原生）",
+          "sourceEn": "DeepSea Radar Dec 31 third-party dates and likes",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin-20261231-90fb0d184e4f.jpg",
+        "coverCredit": "同作品原始封面（第三方雷达公开快照）",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7723464497939221787",
+        "titleZh": "《地府实习生》第三话",
+        "titleEn": "Underworld Intern, Episode 3",
+        "url": "https://www.douyin.com/video/7723464497939221787",
+        "noteZh": "近七天补入。12月31日第三方深海雷达记录32.3万赞；英文版显示发布日期2026-12-26（第三方、日粒度，原站日期仍待核）。地府接连有鬼消失，实习生循线追查人间招魂事件。 同作品封面已核，原生播放/点赞及独立审片待核。 两个独立分集原帖沿用同一官方系列式样的第三方封面；此处不代表已核独立分集画面。",
+        "noteEn": "Seven-day backfill. DeepSea Radar third-party snapshot, Dec 31: 323,000 likes; its English edition lists 2026-12-26 (day precision, native publication date unverified). Ghosts vanish from the underworld; the intern investigates a summoning in the human world. Matching cover located; native views/likes and independent film review remain pending. Both distinct episode posts use the same series artwork in the third-party thumbnails; this is not independent episode footage verification.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T16:00:00Z",
+        "publishedAt": "2026-12-26",
+        "datePrecision": "day",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-31/058430020a77c881.jpg",
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-31/",
+        "metricsEvidence": {
+          "source": "Deep-Sea Radar third-party snapshot",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "observedDate": "2026-12-31",
+          "likes": 323000
+        },
+        "cardMeta": {
+          "date": "2026-12-26（第三方）",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "国漫 / 民俗奇幻悬疑",
+          "typeEn": "Chinese animation / folklore mystery",
+          "author": "大西",
+          "metrics": [
+            {
+              "labelZh": "第三方快照赞",
+              "labelEn": "Third-party snapshot likes",
+              "value": 323000
+            }
+          ],
+          "sourceZh": "深海雷达 · 12-31第三方快照（日期及互动非原生）",
+          "sourceEn": "DeepSea Radar Dec 31 third-party dates and likes",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin-20261231-80eac3edde51.jpg",
+        "coverCredit": "深海雷达对应分集原帖公开封面，两个分集共用系列图",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7722985626911460644",
+        "titleZh": "《地府实习生》第二话·来生",
+        "titleEn": "Underworld Intern, Episode 2: The Next Life",
+        "url": "https://www.douyin.com/video/7722985626911460644",
+        "noteZh": "近七天补入。12月31日第三方深海雷达记录63.4万赞；英文版显示发布日期2026-12-25（第三方、日粒度，原站日期仍待核）。以轮回与来生的设定追问如何看待当下。 同作品封面已核，原生播放/点赞及独立审片待核。 两个独立分集原帖沿用同一官方系列式样的第三方封面；此处不代表已核独立分集画面。",
+        "noteEn": "Seven-day backfill. DeepSea Radar third-party snapshot, Dec 31: 634,000 likes; its English edition lists 2026-12-25 (day precision, native publication date unverified). Uses reincarnation to ask how one should approach the present life. Matching cover located; native views/likes and independent film review remain pending. Both distinct episode posts use the same series artwork in the third-party thumbnails; this is not independent episode footage verification.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2026-12-31T16:00:00Z",
+        "publishedAt": "2026-12-25",
+        "datePrecision": "day",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-31/c3dd49f74bdc4f40.jpg",
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-31/",
+        "metricsEvidence": {
+          "source": "Deep-Sea Radar third-party snapshot",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-31/",
+          "observedDate": "2026-12-31",
+          "likes": 634000
+        },
+        "cardMeta": {
+          "date": "2026-12-25（第三方）",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "国漫 / 民俗奇幻",
+          "typeEn": "Chinese animation / folklore fantasy",
+          "author": "大西",
+          "metrics": [
+            {
+              "labelZh": "第三方快照赞",
+              "labelEn": "Third-party snapshot likes",
+              "value": 634000
+            }
+          ],
+          "sourceZh": "深海雷达 · 12-31第三方快照（日期及互动非原生）",
+          "sourceEn": "DeepSea Radar Dec 31 third-party dates and likes",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin-20261231-d09b2f877cc5.jpg",
+        "coverCredit": "深海雷达对应分集原帖公开封面，两个分集共用系列图",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7723493944633429298",
+        "titleZh": "《诡海之太奶》1–2畅享版",
+        "titleEn": "Great-Grandma of the Haunted Sea, Episodes 1–2",
+        "url": "https://www.douyin.com/video/7723493944633429298",
+        "noteZh": "近七天补入。12月28日第三方深海雷达记录8.56万赞；英文版显示发布日期2026-12-26（第三方、日粒度，原站日期仍待核）。作者标明为原创民间怪谈悬疑动画，第1、2集连播。 同作品封面已核，原生播放/点赞及独立审片待核。",
+        "noteEn": "Seven-day backfill. DeepSea Radar third-party snapshot, Dec 28: 85,600 likes; its English edition lists 2026-12-26 (day precision, native publication date unverified). Creator labels it original folklore mystery animation, two episodes back to back. Matching cover located; native views/likes and independent film review remain pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T16:00:00Z",
+        "publishedAt": "2026-12-26",
+        "datePrecision": "day",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-28/9a7b983186b3e2d0.jpg",
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-28/",
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+        "metricsEvidence": {
+          "source": "Deep-Sea Radar third-party snapshot",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-28/",
+          "observedDate": "2026-12-28",
+          "likes": 85600
+        },
+        "cardMeta": {
+          "date": "2026-12-26（第三方）",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "原创AI动画 / 民间怪谈 / 悬疑",
+          "typeEn": "Original AI animation / folklore mystery",
+          "author": "文潇酱",
+          "metrics": [
+            {
+              "labelZh": "第三方快照赞",
+              "labelEn": "Third-party snapshot likes",
+              "value": 85600
+            }
+          ],
+          "sourceZh": "深海雷达 · 12-28第三方快照（日期及互动非原生）",
+          "sourceEn": "DeepSea Radar Dec 28 third-party dates and likes",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin-20261231-b9950966dd09.jpg",
+        "coverCredit": "同作品原始封面（第三方雷达公开快照）",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7723047637951335716",
+        "titleZh": "《不知通灵》EP01–03",
+        "titleEn": "Buzhi Tongling, Episodes 1–3",
+        "url": "https://www.douyin.com/video/7723047637951335716",
+        "noteZh": "近七天补入。12月27日第三方深海雷达记录8.93万赞；英文版显示发布日期2026-12-25（第三方、日粒度，原站日期仍待核）。新婚之日发生变故，主人公被卷入御鬼师与复仇的故事。 同作品封面已核，原生播放/点赞及独立审片待核。",
+        "noteEn": "Seven-day backfill. DeepSea Radar third-party snapshot, Dec 27: 89,300 likes; its English edition lists 2026-12-25 (day precision, native publication date unverified). A wedding tragedy draws the protagonist into a supernatural revenge story. Matching cover located; native views/likes and independent film review remain pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2026-12-31T16:00:00Z",
+        "publishedAt": "2026-12-25",
+        "datePrecision": "day",
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-27/62fa0627490d6603.jpg",
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-27/",
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-27/",
+        "metricsEvidence": {
+          "source": "Deep-Sea Radar third-party snapshot",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-27/",
+          "observedDate": "2026-12-27",
+          "likes": 89300
+        },
+        "cardMeta": {
+          "date": "2026-12-25（第三方）",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "原创AI漫剧 / 奇幻复仇",
+          "typeEn": "Original AI serial / revenge fantasy",
+          "author": "不知君动漫",
+          "metrics": [
+            {
+              "labelZh": "第三方快照赞",
+              "labelEn": "Third-party snapshot likes",
+              "value": 89300
+            }
+          ],
+          "sourceZh": "深海雷达 · 12-27第三方快照（日期及互动非原生）",
+          "sourceEn": "DeepSea Radar Dec 27 third-party dates and likes",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "backfill7",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin-20261231-576f5376d978.jpg",
+        "coverCredit": "同作品原始封面（第三方雷达公开快照）",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "douyin_series": [
+      {
+        "id": "7723121278277651481",
+        "titleZh": "《欧洲流浪，终成球王第四季》",
+        "titleEn": "European Journey to Football Glory, Season 4",
+        "url": "https://hongguoduanju.com/detail?series_id=7723121278277651481",
+        "noteZh": "红果2026-12-31 AI剧新剧榜第7名，热度5349万、点赞16.4万、收藏8.9万，均为红果指标而非抖音播放。剧页注明2026-12-30上线（日粒度），116集。杨梅罗征战欧洲赛场，追求世界杯梦想，并面对转会选择。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+        "noteEn": "Official Hongguo New AI Drama chart, Dec 31: rank #7; popularity 53,490,000, likes 164,000, saves 89,000, all Hongguo metrics, not Douyin views. Official series page: 2026-12-30, 116 episodes. Yang Meiluo competes across Europe and pursues World Cup ambitions while weighing a transfer. Official poster and synopsis verified; production studio, Douyin release and metrics, and independent film review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T16:00:00Z",
+        "publishedAt": "2026-12-30",
+        "coverSource": "https://p3-novel.byteimg.com/novel-pic/ca02e0068c15772e6cdce0896c2ccced~tplv-shrink:640:0.image",
+        "evidenceUrl": "https://hongguoduanju.com/rank/new-ai-drama",
+        "metricsEvidence": {
+          "source": "Hongguo official New AI Drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedDate": "2026-12-31",
+          "popularity": 53490000,
+          "likes": 164000,
+          "saves": 89000,
+          "rank": 7
+        },
+        "cardMeta": {
+          "date": "2026-12-30",
+          "dateBasis": "hongguo",
+          "checkedDate": "2026-12-31",
+          "typeZh": "AI短剧 / 体育 / 成长",
+          "typeEn": "AI drama / sports / growth",
+          "author": "制作方未披露",
+          "metrics": [
+            {
+              "labelZh": "红果热度",
+              "labelEn": "Hongguo popularity score",
+              "value": 53490000
+            },
+            {
+              "labelZh": "红果点赞",
+              "labelEn": "Hongguo likes",
+              "value": 164000
+            },
+            {
+              "labelZh": "红果收藏",
+              "labelEn": "Hongguo saves",
+              "value": 89000
+            }
+          ],
+          "sourceZh": "红果官方榜单 · 非抖音指标",
+          "sourceEn": "Official Hongguo chart; not Douyin metrics",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-20261231-9f232cada95c.jpg",
+        "coverCredit": "红果官方同剧海报",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7724270404189047832",
+        "titleZh": "《史前传承，透视医王第五季》",
+        "titleEn": "Prehistoric Legacy: Visionary Healer, Season 5",
+        "url": "https://hongguoduanju.com/detail?series_id=7724270404189047832",
+        "noteZh": "红果2026-12-31 AI剧新剧榜第9名，热度5288万、点赞10.4万、收藏5.9万，均为红果指标而非抖音播放。剧页注明2026-12-30上线（日粒度），178集。吴北以医术和特殊能力追查家族秘密，并接受西域王陵任务。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+        "noteEn": "Official Hongguo New AI Drama chart, Dec 31: rank #9; popularity 52,880,000, likes 104,000, saves 59,000, all Hongguo metrics, not Douyin views. Official series page: 2026-12-30, 178 episodes. Wu Bei investigates family secrets using medicine and supernatural abilities, and accepts a tomb expedition. Official poster and synopsis verified; production studio, Douyin release and metrics, and independent film review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T16:00:00Z",
+        "publishedAt": "2026-12-30",
+        "coverSource": "https://p6-novel.byteimg.com/novel-pic/494b2b60492ed06934353cbd1ed01915~tplv-shrink:640:0.image",
+        "evidenceUrl": "https://hongguoduanju.com/rank/new-ai-drama",
+        "metricsEvidence": {
+          "source": "Hongguo official New AI Drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedDate": "2026-12-31",
+          "popularity": 52880000,
+          "likes": 104000,
+          "saves": 59000,
+          "rank": 9
+        },
+        "cardMeta": {
+          "date": "2026-12-30",
+          "dateBasis": "hongguo",
+          "checkedDate": "2026-12-31",
+          "typeZh": "AI短剧 / 都市奇幻 / 冒险",
+          "typeEn": "AI drama / urban fantasy / adventure",
+          "author": "制作方未披露",
+          "metrics": [
+            {
+              "labelZh": "红果热度",
+              "labelEn": "Hongguo popularity score",
+              "value": 52880000
+            },
+            {
+              "labelZh": "红果点赞",
+              "labelEn": "Hongguo likes",
+              "value": 104000
+            },
+            {
+              "labelZh": "红果收藏",
+              "labelEn": "Hongguo saves",
+              "value": 59000
+            }
+          ],
+          "sourceZh": "红果官方榜单 · 非抖音指标",
+          "sourceEn": "Official Hongguo chart; not Douyin metrics",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-20261231-edbb9fbd06e1.jpg",
+        "coverCredit": "红果官方同剧海报",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7723122790630444094",
+        "titleZh": "《诗剑醉长安2》",
+        "titleEn": "Poetry and Sword in Chang’an, Season 2",
+        "url": "https://hongguoduanju.com/detail?series_id=7723122790630444094",
+        "noteZh": "红果2026-12-31 AI剧新剧榜第11名，热度25270万、点赞12.8万、收藏7.4万，均为红果指标而非抖音播放。剧页注明2026-12-29上线（日粒度），80集。陈长安以才学通过考试，继而参与朝堂博弈与边关事件。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+        "noteEn": "Official Hongguo New AI Drama chart, Dec 31: rank #11; popularity 252,700,000, likes 128,000, saves 74,000, all Hongguo metrics, not Douyin views. Official series page: 2026-12-29, 80 episodes. Chen Chang’an passes the imperial examinations and enters court politics and frontier conflicts. Official poster and synopsis verified; production studio, Douyin release and metrics, and independent film review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T16:00:00Z",
+        "publishedAt": "2026-12-29",
+        "coverSource": "https://p3-novel.byteimg.com/novel-pic/cac952146fb82d592e15194670fda59d~tplv-shrink:640:0.image",
+        "evidenceUrl": "https://hongguoduanju.com/rank/new-ai-drama",
+        "metricsEvidence": {
+          "source": "Hongguo official New AI Drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedDate": "2026-12-31",
+          "popularity": 252700000,
+          "likes": 128000,
+          "saves": 74000,
+          "rank": 11
+        },
+        "cardMeta": {
+          "date": "2026-12-29",
+          "dateBasis": "hongguo",
+          "checkedDate": "2026-12-31",
+          "typeZh": "AI短剧 / 古装 / 朝堂谋略",
+          "typeEn": "AI drama / period political intrigue",
+          "author": "制作方未披露",
+          "metrics": [
+            {
+              "labelZh": "红果热度",
+              "labelEn": "Hongguo popularity score",
+              "value": 252700000
+            },
+            {
+              "labelZh": "红果点赞",
+              "labelEn": "Hongguo likes",
+              "value": 128000
+            },
+            {
+              "labelZh": "红果收藏",
+              "labelEn": "Hongguo saves",
+              "value": 74000
+            }
+          ],
+          "sourceZh": "红果官方榜单 · 非抖音指标",
+          "sourceEn": "Official Hongguo chart; not Douyin metrics",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-20261231-83c4a012823a.jpg",
+        "coverCredit": "红果官方同剧海报",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7723596043459234878",
+        "titleZh": "《麦苗和她的邻居第二季》",
+        "titleEn": "Maimiao and Her Neighbours, Season 2",
+        "url": "https://hongguoduanju.com/detail?series_id=7723596043459234878",
+        "noteZh": "红果2026-12-31 AI剧新剧榜第15名，热度4871万、点赞9.4万、收藏4.4万，均为红果指标而非抖音播放。剧页注明2026-12-29上线（日粒度），130集。九十年代末川北县城，麦苗面对丈夫遇险与家庭重担，守住小商店。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+        "noteEn": "Official Hongguo New AI Drama chart, Dec 31: rank #15; popularity 48,710,000, likes 94,000, saves 44,000, all Hongguo metrics, not Douyin views. Official series page: 2026-12-29, 130 episodes. In a late-1990s Sichuan town, Maimiao holds on to her shop amid her husband’s accident and family obligations. Official poster and synopsis verified; production studio, Douyin release and metrics, and independent film review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T16:00:00Z",
+        "publishedAt": "2026-12-29",
+        "coverSource": "https://p3-novel.byteimg.com/novel-pic/f9c56945b67a6608f81cd1e8017133bb~tplv-shrink:640:0.image",
+        "evidenceUrl": "https://hongguoduanju.com/rank/new-ai-drama",
+        "metricsEvidence": {
+          "source": "Hongguo official New AI Drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedDate": "2026-12-31",
+          "popularity": 48710000,
+          "likes": 94000,
+          "saves": 44000,
+          "rank": 15
+        },
+        "cardMeta": {
+          "date": "2026-12-29",
+          "dateBasis": "hongguo",
+          "checkedDate": "2026-12-31",
+          "typeZh": "AI短剧 / 年代 / 女性生活",
+          "typeEn": "AI drama / period / women’s lives",
+          "author": "制作方未披露",
+          "metrics": [
+            {
+              "labelZh": "红果热度",
+              "labelEn": "Hongguo popularity score",
+              "value": 48710000
+            },
+            {
+              "labelZh": "红果点赞",
+              "labelEn": "Hongguo likes",
+              "value": 94000
+            },
+            {
+              "labelZh": "红果收藏",
+              "labelEn": "Hongguo saves",
+              "value": 44000
+            }
+          ],
+          "sourceZh": "红果官方榜单 · 非抖音指标",
+          "sourceEn": "Official Hongguo chart; not Douyin metrics",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-20261231-f985c3f71436.jpg",
+        "coverCredit": "红果官方同剧海报",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "7723431858788109336",
+        "titleZh": "《八零宋璃我的姻缘换给闺蜜第三季》",
+        "titleEn": "Song Li’s Swapped Marriage, Season 3",
+        "url": "https://hongguoduanju.com/detail?series_id=7723431858788109336",
+        "noteZh": "红果2026-12-31 AI剧新剧榜第16名，热度4829万、点赞8.5万、收藏4.9万，均为红果指标而非抖音播放。剧页注明2026-12-29上线（日粒度），209集。宋璃与女儿念念因身世、错认及失忆分离，母女能否相认成为悬念。 官方案例海报和说明已核，制作方、抖音首发及原生热度和独立审片待核。",
+        "noteEn": "Official Hongguo New AI Drama chart, Dec 31: rank #16; popularity 48,290,000, likes 85,000, saves 49,000, all Hongguo metrics, not Douyin views. Official series page: 2026-12-29, 209 episodes. Song Li and her daughter Niannian are separated by mistaken identity and memory loss; their reunion becomes the central question. Official poster and synopsis verified; production studio, Douyin release and metrics, and independent film review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T16:00:00Z",
+        "publishedAt": "2026-12-29",
+        "coverSource": "https://p6-novel.byteimg.com/novel-pic/ce763a00dcb0fdc3dc9f74a43fea8ede~tplv-shrink:640:0.image",
+        "evidenceUrl": "https://hongguoduanju.com/rank/new-ai-drama",
+        "metricsEvidence": {
+          "source": "Hongguo official New AI Drama chart",
+          "url": "https://hongguoduanju.com/rank/new-ai-drama",
+          "observedDate": "2026-12-31",
+          "popularity": 48290000,
+          "likes": 85000,
+          "saves": 49000,
+          "rank": 16
+        },
+        "cardMeta": {
+          "date": "2026-12-29",
+          "dateBasis": "hongguo",
+          "checkedDate": "2026-12-31",
+          "typeZh": "AI短剧 / 年代 / 家庭悬念",
+          "typeEn": "AI drama / period family mystery",
+          "author": "制作方未披露",
+          "metrics": [
+            {
+              "labelZh": "红果热度",
+              "labelEn": "Hongguo popularity score",
+              "value": 48290000
+            },
+            {
+              "labelZh": "红果点赞",
+              "labelEn": "Hongguo likes",
+              "value": 85000
+            },
+            {
+              "labelZh": "红果收藏",
+              "labelEn": "Hongguo saves",
+              "value": 49000
+            }
+          ],
+          "sourceZh": "红果官方榜单 · 非抖音指标",
+          "sourceEn": "Official Hongguo chart; not Douyin metrics",
+          "duration": null,
+          "dimensions": null
+        },
+        "windowType": "fresh72",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-20261231-7f7dc61f3231.jpg",
+        "coverCredit": "红果官方同剧海报",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "tiktok": [
+      {
+        "id": "tiktok:7724610876451392807",
+        "titleZh": "《NEXUS》｜程肖宇对决迪亚布罗",
+        "titleEn": "NEXUS — Sung Jinwoo vs Diablo",
+        "url": "https://www.tiktok.com/@outblack_studios/video/7724610876451392807",
+        "noteZh": "第三方 Gary AI 情报站 2026-12-30 日刊单条快照约1,340,000播放（非当天原平台实时）。作者说明为跨作品的AI同人对战，海报标注NEXUS Clash of Worlds。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+        "noteEn": "Gary AI Video Radar per-post snapshot 2026-12-30: approx 1,340,000 plays (not native live). Creator describes an AI fan-animation crossover; the poster reads NEXUS Clash of Worlds. Publication day from Radar; post ID time used only for conservative expiry. Native page WAF prevents statistics and full review; official oEmbed returns the matching player, not proof of viewing.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T06:35:22Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Third-party per-post snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+          "observedDate": "2026-12-30",
+          "views": 1340000
+        },
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-30/66535db26af8f445.jpg",
+        "coverEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+        "coverCredit": "Same-post cover linked adjacent to matching original TikTok post on Gary AI Video Radar; JPEG downloaded HTTP 200 and visually checked",
+        "cardMeta": {
+          "date": "2026-12-29",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "动作奇幻动画二创",
+          "typeEn": "Action fantasy fan animation",
+          "author": "@outblack_studios",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1340000
+            }
+          ],
+          "sourceZh": "第三方快照（非实时原生）",
+          "sourceEn": "Third-party snapshot, not native live",
+          "duration": null,
+          "dimensions": null
+        },
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+        "oembedVerified": true,
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-20261231-5fb1b803da2a.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "tiktok:7723294317476941095",
+        "titleZh": "《假如萨博与卡普救下艾斯》",
+        "titleEn": "What If Sabo and Garp Saved Ace in Marineford?",
+        "url": "https://www.tiktok.com/@onebigif/video/7723294317476941095",
+        "noteZh": "第三方 Gary AI 情报站 2026-12-30 日刊单条快照约1,400,000播放（非当天原平台实时）。作者声明非官方AI同人，以救援情节重写Marineford；原图可见GARP & SABO SAVES ACE。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+        "noteEn": "Gary AI Video Radar per-post snapshot 2026-12-30: approx 1,400,000 plays (not native live). Creator discloses unofficial AI fan animation rewriting the Marineford rescue; source image identifies the story. Publication day from Radar; post ID time used only for conservative expiry. Native page WAF prevents statistics and full review; official oEmbed returns the matching player, not proof of viewing.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T17:26:27Z",
+        "publishedDate": "2026-12-26",
+        "metricsEvidence": {
+          "source": "Third-party per-post snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+          "observedDate": "2026-12-30",
+          "views": 1400000
+        },
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-30/3e2f2a8875af9ab8.jpg",
+        "coverEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+        "coverCredit": "Same-post cover linked adjacent to matching original TikTok post on Gary AI Video Radar; JPEG downloaded HTTP 200 and visually checked",
+        "cardMeta": {
+          "date": "2026-12-26",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "动画同人改写",
+          "typeEn": "Alternative-story fan animation",
+          "author": "@onebigif",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1400000
+            }
+          ],
+          "sourceZh": "第三方快照（非实时原生）",
+          "sourceEn": "Third-party snapshot, not native live",
+          "duration": null,
+          "dimensions": null
+        },
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-30/",
+        "oembedVerified": true,
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-20261231-5e2763a400c5.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "tiktok:7723175272303922471",
+        "titleZh": "《THE AFFAIRE》第一部",
+        "titleEn": "THE AFFAIRE — PART 1",
+        "url": "https://www.tiktok.com/@daily.dreammovies/video/7723175272303922471",
+        "noteZh": "第三方 Gary AI 情报站 2026-12-29 日刊单条快照约771,000播放（非当天原平台实时）。作者标注Higgsfield AI制作，原帖封面为室内男女对戏场景；第一部。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+        "noteEn": "Gary AI Video Radar per-post snapshot 2026-12-29: approx 771,000 plays (not native live). Creator credits Higgsfield AI and identifies Part 1; the source still depicts a couple in an interior. Publication day from Radar; post ID time used only for conservative expiry. Native page WAF prevents statistics and full review; official oEmbed returns the matching player, not proof of viewing.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-01T09:44:29Z",
+        "publishedDate": "2026-12-25",
+        "metricsEvidence": {
+          "source": "Third-party per-post snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-29/",
+          "observedDate": "2026-12-29",
+          "views": 771000
+        },
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-29/0d5a10e1b3af9ee5.jpg",
+        "coverEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-29/",
+        "coverCredit": "Same-post cover linked adjacent to matching original TikTok post on Gary AI Video Radar; JPEG downloaded HTTP 200 and visually checked",
+        "cardMeta": {
+          "date": "2026-12-25",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "爱情剧情微电影",
+          "typeEn": "Romantic drama microfilm",
+          "author": "@daily.dreammovies",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 771000
+            }
+          ],
+          "sourceZh": "第三方快照（非实时原生）",
+          "sourceEn": "Third-party snapshot, not native live",
+          "duration": null,
+          "dimensions": null
+        },
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-29/",
+        "oembedVerified": true,
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-20261231-4d2309d8573b.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "tiktok:7723529441795689742",
+        "titleZh": "《同一家人，不同命运》",
+        "titleEn": "Same family, different fates",
+        "url": "https://www.tiktok.com/@fufujihh/video/7723529441795689742",
+        "noteZh": "第三方 Gary AI 情报站 2026-12-28 日刊单条快照约2,570,000播放（非当天原平台实时）。原帖标题以家庭差别待遇为钩子，作者标注AI故事，源海报标THE FAMILY ATM。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+        "noteEn": "Gary AI Video Radar per-post snapshot 2026-12-28: approx 2,570,000 plays (not native live). Creator tags an AI family story; the source poster reads THE FAMILY ATM. Publication day from Radar; post ID time used only for conservative expiry. Native page WAF prevents statistics and full review; official oEmbed returns the matching player, not proof of viewing.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-02T08:38:51Z",
+        "publishedDate": "2026-12-26",
+        "metricsEvidence": {
+          "source": "Third-party per-post snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+          "observedDate": "2026-12-28",
+          "views": 2570000
+        },
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-28/77bdce74ce83645d.jpg",
+        "coverEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+        "coverCredit": "Same-post cover linked adjacent to matching original TikTok post on Gary AI Video Radar; JPEG downloaded HTTP 200 and visually checked",
+        "cardMeta": {
+          "date": "2026-12-26",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "家庭反转剧情",
+          "typeEn": "Family twist drama",
+          "author": "@fufujihh",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 2570000
+            }
+          ],
+          "sourceZh": "第三方快照（非实时原生）",
+          "sourceEn": "Third-party snapshot, not native live",
+          "duration": null,
+          "dimensions": null
+        },
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+        "oembedVerified": true,
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-20261231-c443afb1e202.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "tiktok:7723532398670941453",
+        "titleZh": "《令人窒息的家庭》",
+        "titleEn": "Familia asfixiante",
+        "url": "https://www.tiktok.com/@dramamovie4961/video/7723532398670941453",
+        "noteZh": "第三方 Gary AI 情报站 2026-12-28 日刊单条快照约1,480,000播放（非当天原平台实时）。西语家庭冲突和反转短片，作者标注AI故事，源海报写EL CAJERO DE LA CASA。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+        "noteEn": "Gary AI Video Radar per-post snapshot 2026-12-28: approx 1,480,000 plays (not native live). Spanish-language family conflict and reversal, tagged AI story; source poster reads EL CAJERO DE LA CASA. Publication day from Radar; post ID time used only for conservative expiry. Native page WAF prevents statistics and full review; official oEmbed returns the matching player, not proof of viewing.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-02T08:50:19Z",
+        "publishedDate": "2026-12-26",
+        "metricsEvidence": {
+          "source": "Third-party per-post snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+          "observedDate": "2026-12-28",
+          "views": 1480000
+        },
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-28/8dcbd3acd23b4521.jpg",
+        "coverEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+        "coverCredit": "Same-post cover linked adjacent to matching original TikTok post on Gary AI Video Radar; JPEG downloaded HTTP 200 and visually checked",
+        "cardMeta": {
+          "date": "2026-12-26",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "西语家庭悬疑剧情",
+          "typeEn": "Spanish family drama",
+          "author": "@dramamovie4961",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1480000
+            }
+          ],
+          "sourceZh": "第三方快照（非实时原生）",
+          "sourceEn": "Third-party snapshot, not native live",
+          "duration": null,
+          "dimensions": null
+        },
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+        "oembedVerified": true,
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-20261231-a5ced8342a56.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "tiktok:7722710498571046175",
+        "titleZh": "《假如悟空救下早川秋》",
+        "titleEn": "What If Goku Saves Aki?",
+        "url": "https://www.tiktok.com/@aprilai.channel/video/7722710498571046175",
+        "noteZh": "第三方 Gary AI 情报站 2026-12-28 日刊单条快照约1,080,000播放（非当天原平台实时）。作者注明在PixVerse用Kling 4.5 Preview制作，跨动漫救援情节；封面标AKI LIVES。 首发日来自第三方日刊，帖子ID推导的时刻仅用于保守到期判断。TikTok原页WAF受限，原生指标与完整审片待核；官方oEmbed返回对应作品播放器，不代表已看片。",
+        "noteEn": "Gary AI Video Radar per-post snapshot 2026-12-28: approx 1,080,000 plays (not native live). Creator credits Kling 4.5 Preview on PixVerse for a crossover rescue; cover reads AKI LIVES. Publication day from Radar; post ID time used only for conservative expiry. Native page WAF prevents statistics and full review; official oEmbed returns the matching player, not proof of viewing.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2026-12-31T03:40:56Z",
+        "publishedDate": "2026-12-24",
+        "metricsEvidence": {
+          "source": "Third-party per-post snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+          "observedDate": "2026-12-28",
+          "views": 1080000
+        },
+        "coverSource": "https://scout.ytdeepsea.com/api/intel-radar/public/images/2026-12-28/e2b68c15b3a79a8b.jpg",
+        "coverEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+        "coverCredit": "Same-post cover linked adjacent to matching original TikTok post on Gary AI Video Radar; JPEG downloaded HTTP 200 and visually checked",
+        "cardMeta": {
+          "date": "2026-12-24",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "奇幻同人动画",
+          "typeEn": "Fantasy fan animation",
+          "author": "@aprilai.channel",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1080000
+            }
+          ],
+          "sourceZh": "第三方快照（非实时原生）",
+          "sourceEn": "Third-party snapshot, not native live",
+          "duration": null,
+          "dimensions": null
+        },
+        "dateEvidenceUrl": "https://lab.ytdeepsea.com/en/radar/2026-12-28/",
+        "oembedVerified": true,
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tiktok-20261231-4c70bab873c9.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "bilibili": [
+      {
+        "id": "bilibili:BV1JU2wz3Exb",
+        "titleZh": "主角光环制造局",
+        "titleEn": "The Protagonist Halo Manufacturing Bureau",
+        "url": "https://www.bilibili.com/video/BV1JU2wz3Exb/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/bilibili-20261231-f52b6b82bf0b.jpg",
+        "coverSource": "https://i0.hdslb.com/bfs/archive/3458cb9a3b5cc240d23c24fae0aeb07e1edff089.jpg",
+        "noteZh": "12月31日原帖公开数据：1,522,106 播放、120,434 赞、2,228 评论、8,865 分享。72小时内。作者将主角光环设为一份后台全职工作；8分37秒原创可灵动画，讽刺劳动制度。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+        "noteEn": "Dec 31 native-page snapshot: 1,522,106 views, 120,434 likes, 2,228 comments, 8,865 shares. Within 72 hours. A protagonist’s halo is someone else’s full-time job: the creator’s 8m37s original Kling animation satirises labour. Publication, author and matched cover verified; playback review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T03:30:00Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Bilibili original public page native videoData.stat",
+          "url": "https://www.bilibili.com/video/BV1JU2wz3Exb/",
+          "observedDate": "2026-12-31",
+          "views": 1522106,
+          "likes": 120434,
+          "comments": 2228,
+          "shares": 8865
+        },
+        "cardMeta": {
+          "date": "2026-12-29T11:30:00+08:00",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "原创奇幻讽刺动画",
+          "typeEn": "Original fantasy satire",
+          "author": "卡曼来福",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1522106
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 120434
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 2228
+            },
+            {
+              "labelZh": "分享",
+              "labelEn": "Shares",
+              "value": 8865
+            },
+            {
+              "labelZh": "弹幕",
+              "labelEn": "Danmaku",
+              "value": 1774
+            }
+          ],
+          "sourceZh": "B站原帖公开数据（12月31日）",
+          "sourceEn": "Native public Bilibili page, Dec 31",
+          "duration": 517,
+          "dimensions": null
+        },
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "bilibili:BV1Xt2PzYEwc",
+        "titleZh": "舌尖上的中庭｜绯铃角魔篇",
+        "titleEn": "A Bite of Middle-earth: Crimson Bell Demons",
+        "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/bilibili-20261231-766e69265451.jpg",
+        "coverSource": "https://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg",
+        "noteZh": "12月31日原帖公开数据：2,058,619 播放、238,978 赞、7,365 评论、11,481 分享。72小时内。作者简介标注LibTV制作；高山牧场的绯铃角魔、花期与花蜜构成架空生态纪录片设定。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+        "noteEn": "Dec 31 native-page snapshot: 2,058,619 views, 238,978 likes, 7,365 comments, 11,481 shares. Within 72 hours. The creator credits LibTV; the fantasy ecology mockumentary examines mythical mountain-dwellers, blooms and nectar. Publication, author and matched cover verified; playback review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T04:29:00Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Bilibili original public page native videoData.stat",
+          "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc/",
+          "observedDate": "2026-12-31",
+          "views": 2058619,
+          "likes": 238978,
+          "comments": 7365,
+          "shares": 11481
+        },
+        "cardMeta": {
+          "date": "2026-12-29T12:29:00+08:00",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "奇幻伪纪录片",
+          "typeEn": "Fantasy mockumentary",
+          "author": "Xavier_白昼",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 2058619
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 238978
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 7365
+            },
+            {
+              "labelZh": "分享",
+              "labelEn": "Shares",
+              "value": 11481
+            },
+            {
+              "labelZh": "弹幕",
+              "labelEn": "Danmaku",
+              "value": 1400
+            }
+          ],
+          "sourceZh": "B站原帖公开数据（12月31日）",
+          "sourceEn": "Native public Bilibili page, Dec 31",
+          "duration": 255,
+          "dimensions": null
+        },
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "bilibili:BV1sF2PzQEf2",
+        "titleZh": "异世界万族风情录｜绯角魔族·下",
+        "titleEn": "An Illustrated Chronicle of Otherworld Species: Crimson-Horned Demons, Part II",
+        "url": "https://www.bilibili.com/video/BV1sF2PzQEf2/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/bilibili-20261231-bf9890f2dcfa.jpg",
+        "coverSource": "https://i0.hdslb.com/bfs/archive/a90bbc6d9276e0f2e21d38d71be40d8aa10e1b42.jpg",
+        "noteZh": "12月31日原帖公开数据：546,003 播放、72,486 赞、1,200 评论、2,214 分享。72小时内。原作者标注updream制作，原帖标签为剑与魔法及异世界；236秒的第二部分。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+        "noteEn": "Dec 31 native-page snapshot: 546,003 views, 72,486 likes, 1,200 comments, 2,214 shares. Within 72 hours. Creator credits updream; native tags indicate swords, magic and other worlds; a 236-second second part. Publication, author and matched cover verified; playback review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T03:00:00Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Bilibili original public page native videoData.stat",
+          "url": "https://www.bilibili.com/video/BV1sF2PzQEf2/",
+          "observedDate": "2026-12-31",
+          "views": 546003,
+          "likes": 72486,
+          "comments": 1200,
+          "shares": 2214
+        },
+        "cardMeta": {
+          "date": "2026-12-29T11:00:00+08:00",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "奇幻异世界连载",
+          "typeEn": "Fantasy serial",
+          "author": "ka殿",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 546003
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 72486
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 1200
+            },
+            {
+              "labelZh": "分享",
+              "labelEn": "Shares",
+              "value": 2214
+            },
+            {
+              "labelZh": "弹幕",
+              "labelEn": "Danmaku",
+              "value": 444
+            }
+          ],
+          "sourceZh": "B站原帖公开数据（12月31日）",
+          "sourceEn": "Native public Bilibili page, Dec 31",
+          "duration": 236,
+          "dimensions": null
+        },
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "bilibili:BV1je2WzcEtq",
+        "titleZh": "成仙｜EP01",
+        "titleEn": "Becoming Immortal: Episode One",
+        "url": "https://www.bilibili.com/video/BV1je2WzcEtq/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/bilibili-20261231-89cf14e5b1f3.jpg",
+        "coverSource": "https://i1.hdslb.com/bfs/archive/5dbed569ab84ba081f28bef66bcdf3b795c198c0.jpg",
+        "noteZh": "12月31日原帖公开数据：1,140,029 播放、61,570 赞、1,156 评论、2,067 分享。72小时内。原创志怪IP；作者设定朝廷敕封妖怪成地方守护神，香火愿力可通天门；Seko平台可灵4.5 Preview。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+        "noteEn": "Dec 31 native-page snapshot: 1,140,029 views, 61,570 likes, 1,156 comments, 2,067 shares. Within 72 hours. An original folklore series about demons appointed local patron deities, powered by offerings; creator credits Kling 4.5 Preview on Seko. Publication, author and matched cover verified; playback review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-04T04:01:39Z",
+        "publishedDate": "2026-12-28",
+        "metricsEvidence": {
+          "source": "Bilibili original public page native videoData.stat",
+          "url": "https://www.bilibili.com/video/BV1je2WzcEtq/",
+          "observedDate": "2026-12-31",
+          "views": 1140029,
+          "likes": 61570,
+          "comments": 1156,
+          "shares": 2067
+        },
+        "cardMeta": {
+          "date": "2026-12-28T12:01:39+08:00",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "中式志怪动画",
+          "typeEn": "Chinese supernatural folklore animation",
+          "author": "夏等魅树",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 1140029
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 61570
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 1156
+            },
+            {
+              "labelZh": "分享",
+              "labelEn": "Shares",
+              "value": 2067
+            },
+            {
+              "labelZh": "弹幕",
+              "labelEn": "Danmaku",
+              "value": 589
+            }
+          ],
+          "sourceZh": "B站原帖公开数据（12月31日）",
+          "sourceEn": "Native public Bilibili page, Dec 31",
+          "duration": 473,
+          "dimensions": null
+        },
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "bilibili:BV1ux2FzEEbk",
+        "titleZh": "爱×死亡×幽灵 EP.01｜原装货",
+        "titleEn": "Love × Death × Ghosts EP.01: Original Parts",
+        "url": "https://www.bilibili.com/video/BV1ux2FzEEbk/",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/bilibili-20261231-8ec0b3f5b1a3.jpg",
+        "coverSource": "https://i0.hdslb.com/bfs/archive/c573a0ccccc1179d44f43ded0fc7a3d30b2143f9.jpg",
+        "noteZh": "12月31日原帖公开数据：457,274 播放、44,632 赞、1,326 评论、3,270 分享。72小时内。原作者说明将《鸣潮》角色置于电子幽灵式赛博朋克世界观，使用可灵4.5。 原帖日期、作者、真实同作封面已核；未能复核实际完整影片，保留待核。",
+        "noteEn": "Dec 31 native-page snapshot: 457,274 views, 44,632 likes, 1,326 comments, 3,270 shares. Within 72 hours. Creator reimagines a Wuthering Waves character as a digital ghost in a cyberpunk world, using Kling 4.5. Publication, author and matched cover verified; playback review pending.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-05T10:30:00Z",
+        "publishedDate": "2026-12-29",
+        "metricsEvidence": {
+          "source": "Bilibili original public page native videoData.stat",
+          "url": "https://www.bilibili.com/video/BV1ux2FzEEbk/",
+          "observedDate": "2026-12-31",
+          "views": 457274,
+          "likes": 44632,
+          "comments": 1326,
+          "shares": 3270
+        },
+        "cardMeta": {
+          "date": "2026-12-29T18:30:00+08:00",
+          "dateBasis": "published",
+          "checkedDate": "2026-12-31",
+          "typeZh": "赛博朋克同人动画",
+          "typeEn": "Cyberpunk fan animation",
+          "author": "星原はなび",
+          "metrics": [
+            {
+              "labelZh": "播放",
+              "labelEn": "Views",
+              "value": 457274
+            },
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 44632
+            },
+            {
+              "labelZh": "评论",
+              "labelEn": "Comments",
+              "value": 1326
+            },
+            {
+              "labelZh": "分享",
+              "labelEn": "Shares",
+              "value": 3270
+            },
+            {
+              "labelZh": "弹幕",
+              "labelEn": "Danmaku",
+              "value": 374
+            }
+          ],
+          "sourceZh": "B站原帖公开数据（12月31日）",
+          "sourceEn": "Native public Bilibili page, Dec 31",
+          "duration": 229,
+          "dimensions": null
+        },
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "xhs": [
+      {
+        "id": "xhs:6b2a37e80000000009016b86",
+        "titleZh": "为了不被欺负所以她把自己剥开……",
+        "titleEn": "She Peels Herself to Avoid Being Bullied",
+        "url": "https://www.xiaohongshu.com/explore/6b2a37e80000000009016b86",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/xhs-20261231-b7a3bb18803b.jpg",
+        "coverSource": "https://sns-na-i11.xhscdn.com/spectrum/1040g0k03292tgkrp3s005qmuo731f8000khp8tg?imageView2/2/w/608/format/heif/q/56%7CimageMogr2/strip&redImage/frame/0/enhance/4&ap=5&sc=SRH_PRV&sign=388ac5e56cdce20ee4c7e7a42272d91a&t=6b2eec23&ext=H4sIAAAAAAAAADWNyw6CMBQF_-WuSd8XCls2uvYLCq3SxLakJWhC-HeriWd7JjMH-PAYtzcMB_gVBuB9T7QkgmnClYIGdu9eLl9t_dpJtKzVHfvPMjH1aCq1mm2pBDWrpyUWunNGizN5XmhMmytwNr9SCiHFb8z4i80w3M2zuAbsPt_mlF1VdEoSiVIo5BJRK4Tz_ABxW15YpgAAAA",
+        "noteZh": "第三方 Gary 雷达12月26日单帖快照：约 6.5 万 赞（非小红书原生实时数据）。同作品封面呈现一名流泪的拟人水果女孩及镜中形象。 原帖访问受限，首发日期、原生点赞及正片复核待核；不将发现日当作发布日。",
+        "noteEn": "Gary radar’s Dec 26 third-party snapshot: about 65,000 likes, not native live data. Matched cover shows a tearful anthropomorphic fruit girl facing a mirror image. Original post access limited; first publication, native engagement and film playback unconfirmed.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:28:40Z",
+        "metricsEvidence": {
+          "source": "Third-party snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+          "observedDate": "2026-12-26",
+          "likes": 65000
+        },
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+        "cardMeta": {
+          "date": null,
+          "dateBasis": "unknown",
+          "checkedDate": "2026-12-31",
+          "typeZh": "拟人寓言 / 身份",
+          "typeEn": "Anthropomorphic fable / identity",
+          "author": "兜兜来咯",
+          "metrics": [
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 65000
+            }
+          ],
+          "sourceZh": "Gary 12月26日第三方快照（非实时原生）",
+          "sourceEn": "Gary third-party snapshot Dec 26 (not native live)",
+          "duration": null,
+          "dimensions": null
+        },
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "xhs:6b2a1af6000000000f028ce6",
+        "titleZh": "橘子女孩分成八瓣，每瓣谈一个男朋友！",
+        "titleEn": "An Orange Girl Splits into Eight Slices, Each With a Boyfriend",
+        "url": "https://www.xiaohongshu.com/explore/6b2a1af6000000000f028ce6",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/xhs-20261231-cc6d92628f1b.jpg",
+        "coverSource": "https://sns-na-i11.xhscdn.com/1040g2sg3292pvbekka705qib3vn3nj02nbog0ug?imageView2/2/w/608/format/heif/q/56%7CimageMogr2/strip&redImage/frame/0/enhance/4&ap=5&sc=SRH_PRV&sign=3b2a9762cfe350d2515c6a51771fbacd&t=6b2eec23&ext=H4sIAAAAAAAAADWNyw6CMBQF_-WuSd8XCls2uvYLCq3SxLakJWhC-HeriWd7JjMH-PAYtzcMB_gVBuB9T7QkgmnClYIGdu9eLl9t_dpJtKzVHfvPMjH1aCq1mm2pBDWrpyUWunNGizN5XmhMmytwNr9SCiHFb8z4i80w3M2zuAbsPt_mlF1VdEoSiVIo5BJRK4Tz_ABxW15YpgAAAA",
+        "noteZh": "第三方 Gary 雷达12月26日单帖快照：4,996 赞（非小红书原生实时数据）。真实海报题名《橘子女孩的八个男朋友》，七彩水果角色群像；尚未达到正式榜热度判定。 原帖访问受限，首发日期、原生点赞及正片复核待核；不将发现日当作发布日。",
+        "noteEn": "Gary radar’s Dec 26 third-party snapshot: 4,996 likes, not native live data. Matched poster shows an ensemble of fruit characters and the title Eight Boyfriends of the Orange Girl. Not yet verified to meet the formal chart’s engagement threshold. Original post access limited; first publication, native engagement and film playback unconfirmed.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:28:40Z",
+        "metricsEvidence": {
+          "source": "Third-party snapshot: Gary AI Video Radar",
+          "url": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+          "observedDate": "2026-12-26",
+          "likes": 4996
+        },
+        "evidenceUrl": "https://lab.ytdeepsea.com/radar/2026-12-26/",
+        "cardMeta": {
+          "date": null,
+          "dateBasis": "unknown",
+          "checkedDate": "2026-12-31",
+          "typeZh": "拟人爱情喜剧",
+          "typeEn": "Anthropomorphic romantic comedy",
+          "author": "邪恶兔老大",
+          "metrics": [
+            {
+              "labelZh": "点赞",
+              "labelEn": "Likes",
+              "value": 4996
+            }
+          ],
+          "sourceZh": "Gary 12月26日第三方快照（非实时原生）",
+          "sourceEn": "Gary third-party snapshot Dec 26 (not native live)",
+          "duration": null,
+          "dimensions": null
+        },
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ],
+    "tutorials": [],
+    "filmmakers": [
+      {
+        "id": "egor-kuzmin",
+        "titleZh": "Egor Kuzmin｜Luzhniki Stadium Film",
+        "titleEn": "Egor Kuzmin | Luzhniki Stadium Film",
+        "url": "https://www.instagram.com/egorkuzminxr/",
+        "noteZh": "经 Higgsfield 10 月20日官方专访确认 IG 粉丝11.4万（2026年10月）；Social Blade 12月30日抓取快照为127,888，非原生即时数据。合作创作者为莫斯科体育场制作中世纪战斗影像；本人估计首场 86,000 人现场观看，非社交播放，首发日和代表作原帖指标待核，暂不排名。",
+        "noteEn": "Higgsfield’s Oct 20 interview gives 114K IG followers as of October 2026; Social Blade’s Dec 30 crawled snapshot shows 127,888 (third-party, not live native). The creator generated a medieval battle segment for the Moscow stadium show; his stated 86,000 live attendees are not social views. Exact publication date and original-post metrics remain unverified; unranked.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:28:00Z",
+        "publishedAt": null,
+        "evidenceUrl": "https://higgsfield.ai/blog/egor-kuzmin-stadium-screens",
+        "evidenceUrls": [
+          "https://higgsfield.ai/blog/egor-kuzmin-stadium-screens",
+          "https://socialblade.com/instagram/user/egorkuzminxr"
+        ],
+        "coverSource": "https://cdn.sanity.io/images/s479xw3z/production/d2115b771e358dc473e308be18e93c3d213c91a5-2720x1536.png",
+        "coverCredit": "作者/合作方官方项目或站内此前核验的同作品原封面",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20261231-c3654b160ca1.jpg",
+        "cardMeta": {
+          "date": "2026-07",
+          "dateBasis": "representative",
+          "checkedDate": "2026-12-31",
+          "typeZh": "赛博创意 / 演唱会影像",
+          "typeEn": "Concert visuals / AI filmmaking",
+          "author": "Egor Kuzmin",
+          "metrics": [
+            {
+              "labelZh": "IG 粉丝（10月）",
+              "labelEn": "IG followers (Oct)",
+              "value": 114000,
+              "sourceZh": "Higgsfield 官方专访",
+              "sourceEn": "Higgsfield official interview"
+            },
+            {
+              "labelZh": "IG 粉丝快照",
+              "labelEn": "IG followers snapshot",
+              "value": 127888,
+              "sourceZh": "Social Blade 12/30",
+              "sourceEn": "Social Blade Dec 30"
+            },
+            {
+              "labelZh": "首场观众（本人估计）",
+              "labelEn": "First-show audience (creator estimate)",
+              "value": 86000,
+              "sourceZh": "Higgsfield 采访",
+              "sourceEn": "Higgsfield interview"
+            }
+          ],
+          "sourceZh": "合作方及作者作品公开资料；指标来源与采样日见说明",
+          "sourceEn": "Partner and creator work pages; see notes for metric sources and dates",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": [
+          {
+            "source": "Higgsfield interview, October count",
+            "url": "https://higgsfield.ai/blog/egor-kuzmin-stadium-screens",
+            "observedAt": "2026-10-20",
+            "metric": "followers",
+            "value": 114000
+          },
+          {
+            "source": "Social Blade crawled snapshot",
+            "url": "https://socialblade.com/instagram/user/egorkuzminxr",
+            "observedAt": "2026-12-30",
+            "metric": "followers_snapshot",
+            "value": 127888
+          },
+          {
+            "source": "Creator statement, not social views",
+            "url": "https://higgsfield.ai/blog/egor-kuzmin-stadium-screens",
+            "observedAt": "2026-10-20",
+            "metric": "live_audience_estimate",
+            "value": 86000
+          }
+        ],
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "eric-hsiao",
+        "titleZh": "Eric Hsiao / HARD8｜THE THAW",
+        "titleEn": "Eric Hsiao / HARD8 | THE THAW",
+        "url": "https://www.instagram.com/hard8.co/",
+        "noteZh": "代表作日期为作者注明的电影节提交日期，非首发。Higgsfield 官方11月1日创作者专访及作者官网确认导演署名，六分钟科幻剧情，借冷资源经济讲祖母归宿与孩子的抉择；IG 主页登录墙，原生粉丝与影片播放待核，不排名。",
+        "noteEn": "Representative date is the film’s stated festival submission date, not first release. The creator’s portfolio and Higgsfield’s Nov 1 interview confirm the six-minute sci-fi drama, about two children deciding their grandmother’s fate in a cold-as-currency economy. Native IG followers and views behind login wall; unranked.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:28:00Z",
+        "publishedAt": null,
+        "evidenceUrl": "https://hard8.co/work/the-thaw",
+        "evidenceUrls": [
+          "https://hard8.co/work/the-thaw",
+          "https://higgsfield.ai/blog/eric-hsiao-the-thaw-ai-drama"
+        ],
+        "coverSource": "https://hard8.co/media/the-thaw/hero.jpg",
+        "coverCredit": "作者/合作方官方项目或站内此前核验的同作品原封面",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20261231-c6b005d85f15.jpg",
+        "cardMeta": {
+          "date": "2026-09-14",
+          "dateBasis": "representative",
+          "checkedDate": "2026-12-31",
+          "typeZh": "科幻亲情剧情",
+          "typeEn": "Sci-fi family drama",
+          "author": "Eric Hsiao / HARD8",
+          "metrics": [],
+          "sourceZh": "合作方及作者作品公开资料；指标来源与采样日见说明",
+          "sourceEn": "Partner and creator work pages; see notes for metric sources and dates",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": [],
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "soungyun-park",
+        "titleZh": "Soungyun Park｜MUTE",
+        "titleEn": "Soungyun Park | MUTE",
+        "url": "https://www.instagram.com/hamstoasto/",
+        "noteZh": "Higgsfield 官方12月专访确认其为《MUTE》编剧导演剪辑，Woojin Park 为 AI 视觉导演；片长11:47、2026年11月已在首尔伙伴活动介绍制作（不是首发日期）。剧情借听障主角的认知和宽恕展开，细腻的90年代日式胶片色调。原生IG粉丝、播放和精确首发日待核，不排名。",
+        "noteEn": "Higgsfield’s December interview confirms Soungyun as writer, director and editor, with Woojin Park as AI visual director. The 11:47 film was discussed at the November Seoul partnership event, not necessarily premiered then. It explores perceptions and forgiveness with 1990s Japanese-film-inspired colour. Native IG followers, views and first-release day unverified; unranked.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:28:00Z",
+        "publishedAt": null,
+        "evidenceUrl": "https://higgsfield.ai/@4700/projects/mute",
+        "evidenceUrls": [
+          "https://higgsfield.ai/@4700/projects/mute",
+          "https://higgsfield.ai/blog/soungyun-park-woojin-park-mute"
+        ],
+        "coverSource": "https://d2ol7oe51mr4n9.cloudfront.net/user_32uyLzvzaK2SCY48lcCN2ZlWuMv/58d5527c-f04d-4c62-b2ea-40d9124bd837.png",
+        "coverCredit": "作者/合作方官方项目或站内此前核验的同作品原封面",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20261231-d56cb3d5a582.jpg",
+        "cardMeta": {
+          "date": "2026-11",
+          "dateBasis": "representative",
+          "checkedDate": "2026-12-31",
+          "typeZh": "心理剧情 / 日式胶片美学",
+          "typeEn": "Psychological drama / Japanese film aesthetics",
+          "author": "Soungyun Park",
+          "metrics": [],
+          "sourceZh": "合作方及作者作品公开资料；指标来源与采样日见说明",
+          "sourceEn": "Partner and creator work pages; see notes for metric sources and dates",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": [],
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "rafael-franca",
+        "titleZh": "Rafael Franca｜Resident Evil fan comedy",
+        "titleEn": "Rafael Franca | Resident Evil fan comedy",
+        "url": "https://www.instagram.com/eoh_franca/",
+        "noteZh": "PicMany 12/29 第三方快照 39,115 粉丝（未达目录常规10万）；作者原生嵌入在12/7归档时显示10,892赞、80评论，非当前实时值。代表作已在本站收录，此处补导演档案；以恐怖悬念转入荒诞喜剧。其公开简介为AI电影人及Higgsfield合作创作者，当前原生粉丝待核，不排名。",
+        "noteEn": "PicMany Dec 29 third-party snapshot: 39,115 IG followers (below usual 100K benchmark); native public embed archived on Dec 7 showed 10,892 likes and 80 comments, not live counts. Previously archived film, now creator profile only; thriller setup turns absurd comedy. Public bio identifies an AI filmmaker and Higgsfield creative partner. Current native followers unverified; unranked.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:28:00Z",
+        "publishedAt": "2026-12-05T22:45:48Z",
+        "evidenceUrl": "https://www.instagram.com/reel/DglYazdpZEK/",
+        "evidenceUrls": [
+          "https://www.instagram.com/reel/DglYazdpZEK/",
+          "https://picmany.com/eoh_franca",
+          "https://www.instagram.com/eoh_franca/embed/"
+        ],
+        "coverSource": "https://www.instagram.com/reel/DglYazdpZEK/",
+        "coverCredit": "作者/合作方官方项目或站内此前核验的同作品原封面",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20261231-b39856ee5f00.jpg",
+        "cardMeta": {
+          "date": "2026-12-06",
+          "dateBasis": "representative",
+          "checkedDate": "2026-12-31",
+          "typeZh": "惊悚反转 / 同人喜剧",
+          "typeEn": "Thriller twist / fan comedy",
+          "author": "Rafael Franca",
+          "metrics": [
+            {
+              "labelZh": "IG 粉丝快照",
+              "labelEn": "IG followers snapshot",
+              "value": 39115,
+              "sourceZh": "PicMany 12/29",
+              "sourceEn": "PicMany Dec 29"
+            },
+            {
+              "labelZh": "原帖赞（历史）",
+              "labelEn": "Original likes (archived)",
+              "value": 10892,
+              "sourceZh": "IG原生嵌入 12/7",
+              "sourceEn": "Native IG embed Dec 7"
+            },
+            {
+              "labelZh": "原帖评论（历史）",
+              "labelEn": "Original comments (archived)",
+              "value": 80,
+              "sourceZh": "IG原生嵌入 12/7",
+              "sourceEn": "Native IG embed Dec 7"
+            }
+          ],
+          "sourceZh": "合作方及作者作品公开资料；指标来源与采样日见说明",
+          "sourceEn": "Partner and creator work pages; see notes for metric sources and dates",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": [
+          {
+            "source": "PicMany",
+            "url": "https://picmany.com/eoh_franca",
+            "observedAt": "2026-12-29",
+            "metric": "followers_snapshot",
+            "value": 39115
+          },
+          {
+            "source": "Previously archived native IG embed",
+            "url": "https://www.instagram.com/eoh_franca/embed/",
+            "observedAt": "2026-12-07",
+            "metric": "likes",
+            "value": 10892
+          },
+          {
+            "source": "Previously archived native IG embed",
+            "url": "https://www.instagram.com/eoh_franca/embed/",
+            "observedAt": "2026-12-07",
+            "metric": "comments",
+            "value": 80
+          }
+        ],
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "aldo-jones",
+        "titleZh": "Aldo Jones｜Predator Super Skinny Version",
+        "titleEn": "Aldo Jones | Predator Super Skinny Version",
+        "url": "https://www.instagram.com/aldo.jones/",
+        "noteZh": "此前12/1原生嵌入记录该原帖 68,838 赞（历史非实时值），当前原生 IG 粉丝被登录墙阻挡；本人 YouTube 8/18 发布原创科幻侦探短片 BRADDOCK P.I.，明确署名导演、设计及AI方向。以夸张视觉反差改造经典场景。代表作已经入影片栏；此处仅补作者档案，暂不排名。",
+        "noteEn": "Native public embed archived Dec 1 recorded 68,838 likes on this work (historical, not live). Current native IG followers blocked by login. His self-published Aug 18 sci-fi detective short BRADDOCK P.I. credits him as director, designer and AI director. Uses visual contrast to parody iconic scenes. Previously archived reel; creator profile only, unranked.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:28:00Z",
+        "publishedAt": "2026-11-28T17:03:32.115Z",
+        "evidenceUrl": "https://www.instagram.com/p/DgSv0udNV8n/",
+        "evidenceUrls": [
+          "https://www.instagram.com/p/DgSv0udNV8n/",
+          "https://www.youtube.com/watch?v=E-uqEmf_whg"
+        ],
+        "coverSource": "https://www.instagram.com/p/DgSv0udNV8n/embed/",
+        "coverCredit": "作者/合作方官方项目或站内此前核验的同作品原封面",
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20261231-26e516670ea2.jpg",
+        "cardMeta": {
+          "date": "2026-11-29",
+          "dateBasis": "representative",
+          "checkedDate": "2026-12-31",
+          "typeZh": "影视恶搞 / AI短片",
+          "typeEn": "Film parody / AI short",
+          "author": "Aldo Jones",
+          "metrics": [
+            {
+              "labelZh": "原帖赞（历史）",
+              "labelEn": "Original likes (archived)",
+              "value": 68838,
+              "sourceZh": "IG原生嵌入 12/1",
+              "sourceEn": "Native IG embed Dec 1"
+            }
+          ],
+          "sourceZh": "合作方及作者作品公开资料；指标来源与采样日见说明",
+          "sourceEn": "Partner and creator work pages; see notes for metric sources and dates",
+          "duration": null,
+          "dimensions": null
+        },
+        "metricsEvidence": [
+          {
+            "source": "Previously archived native IG embed",
+            "url": "https://www.instagram.com/p/DgSv0udNV8n/embed/",
+            "observedAt": "2026-12-01",
+            "metric": "likes",
+            "value": 68838
+          }
+        ],
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      },
+      {
+        "id": "studio.nukegara",
+        "titleZh": "Studio Nukegara｜《NUKEGARA》",
+        "titleEn": "Studio Nukegara — NUKEGARA",
+        "url": "https://www.instagram.com/studio.nukegara/",
+        "noteZh": "12月31日IG原帖公开嵌入作者字段显示144,747粉丝；联合作品《NUKEGARA》第一集第4场同帖63,128播放、11,195赞、204评论。合作方创作者反查，原始同作封面已核。12月30日首发日为PicMany第三方记录；具体个人导演署名、独立审片和长期代表作数据尚未核，暂作工作室观察，不作为个人导演排名。",
+        "noteEn": "Native Instagram post embed owner record shows 144,747 followers and the matching Scene 4 has 63,128 views, 11,195 likes and 204 comments, Dec 31. Reverse-indexed creator collaboration and authentic matched cover. Publication day from PicMany, Dec 30. Individual director attribution, independent screening and longer-term signature work metrics remain unconfirmed; studio observation, unranked.",
+        "seenAt": "2026-12-31T02:30:41Z",
+        "validUntil": "2027-01-03T02:27:25Z",
+        "publishedDate": "2026-12-30",
+        "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/961630811_1449332957016509_2224804145214859769_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2Mzc4NDYyODk0NTk2ODI4ODE0NDkzMzI5NTM2ODMxNzY%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTUuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=3Wir0wR8it0Q7kNvwHu7Z1g&_nc_oc=AdqisaIyJ__6oKaX9h8afHDmJWWYN0QuExHg1m7lKu6rWt8WJZ1wj1sfUJSr5R0dCqGYfgF9hGgSQEEH6BA9Y-z7&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=-Wj4uFFn5kqXKLsAkoucTg&_nc_ss=7f70f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYWbdS4PInOEGyLL2WlK3-ZZ690cJnnyBilr5uhlpWtdA&oe=6B3B97E0",
+        "coverEvidenceUrl": "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+        "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
+        "evidenceUrls": [
+          "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+          "https://picmany.com/reel/DhldpbUBFyg"
+        ],
+        "cardMeta": {
+          "date": "2026-12-30",
+          "dateBasis": "representative",
+          "checkedDate": "2026-12-31",
+          "typeZh": "暗黑奇幻动画工作室",
+          "typeEn": "Dark fantasy animation studio",
+          "author": "Studio Nukegara",
+          "metrics": [
+            {
+              "labelZh": "IG 粉丝",
+              "labelEn": "IG followers",
+              "value": 144747
+            },
+            {
+              "labelZh": "代表作播放",
+              "labelEn": "Selected work views",
+              "value": 63128
+            },
+            {
+              "labelZh": "代表作点赞",
+              "labelEn": "Selected work likes",
+              "value": 11195
+            }
+          ],
+          "sourceZh": "IG原帖公开嵌入；代表作日期第三方",
+          "sourceEn": "Native embed metrics; date from third-party record",
+          "duration": 81.848,
+          "dimensions": "1215×2160"
+        },
+        "metricsEvidence": {
+          "source": "Native Instagram post embed owner and matching reel fields",
+          "url": "https://www.instagram.com/reel/DhldpbUBFyg/embed/",
+          "observedAt": "2026-12-31T02:27:25Z",
+          "followers": 144747,
+          "views": 63128,
+          "likes": 11195,
+          "comments": 204
+        },
+        "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20261231-7aa0deed782b.jpg",
+        "coverVerifiedAt": "2026-12-31T02:30:41Z"
+      }
+    ]
+  },
+  "excluded": []
+}

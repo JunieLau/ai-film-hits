@@ -507,7 +507,7 @@
 <footer id="fest-footer"></footer>
 </section>
 
-<script src="data/lane-scan-status.js?v=20261229b"></script>
+<script src="data/lane-scan-status.js?v=20261231a"></script>
 <script>
 /* ===== APPEND ONLY FOREVER: never replace REELS / X_POSTS / REDDIT_POSTS / YT_POSTS / DOUYIN_POSTS / TIKTOK_POSTS / BILIBILI_POSTS / XHS_POSTS wholesale.
    Merge new hits by id (IG shortcode / tweet id / reddit id / youtube video id). Keep older posts.
@@ -535,8 +535,8 @@ const YT_TREND_DATE = "2026-12-05";
 const YT_TREND_ZH = "目标窗口 2026-12-02 23:50–12-05（北京时间）。2026-12-05 已扫描 984/987 个频道官方 RSS，AI 相关过线候选 8 条，下载全部遇 YouTube 登录墙，未重试、未审片，本轮未新增。不是确认零清。";
 const YT_TREND = "Target window Dec 2 23:50–Dec 5 (Beijing time). The Dec 5 official RSS scan covered 984/987 channels and found 8 over-floor AI candidates; every download hit the YouTube sign-in wall, was not retried and was not reviewed. Nothing added. Not a confirmed zero.";
 
-const UPDATED = "Dec 29, Shanghai · partial update: 5 verified tutorials, 49 illustrated unverified leads, 8 cover-missing leads; Reddit short 3 and Xiaohongshu short 5.";
-const UPDATED_ZH = "12月29日（北京时间）· 部分更新：5 条已核教程，49 条真实封面待核线索、8 条无封面待补；Reddit 差3、小红书差5。";
+const UPDATED = "Dec 31, Shanghai · 5 verified, 53 illustrated pending, 0 missing covers; xhs short 3";
+const UPDATED_ZH = "12月31日（北京时间）· 5 条已核、53 条真实封面待核、0 条无封面待补；小红书差3";
 const LATEST_BATCH = "2026-12-29"; /* badge "本批新增" when post.batch === LATEST_BATCH */
 const elevenTabsPassed = false; /* v55c-2026-11-29: festival + scan labels only; not an 11-tab pass */
 /* IG rule: Instagram hides share counts logged-out, verified original-post likes over 10K can qualify even without public play counts. */
@@ -3641,8 +3641,8 @@ const INSIGHTS = [
 ]
 /* ===== X AI VIDEO HITS · APPEND ONLY: merge by tweet id into X_POSTS; never wipe.
    cover = img/x_<postId>.jpg; views = impression_count; reposts = retweet+quote; rule: reposts >= 100. ===== */
-const X_UPDATED = "Dec 29 · 6 illustrated pending leads, native engagement/film review pending";
-const X_UPDATED_ZH = "12月29日 · 新增6条有封面待核，原生转发/引用及审片未核";
+const X_UPDATED = "Dec 31 · 0 verified + 6 illustrated pending + 0 cover-missing leads";
+const X_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、6 条有封面待核";
 const X_POSTS = 
 [
 {"id": "2126707162491609489", "platform": "x", "publishedAt": "2026-11-28T15:57:54.503Z", "date": "Nov 28, 2026", "sourceUrl": "https://x.com/2xJaxon/status/2126707162491609489", "url": "https://x.com/2xJaxon/status/2126707162491609489", "cover": "src/img/x_2126707162491609489.jpg", "coverSource": "https://pbs.twimg.com/amplify_video_thumb/2126690330166628352/img/A6khOmWmsYjmtBMW.jpg", "addedAt": "2026-12-01T14:35:59Z", "metricsAt": "2026-12-01T14:35:59Z", "batch": "2026-12-01-strict72", "windowType": "strict-72-hours", "flag": "72-hour first release", "flagZh": "72 小时内首发", "handle": "2xJaxon", "followers": "—", "views": "3.23M", "likes": "17,659", "likesRaw": 17659, "reposts": "2,829", "replies": "723", "duration": "3:14", "note": "COPS Episode 3: Game of Goons", "noteZh": "《COPS》第三集：电影反派集体开会", "whyZh": "把来自不同电影的反派拉进同一间指挥室，靠他们彼此的关系和对白制造冲突，不只是角色混剪。创作者标注 PixVerse。", "whyEn": "A crossover parody that puts familiar movie villains in the same command room and lets their rivalries drive the scene. The creator credits PixVerse.", "tags": ["AI Series", "Parody", "PixVerse"], "metricsSrc": "X public syndication: likes and conversation count. Public mirror snapshot: views and reposts (excluding quotes).", "metricsMirror": "https://www.nitter.cf/rapulsmith"},
@@ -6912,8 +6912,8 @@ const X_INSIGHTS = [
   { tZh:"关键词会漏无 AI 文案的帖", t:"Keyword search misses caption-less AI", pZh:"本轮再次证明：不写 AI 的爆款只能靠创作者主页扫到（如概念广告级动作片）。", p:"Again: hits that never say “AI” only show up via creator sweeps (e.g. spec-ad action cuts)." },
   { tZh:"只追加、不覆盖", t:"Append-only — never overwrite", pZh:"Oct 23 批次卡片全部保留；指标可原地刷新，行不删除。", p:"Oct 23 rows all kept; metrics may refresh in place, rows never deleted." }
 ]
-const REDDIT_UPDATED = "Dec 29 · 2 illustrated pending leads, 3 cover-missing (short 3)";
-const REDDIT_UPDATED_ZH = "12月29日 · 新增2条有封面待核，3条封面待补（差3）";
+const REDDIT_UPDATED = "Dec 31 · 0 verified + 5 illustrated pending + 0 cover-missing leads";
+const REDDIT_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、5 条有封面待核";
 const REDDIT_NOTE_ZH = "2026-12-05 v60：未新增（候选无法审片）。此前：2026-12-02 新增 4 条，分数与评论数均为 arctic-shift 档案分（2026-12-02 23:13 采集），不是 Reddit 实时页。其中《Kelly Bundy…》为恶搞再创作，已在卡片里标明，并注明使用真实演员/角色形象。《侏罗纪公园》玩具龙再剪辑未收录。同作品已上架的预告、恶搞（Predator 瘦版、COPS 第三集）未重复收录。";
 const REDDIT_NOTE = "2026-12-05 v60: none added (candidates unreviewable). Earlier: 2026-12-02: 4 added. All scores and comment counts are arctic-shift archive captures (2026-12-02 23:13 Asia/Shanghai), not the live Reddit page. One card (Kelly Bundy) is a parody re-creation and says so; it uses real actors’ and characters’ likenesses. The Jurassic Park/Rex re-edit was not added. Works already shelved elsewhere (Predator skinny, COPS ep. 3) were not re-added.";
 const REDDIT_POSTS = 
@@ -9491,8 +9491,8 @@ const REDDIT_POSTS =
    Future batches: merge new hits; NEVER wipe YT_POSTS.
    Also refresh YT_TREND_ZH / YT_TREND each update, and keep whyZh/whyEn on every card.
    CANE MAN (20GbzQQyvsU, Sep 15) restored by request after the 09-20 date filter removed it. ===== */
-const YT_UPDATED = "Dec 29 · 5 landscape pending films with verified native views and dimensions";
-const YT_UPDATED_ZH = "12月29日 · 新增5条实际横屏待核短片，已核原站播放及流尺寸";
+const YT_UPDATED = "Dec 31 · 0 verified + 6 illustrated pending + 0 cover-missing leads";
+const YT_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、6 条有封面待核";
 const YT_NOTE_ZH = "2026-12-05 v60：未新增（登录墙）。此前：2026-12-02 扫描官方 RSS 984/987 个频道，新增 5 条（窗口内 4 条，1 条近七天补入）。审片为抽帧 + 全片转写，不是逐帧；部分下载遇 YouTube 登录墙，未重试，相关候选未上架。播放来自官方 RSS。";
 const YT_NOTE = "2026-12-05 v60: none added (sign-in wall). Earlier: 2026-12-02 official RSS scan covered 984/987 channels; 5 added (4 in the Nov 29–Dec 2 window, 1 seven-day backfill). Review was sampled frames + full transcript, not frame-by-frame; several downloads hit a YouTube sign-in wall and were not retried, so those candidates were not added. Views are official RSS counts.";
 const YT_POSTS = 
@@ -12604,8 +12604,8 @@ const YT_INSIGHTS = [
 
 
 /* ===== Douyin / 抖音 — APPEND ONLY by video id. Floor: views≥1M OR likes≥100K. Window Oct 29–Nov 1. ===== */
-const DY_UPDATED = "Dec 29 · 5 illustrated pending, plus 5 cover-missing leads";
-const DY_UPDATED_ZH = "12月29日 · 新增5条有封面待核、5条无封面线索";
+const DY_UPDATED = "Dec 31 · 0 verified + 5 illustrated pending + 0 cover-missing leads";
+const DY_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、5 条有封面待核";
 const DY_NOTE_ZH = "新增 6 条：热门视频 2 条、AI 短剧 4 条；发布时间、赞评分享和封面取自抖音原帖。";
 const DY_NOTE = "Six additional posts: two trending videos and four AI drama episodes; native dates, counters and artwork.";
 const DY_TREND_DATE = "2026-12-05";
@@ -12819,8 +12819,8 @@ const DY_INSIGHTS = [
 
 /* ===== Douyin AI short-drama SERIES subsection (v36) — series-level, NOT craft hits. ===== */
 /* ===== Douyin AI short-drama SERIES subsection (v36b craft rebuild + v36c +4 + v36d 相骨) — series-level craft hits, NOT factory farms. ===== */
-const DY_SERIES_UPDATED = "Dec 29 · 5 illustrated Hongguo chart leads, Douyin data pending";
-const DY_SERIES_UPDATED_ZH = "12月29日 · 新增5条红果榜单有封面待核，非抖音热度";
+const DY_SERIES_UPDATED = "Dec 31 · 0 verified + 5 illustrated pending + 0 cover-missing leads (Hongguo data, not Douyin views)";
+const DY_SERIES_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、5 条有封面待核（红果指标，非抖音播放）";
 const DY_SERIES_NOTE_ZH = "目标窗口 2026-11-26–11-29。2026-11-29 发现检查未完成，本轮未新增。以下为既有说明，不是本轮新上架。短剧热度窗仍是红果日榜 11/5–11/14（11/15–20 榜至本次打包时综一咪仍显示「该日期尚未收录榜单」），不得改写成 11/16–20 热度窗。按 Junie 提供的 ELLE 微信文章剧照补入 4 部：其中《nova：新星》近十日累计≈6.31亿居第 1，《退役归来，这个保镖不好惹》≈6.18亿居第 2；《持械入宋》S1≈5.89亿现为第 3，《备用联系人（完）》≈5.81亿第 4。《砚边青梅》《急诊摸鱼王》近十日无日榜信号。现为 31 部。诺兰《奥德赛》实拍幕后未收入。这不是 11 栏全量更新。 本批另新增《血契》《404》《不正经车神》各一集；新卡互动只对应抖音单集，和历史红果榜不混算。";
 const DY_SERIES_NOTE = "Target window 2026-11-26–11-29. 2026-11-29 discovery check is incomplete; no new cards this pass. The note below is the existing shelf, not a new add. Series heat still uses Hongguo daily charts for Nov 5–14 (Nov 15–20 charts still unpublished on zongyimi at pack time — “该日期尚未收录榜单”). Do not rewrite this as an 11/16–20 heat window. Four titles added from Junie’s ELLE WeChat stills: nova：新星 ≈631M is now #1; 退役归来，这个保镖不好惹 ≈618M is #2; 持械入宋 S1 ≈589M is #3; 备用联系人 ≈581M is #4. 砚边青梅 and 急诊摸鱼王 have no Nov 5–14 daily-chart signal. Now 31 titles. Nolan’s The Odyssey BTS still was not added. This is not a full 11-tab update. This update adds one episode each of Blood Pact, 404 and The Unserious Racing Ace. New engagement counts are from the individual Douyin posts and are not Hongguo chart figures.";
 const DY_SERIES_POSTS = [
@@ -13982,8 +13982,8 @@ const DY_SERIES_POSTS = [
 ];
 
 /* ===== TikTok — APPEND ONLY by video id. Floor: views≥500K OR likes≥50K. Window Oct 29–Nov 1 (inaugural widen Sep 8–Nov 1). ===== */
-const TT_UPDATED = "Dec 29 · 6 illustrated pending leads";
-const TT_UPDATED_ZH = "12月29日 · 新增6条有封面待核";
+const TT_UPDATED = "Dec 31 · 0 verified + 6 illustrated pending + 0 cover-missing leads";
+const TT_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、6 条有封面待核";
 const TT_NOTE_ZH = "TikTok 赞评分享来自已观察的原帖快照；公开原帖未显示的播放量不补造。";
 const TT_NOTE = "TikTok engagement uses observed original-post snapshots. Unavailable native views are not inferred.";
 const TT_TREND_DATE = "2026-12-05";
@@ -14235,8 +14235,8 @@ const TT_INSIGHTS = [
 ];
 
 /* ===== Bilibili / 哔哩哔哩 — APPEND ONLY by bvid. Floor: views≥100K. Window Oct 29–Nov 1. ===== */
-const BL_UPDATED = "Dec 29 · 7 illustrated pending, native dates/metrics pending";
-const BL_UPDATED_ZH = "12月29日 · 新增7条有封面待核，原生日期与指标待核";
+const BL_UPDATED = "Dec 31 · 0 verified + 5 illustrated pending + 0 cover-missing leads";
+const BL_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、5 条有封面待核";
 const BL_NOTE_ZH = "B 站原帖数据；弹幕单列，不算评论。";
 const BL_NOTE = "Bilibili original source stats; bullet comments are not reply counts.";
 const BL_TREND_DATE = "2026-12-05";
@@ -14868,8 +14868,8 @@ const BL_INSIGHTS = [
 ];
 
 /* ===== 小红书 / Xiaohongshu (RED) — APPEND ONLY by noteId. Floor: likes≥2万 OR likes+collects≥5万 (RED shows no public views). Window Oct 29–Nov 1 (inaugural widen Oct 10–Nov 1). ===== */
-const XHS_UPDATED = "Dec 29 · checked, no traceable new original; history retained";
-const XHS_UPDATED_ZH = "12月29日 · 已查，未获可核新原帖；历史保留（差5）";
+const XHS_UPDATED = "Dec 31 · 0 verified + 2 illustrated pending + 0 cover-missing leads";
+const XHS_UPDATED_ZH = "12月31日 · 本轮新增 0 条已核、2 条有封面待核";
 const XHS_NOTE_ZH = "发布窗口 2026 年 10 月 10–11 月 19 日（首发扩窗保留）。严窗 11/16–11/19 已核到芥末机器《选择你的冰箱藏身之处》6afa6554000000001603d4ec（11/16 10:07，展示 2 万赞），但同系列货架上已有 2 张，本批 withheld，不上架。这是 completed find + withheld，不是本窗 0 过线，也不是已确认无新。无登录复检遇 300031，不能据此断言笔记已删除，也不绕过。既有 14 条保留。";
 const XHS_NOTE = "Publish window Oct 10–Nov 19, 2026 (inaugural widen kept). The strict Nov 16–19 window found 芥末机器 “Choose your fridge hiding place” 6afa6554000000001603d4ec (Nov 16 10:07, display 20K likes), but the same series already has 2 cards on the shelf, so it is withheld and not added. That is a completed find + withhold, not a zero-hit window, and not a confirmed zero. An unauthenticated 300031 later does not prove the note was deleted; no login bypass. 14 existing rows kept.";
 const XHS_TREND_DATE = "2026-12-05";
@@ -17463,14 +17463,214 @@ const FILMMAKERS =
 /* ===== AI TUTORIALS (v23) · APPEND ONLY: merge new tutorials by id, never delete rows.
    Each refresh: add ~10 most-viewed AI filmmaking / AI video-making tutorials (any platform),
    rewrite TREND_TUTORIAL*, set batch/addedAt. Covers: img/tut_<videoId>.jpg ===== */
-const TUT_UPDATED = "Dec 29 · 5 verified production tutorials added";
-const TUT_UPDATED_ZH = "12月29日 · 新增5条已核制作教程，具体章节见卡片";
+const TUT_UPDATED = "Dec 31 · 5 verified + 0 illustrated pending + 0 cover-missing leads";
+const TUT_UPDATED_ZH = "12月31日 · 本轮新增 5 条已核、0 条有封面待核";
 const TUT_LATEST_BATCH = "2026-12-29";
 const TREND_TUTORIAL_DATE = "2026-12-05";
 const TREND_TUTORIAL_ZH = "目标窗口 2026-12-02 23:50–12-05（北京时间）。X 补入 1 条完整制作流程幕后（标注合作推广）。YouTube 教程候选下载遇登录墙，未审片；另有 3 条 X 候选因内容太薄或属工具广告未收。未达 5 条。";
 const TREND_TUTORIAL = "Target window Dec 2 23:50–Dec 5 (Beijing time). One full-pipeline BTS from X added as a seven-day backfill (collaboration/promo caveat stated). YouTube tutorial candidates hit the sign-in wall and were not reviewed; 3 other X candidates were too thin or tool ads. Short of 5.";
 const TUTORIALS = 
 [
+  {
+    "platform": "YouTube",
+    "date": "Dec 30, 2026",
+    "publishedAt": "2026-12-30T21:01:59+08:00",
+    "url": "https://www.youtube.com/watch?v=F3Iu_DtAhSM",
+    "title": "GPT Ada vs Claude Opus 5.6: code-based filmmaking",
+    "titleZh": "GPT Ada 与 Claude Opus 5.6：Blender 代码影像制作",
+    "views": "19,606",
+    "viewsRaw": 19606,
+    "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=F3Iu_DtAhSM",
+    "metricsAt": "2026-12-31T02:29:59Z",
+    "tags": [
+      "Procedural 3D pipeline"
+    ],
+    "creator": "Higgsfield Animation",
+    "level": "pro",
+    "topicZh": "程序化 3D 管线",
+    "topicEn": "Procedural 3D pipeline",
+    "learnZh": "官方章节给出 4:14 MCP连接、4:46 场景、5:32 纹理、5:50 动作参考、6:38 渲染；7:06 起另一个 Opus 5.6 拳击案例（12:52 布料、15:06 剪辑和音效）。作者称 VEIL 使用 GPT Ada；另以 HappyWan/Kling 4.5 为动作参考，不是纯视频生成。文件及提示词入口附原视频，厂商官方推广。 依据作者原始简介/章节，未独立逐章听核。",
+    "learnEn": "Official chapters detail MCP connection (4:14), scene (4:46), texture (5:32), motion reference (5:50), render (6:38), and a separate Opus 5.6 boxing case (7:06) including cloth simulation (12:52) and edit/SFX (15:06). Creator credits GPT Ada for VEIL; HappyWan/Kling 4.5 motion references support the pipeline. Vendor tutorial with files and prompts linked. Based on creator description and chapters; no independent full audio review.",
+    "dimensions": [
+      3840,
+      2160
+    ],
+    "likes": "N/A",
+    "comments": "N/A",
+    "duration": "16:20",
+    "windowType": "72-hour",
+    "batch": "2026-12-31",
+    "addedAt": "2026-12-31T02:30:41Z",
+    "flagZh": "本批新增",
+    "flag": "New this update",
+    "coverSource": "https://i.ytimg.com/vi/F3Iu_DtAhSM/maxresdefault.jpg",
+    "id": "yt_F3Iu_DtAhSM",
+    "orientation": "landscape",
+    "whyZh": "官方章节给出 4:14 MCP连接、4:46 场景、5:32 纹理、5:50 动作参考、6:38 渲染；7:06 起另一个 Opus 5.6 拳击案例（12:52 布料、15:06 剪辑和音效）。作者称 VEIL 使用 GPT Ada；另以 HappyWan/Kling 4.5 为动作参考，不是纯视频生成。文件及提示词入口附原视频，厂商官方推广。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 3840×2160，16:20，12月31日原页观看 19,606。",
+    "whyEn": "Official chapters detail MCP connection (4:14), scene (4:46), texture (5:32), motion reference (5:50), render (6:38), and a separate Opus 5.6 boxing case (7:06) including cloth simulation (12:52) and edit/SFX (15:06). Creator credits GPT Ada for VEIL; HappyWan/Kling 4.5 motion references support the pipeline. Vendor tutorial with files and prompts linked. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 3840×2160, 16:20; 19,606 native watch-page views on Dec 31.",
+    "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-f40ff7f6783a.jpg",
+    "coverVerifiedAt": "2026-12-31T02:30:41Z"
+  },
+  {
+    "platform": "YouTube",
+    "date": "Dec 30, 2026",
+    "publishedAt": "2026-12-30T18:00:37+08:00",
+    "url": "https://www.youtube.com/watch?v=AXJh58ABgdk",
+    "title": "Magnific Illusion: preserve motion while replacing characters",
+    "titleZh": "Magnific Illusion：替换角色同时保留原镜头动作",
+    "views": "8,028",
+    "viewsRaw": 8028,
+    "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=AXJh58ABgdk",
+    "metricsAt": "2026-12-31T02:29:59Z",
+    "tags": [
+      "Character replacement / Shot continuity"
+    ],
+    "creator": "Thomas Creates",
+    "level": "pro",
+    "topicZh": "角色替换／镜头连续性",
+    "topicEn": "Character replacement / Shot continuity",
+    "learnZh": "作者示范 Creative 模式换服饰、同一骑马镜头的多角色版本，以及 Precision 模式与 Lip Sync 更换同镜两位演员；GPT 2.6 参考图、Seedance 2.5 原视频。关注原运动、摄影机和背景的保存。Magnific 赞助。 依据作者原始简介/章节，未独立逐章听核。",
+    "learnEn": "Creator details wardrobe changes in Creative mode, alternate characters from one riding clip, and Precision/Lip Sync replacement of two actors. GPT 2.6 reference sheets and Seedance 2.5 source clips. Focus on retaining movement, camera and background; sponsored by Magnific. Based on creator description and chapters; no independent full audio review.",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "likes": "N/A",
+    "comments": "N/A",
+    "duration": "15:30",
+    "windowType": "72-hour",
+    "batch": "2026-12-31",
+    "addedAt": "2026-12-31T02:30:41Z",
+    "flagZh": "本批新增",
+    "flag": "New this update",
+    "coverSource": "https://i.ytimg.com/vi/AXJh58ABgdk/maxresdefault.jpg",
+    "id": "yt_AXJh58ABgdk",
+    "orientation": "landscape",
+    "whyZh": "作者示范 Creative 模式换服饰、同一骑马镜头的多角色版本，以及 Precision 模式与 Lip Sync 更换同镜两位演员；GPT 2.6 参考图、Seedance 2.5 原视频。关注原运动、摄影机和背景的保存。Magnific 赞助。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 1920×1080，15:30，12月31日原页观看 8,028。",
+    "whyEn": "Creator details wardrobe changes in Creative mode, alternate characters from one riding clip, and Precision/Lip Sync replacement of two actors. GPT 2.6 reference sheets and Seedance 2.5 source clips. Focus on retaining movement, camera and background; sponsored by Magnific. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 1920×1080, 15:30; 8,028 native watch-page views on Dec 31.",
+    "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-5a5be9def8a7.jpg",
+    "coverVerifiedAt": "2026-12-31T02:30:41Z"
+  },
+  {
+    "platform": "YouTube",
+    "date": "Dec 29, 2026",
+    "publishedAt": "2026-12-29T23:13:29+08:00",
+    "url": "https://www.youtube.com/watch?v=gAdMoQnENs4",
+    "title": "Make a Wish: four-cut review and director feedback",
+    "titleZh": "《Make a Wish》：四轮动画修改与导演反馈",
+    "views": "46,247",
+    "viewsRaw": 46247,
+    "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=gAdMoQnENs4",
+    "metricsAt": "2026-12-31T02:29:59Z",
+    "tags": [
+      "Animation production / Cut iteration"
+    ],
+    "creator": "Higgsfield Animation",
+    "level": "pro",
+    "topicZh": "动画制作／反复审片",
+    "topicEn": "Animation production / Cut iteration",
+    "learnZh": "官方章节含 0:59 剧本、1:26–6:32 人物与场景、7:35 Montage Desk Skill、9:03 初剪、10:18 导演反馈、11:58 光线与逃跑、14:44 重做追逐、16:47 跨四版统一修改。适合学习导演反馈循环，不是“一键 AI”效果宣传；厂商官方教程。 依据作者原始简介/章节，未独立逐章听核。",
+    "learnEn": "Official chapters cover script (0:59), character/location designs (1:26–6:32), Montage Desk (7:35), first cut (9:03), notes (10:18), lighting/escape fixes (11:58), chase revision (14:44), and a cross-cut fix (16:47). Learn the review loop; vendor-produced workflow. Based on creator description and chapters; no independent full audio review.",
+    "dimensions": [
+      3840,
+      2160
+    ],
+    "likes": "N/A",
+    "comments": "N/A",
+    "duration": "17:40",
+    "windowType": "72-hour",
+    "batch": "2026-12-31",
+    "addedAt": "2026-12-31T02:30:41Z",
+    "flagZh": "本批新增",
+    "flag": "New this update",
+    "coverSource": "https://i.ytimg.com/vi/gAdMoQnENs4/maxresdefault.jpg",
+    "id": "yt_gAdMoQnENs4",
+    "orientation": "landscape",
+    "whyZh": "官方章节含 0:59 剧本、1:26–6:32 人物与场景、7:35 Montage Desk Skill、9:03 初剪、10:18 导演反馈、11:58 光线与逃跑、14:44 重做追逐、16:47 跨四版统一修改。适合学习导演反馈循环，不是“一键 AI”效果宣传；厂商官方教程。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 3840×2160，17:40，12月31日原页观看 46,247。",
+    "whyEn": "Official chapters cover script (0:59), character/location designs (1:26–6:32), Montage Desk (7:35), first cut (9:03), notes (10:18), lighting/escape fixes (11:58), chase revision (14:44), and a cross-cut fix (16:47). Learn the review loop; vendor-produced workflow. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 3840×2160, 17:40; 46,247 native watch-page views on Dec 31.",
+    "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-e6c579656f08.jpg",
+    "coverVerifiedAt": "2026-12-31T02:30:41Z"
+  },
+  {
+    "platform": "YouTube",
+    "date": "Dec 31, 2026",
+    "publishedAt": "2026-12-31T00:18:45+08:00",
+    "url": "https://www.youtube.com/watch?v=6ft1RlMjpmI",
+    "title": "Five-model video benchmark: realism, acting and motion",
+    "titleZh": "五大视频模型：按真实感、表演和运动进行同题测试",
+    "views": "4,060",
+    "viewsRaw": 4060,
+    "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=6ft1RlMjpmI",
+    "metricsAt": "2026-12-31T02:29:59Z",
+    "tags": [
+      "Shot tests / Model evaluation"
+    ],
+    "creator": "JSFILMZ",
+    "level": "pro",
+    "topicZh": "镜头测试／模型评估",
+    "topicEn": "Shot tests / Model evaluation",
+    "learnZh": "作者通过 Claude 与 Higgsfield MCP 建立测试评分表（3:50），按电影质感（4:18）、物理模拟（24:09）、表演和口型（25:03）、代码到视频（27:16）等类别比较五种模型。评分是作者实验并非独立通用排名；含 Higgsfield 推广。 依据作者原始简介/章节，未独立逐章听核。",
+    "learnEn": "Creator uses Claude and Higgsfield MCP to build a scorecard (3:50), testing five video models for cinematic realism (4:18), physics (24:09), acting/lip sync (25:03), and code-to-video (27:16). Creator-specific test, not a universal independent ranking; promotion disclosed. Based on creator description and chapters; no independent full audio review.",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "likes": "N/A",
+    "comments": "N/A",
+    "duration": "31:02",
+    "windowType": "72-hour",
+    "batch": "2026-12-31",
+    "addedAt": "2026-12-31T02:30:41Z",
+    "flagZh": "本批新增",
+    "flag": "New this update",
+    "coverSource": "https://i.ytimg.com/vi/6ft1RlMjpmI/maxresdefault.jpg",
+    "id": "yt_6ft1RlMjpmI",
+    "orientation": "landscape",
+    "whyZh": "作者通过 Claude 与 Higgsfield MCP 建立测试评分表（3:50），按电影质感（4:18）、物理模拟（24:09）、表演和口型（25:03）、代码到视频（27:16）等类别比较五种模型。评分是作者实验并非独立通用排名；含 Higgsfield 推广。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 1920×1080，31:02，12月31日原页观看 4,060。",
+    "whyEn": "Creator uses Claude and Higgsfield MCP to build a scorecard (3:50), testing five video models for cinematic realism (4:18), physics (24:09), acting/lip sync (25:03), and code-to-video (27:16). Creator-specific test, not a universal independent ranking; promotion disclosed. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 1920×1080, 31:02; 4,060 native watch-page views on Dec 31.",
+    "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-48cdf39b46ba.jpg",
+    "coverVerifiedAt": "2026-12-31T02:30:41Z"
+  },
+  {
+    "platform": "YouTube",
+    "date": "Dec 29, 2026",
+    "publishedAt": "2026-12-29T16:22:29+08:00",
+    "url": "https://www.youtube.com/watch?v=WIL8H4kVYSM",
+    "title": "Six-panel doodle to a finished New Year AI short",
+    "titleZh": "从六格手绘分镜到新年 AI 短片",
+    "views": "52,664",
+    "viewsRaw": 52664,
+    "metricsSrc": "YouTube public player 2026-12-31: https://www.youtube.com/watch?v=WIL8H4kVYSM",
+    "metricsAt": "2026-12-31T02:29:59Z",
+    "tags": [
+      "Storyboard / Budget planning"
+    ],
+    "creator": "동네형들 Area bro",
+    "level": "pro",
+    "topicZh": "分镜／预算规划",
+    "topicEn": "Storyboard / Budget planning",
+    "learnZh": "韩语实操，作者公开六格手绘分镜与 480p 草稿（3:13）、Seedance 2.6 六镜（5:03）、Flash 快镜（6:17）、CapCut 剪辑（7:51）、费用记录（9:25）。作者自报约45分钟、共7,174积分，不能保证其他项目同价；CapCut 付费推广。 依据作者原始简介/章节，未独立逐章听核。",
+    "learnEn": "Korean-language practical case: six-panel doodle, 480p drafts (3:13), six shots with Seedance 2.6 (5:03), Flash fast shots (6:17), CapCut edit (7:51), and tracked cost (9:25). Creator reports about 45 minutes and 7,174 credits; not a universal quote. Paid CapCut collaboration. Based on creator description and chapters; no independent full audio review.",
+    "dimensions": [
+      3840,
+      2160
+    ],
+    "likes": "N/A",
+    "comments": "N/A",
+    "duration": "11:36",
+    "windowType": "72-hour",
+    "batch": "2026-12-31",
+    "addedAt": "2026-12-31T02:30:41Z",
+    "flagZh": "本批新增",
+    "flag": "New this update",
+    "coverSource": "https://i.ytimg.com/vi/WIL8H4kVYSM/maxresdefault.jpg",
+    "id": "yt_WIL8H4kVYSM",
+    "orientation": "landscape",
+    "whyZh": "韩语实操，作者公开六格手绘分镜与 480p 草稿（3:13）、Seedance 2.6 六镜（5:03）、Flash 快镜（6:17）、CapCut 剪辑（7:51）、费用记录（9:25）。作者自报约45分钟、共7,174积分，不能保证其他项目同价；CapCut 付费推广。 依据作者原始简介/章节，未独立逐章听核。 72小时内；原页实际视频流 3840×2160，11:36，12月31日原页观看 52,664。",
+    "whyEn": "Korean-language practical case: six-panel doodle, 480p drafts (3:13), six shots with Seedance 2.6 (5:03), Flash fast shots (6:17), CapCut edit (7:51), and tracked cost (9:25). Creator reports about 45 minutes and 7,174 credits; not a universal quote. Paid CapCut collaboration. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 3840×2160, 11:36; 52,664 native watch-page views on Dec 31.",
+    "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-8f242d9d569a.jpg",
+    "coverVerifiedAt": "2026-12-31T02:30:41Z"
+  },
   {
     "platform": "YouTube",
     "date": "Dec 29, 2026",
