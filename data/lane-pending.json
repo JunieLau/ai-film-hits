@@ -4374,6 +4374,57 @@
         "duration": null,
         "dimensions": null
       }
+    },
+    {
+      "id": "7724549652493634858",
+      "titleZh": "《生死簿》上",
+      "titleEn": "Shengsi Bu, Part 1",
+      "url": "https://www.douyin.com/video/7724549652493634858",
+      "noteZh": "新增 · 待核验。12月29日大西发布《生死簿》上，精选镜像播放约355万，分享页点赞约18.5万。封面与少量抽样帧有国风奇幻成片感，但正片文件不完整，且作者按“每集”表述，上下集关系未核清，故只作待核验。",
+      "noteEn": "New · pending verification. Daxi posted 《生死簿》上 on 29 Dec. Jingxuan-mirror plays are about 3.55M and share-page likes about 185k. The cover and three sampled frames look like a cinematic Chinese-fantasy piece, but the downloaded video was partial and the caption treats it as an episode (上, 每集), so it stays pending.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-29T10:37:51+08:00",
+      "metricsEvidence": {
+        "source": "jingxuan.douyin.com mirror plays; iesdouyin share-page likes; not the official Douyin page",
+        "url": "https://www.douyin.com/video/7724549652493634858",
+        "observedDate": "2027-01-01",
+        "views": 3549949,
+        "likes": 184530,
+        "comments": 2057,
+        "shares": 47926
+      },
+      "cardMeta": {
+        "date": "2026-12-29",
+        "dateBasis": "published",
+        "checkedDate": "2027-01-01",
+        "typeZh": "国风奇幻",
+        "typeEn": "Chinese fantasy",
+        "author": "大西",
+        "metrics": [
+          {
+            "labelZh": "播放",
+            "labelEn": "Views",
+            "value": 3549949
+          },
+          {
+            "labelZh": "点赞",
+            "labelEn": "Likes",
+            "value": 184530
+          },
+          {
+            "labelZh": "评论",
+            "labelEn": "Comments",
+            "value": 2057
+          }
+        ],
+        "sourceZh": "精选镜像播放、分享页点赞（非抖音官方页原生）",
+        "sourceEn": "Jingxuan mirror plays and share-page likes, not official Douyin page",
+        "duration": "9:38",
+        "dimensions": null
+      },
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin-20270101-7724549652493634858.jpg",
+      "coverCredit": "Same-work poster from the original post"
     }
   ],
   "douyin_series": [
@@ -6928,6 +6979,84 @@
         "duration": null,
         "dimensions": null
       }
+    },
+    {
+      "id": "7722800753244376088",
+      "titleZh": "月照卿卿入梦来",
+      "titleEn": "月照卿卿入梦来",
+      "url": "https://hongguoduanju.com/detail?series_id=7722800753244376088",
+      "noteZh": "新增 · 待核验。红果官方上线日2026-12-30，新剧榜第22，红果热度4782万（非抖音播放），8.3分。官方海报完整。评论称建模好看，但未抽看成片镜头，故待核验。",
+      "noteEn": "New · pending verification. Hongguo official release date 2026-12-30, new-chart #22, Hongguo heat 47.82M (not Douyin plays), score 8.3. Official poster saved. Reviews praise the modeling, but no episode frames were reviewed, so this stays pending.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-30",
+      "metricsEvidence": {
+        "source": "Hongguo official chart and detail page; Hongguo heat, not Douyin plays",
+        "url": "https://hongguoduanju.com/detail?series_id=7722800753244376088",
+        "observedDate": "2027-01-01",
+        "heat": 47820000,
+        "rank": 22
+      },
+      "cardMeta": {
+        "date": "2026-12-30",
+        "dateBasis": "hongguo",
+        "checkedDate": "2027-01-01",
+        "typeZh": "AI 短剧",
+        "typeEn": "AI short drama",
+        "author": "制作方未披露",
+        "metrics": [
+          {
+            "labelZh": "红果热度",
+            "labelEn": "Hongguo heat",
+            "value": 47820000
+          }
+        ],
+        "sourceZh": "红果官方榜单 · 非抖音指标",
+        "sourceEn": "Official Hongguo chart; not Douyin metrics",
+        "duration": null,
+        "dimensions": null
+      },
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-20270101-7722800753244376088.jpg",
+      "coverCredit": "红果官方同剧海报"
+    },
+    {
+      "id": "7722111265887243289",
+      "titleZh": "柜中眼",
+      "titleEn": "柜中眼",
+      "url": "https://hongguoduanju.com/detail?series_id=7722111265887243289",
+      "noteZh": "新增 · 待核验。红果官方上线日2026-12-27，属12-25至12-28回补。新剧榜第38，红果热度4659万（非抖音播放）。悬疑独居设定，评论总体正面但有脸模问题。未抽看成片，故待核验。",
+      "noteEn": "New · pending verification. Hongguo official release 2026-12-27, backfill window. New-chart #38, Hongguo heat 46.59M (not Douyin plays). Suspense premise; reviews mostly positive, with one face-model complaint. No episode frames reviewed, so pending.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-27",
+      "metricsEvidence": {
+        "source": "Hongguo official chart and detail page; Hongguo heat, not Douyin plays",
+        "url": "https://hongguoduanju.com/detail?series_id=7722111265887243289",
+        "observedDate": "2027-01-01",
+        "heat": 46590000,
+        "rank": 38
+      },
+      "cardMeta": {
+        "date": "2026-12-27",
+        "dateBasis": "hongguo",
+        "checkedDate": "2027-01-01",
+        "typeZh": "AI 短剧",
+        "typeEn": "AI short drama",
+        "author": "制作方未披露",
+        "metrics": [
+          {
+            "labelZh": "红果热度",
+            "labelEn": "Hongguo heat",
+            "value": 46590000
+          }
+        ],
+        "sourceZh": "红果官方榜单 · 非抖音指标",
+        "sourceEn": "Official Hongguo chart; not Douyin metrics",
+        "duration": null,
+        "dimensions": null
+      },
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/douyin_series-20270101-7722111265887243289.jpg",
+      "coverCredit": "红果官方同剧海报"
     }
   ],
   "tiktok": [
@@ -11729,60 +11858,6 @@
     }
   ],
   "instagram": [
-    {
-      "id": "instagram:DhleoBiM8y4",
-      "titleZh": "《SHADOW TAG》｜影踏み",
-      "titleEn": "SHADOW TAG",
-      "url": "https://www.instagram.com/reel/DhleoBiM8y4/",
-      "noteZh": "Instagram原帖嵌入原生快照（12/31）：324,255播放、33,817赞、146评论。女孩必须踩住影子来限制某种存在的移动；日本语音、英文字幕，作者明确为原创短片。 首发日期来自PicMany第三方同帖记录（时分待核）；完整审片与分享待核。",
-      "noteEn": "Native Instagram embed snapshot, Dec 31: 324,255 views, 33,817 likes, 146 comments. The girl must stay on its shadow to keep something from moving; Japanese audio with English subtitles. Creator credits an original short. Publication day from PicMany third-party same-post record; precise timestamp, full review and shares pending.",
-      "seenAt": "2026-12-31T02:30:41Z",
-      "validUntil": "2027-01-05T16:00:00Z",
-      "publishedDate": "2026-12-30",
-      "metricsEvidence": {
-        "source": "Native Instagram public embed",
-        "url": "https://www.instagram.com/reel/DhleoBiM8y4/embed/",
-        "observedAt": "2026-12-31T02:27:25Z",
-        "views": 324255,
-        "likes": 33817,
-        "comments": 146
-      },
-      "coverSource": "https://scontent-sin6-3.cdninstagram.com/v/t51.82787-15/983002631_1913132369870801_729470496575647496_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=1&ig_cache_key=NDA2Mzc4ODkzMDU5MzcwNTE0NDE5MTMxMzIzNTk4NzA4MDI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEwODAuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=F0Cad1E4lPoQ7kNvwGXFFSC&_nc_oc=AdprZmU5vyRGYf6al5ZsUwG-r6wki2CQQ5-LxBtUo0lTdfTOMNUCB5P7wK-8_o50TJ1cCytmc3MWMR7KvAtNtE31&_nc_zt=23&_nc_ht=scontent-sin6-3.cdninstagram.com&_nc_gid=d-OZxGTDnOrbWDsAlSk0vg&_nc_ss=7f30f&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQblmVhv2VT6jt7nj6HRxy5Y84udxBPuig43dNdLXkyJlw&oe=6B3BA0CF",
-      "coverEvidenceUrl": "https://www.instagram.com/reel/DhleoBiM8y4/embed/",
-      "coverCredit": "Native public embed same-post display image, JPEG downloaded and visually checked",
-      "cardMeta": {
-        "date": "2026-12-30",
-        "dateBasis": "published",
-        "checkedDate": "2026-12-31",
-        "typeZh": "黑暗幻想动画",
-        "typeEn": "Dark fantasy anime",
-        "author": "@kagefumistudio",
-        "metrics": [
-          {
-            "labelZh": "播放",
-            "labelEn": "Views",
-            "value": 324255
-          },
-          {
-            "labelZh": "点赞",
-            "labelEn": "Likes",
-            "value": 33817
-          },
-          {
-            "labelZh": "评论",
-            "labelEn": "Comments",
-            "value": 146
-          }
-        ],
-        "sourceZh": "原平台公开嵌入数据；日期第三方",
-        "sourceEn": "Native public embed metrics; day from third party",
-        "duration": "1:30",
-        "dimensions": "1080×1920"
-      },
-      "dateEvidenceUrl": "https://picmany.com/reel/DhleoBiM8y4",
-      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/instagram-20261231-f5ab8ae3f721.jpg",
-      "coverVerifiedAt": "2026-12-31T02:30:41Z"
-    },
     {
       "id": "instagram:Dhi4FAouZak",
       "titleZh": "《OVERLOAD》｜电梯超载",
@@ -18636,6 +18711,94 @@
         "duration": null,
         "dimensions": null
       }
+    },
+    {
+      "id": "reddit:1yw0osd",
+      "titleZh": "《Sleeping family》",
+      "titleEn": "Sleeping family",
+      "url": "https://www.reddit.com/r/aivideo/comments/1yw0osd/sleeping_family/",
+      "noteZh": "新增 · 待核验。Orichalchem 在 r/aivideo 发布的 45 秒横屏《Sleeping family》，原生分数 2872。只看到官方预览：卧室、熟睡的家人和监视器。成片是否为完整电影感短片尚未抽帧确认。",
+      "noteEn": "New · pending verification. A 45-second landscape post, “Sleeping family,” by Orichalchem on r/aivideo, native score 2872. Only the official preview was reviewed: a bedroom, a sleeping family and a monitor. Sampled-frame craft review is missing, so this is not verified.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-29T07:49:00+08:00",
+      "metricsEvidence": {
+        "source": "Reddit public post JSON via WebFetch (native score)",
+        "url": "https://www.reddit.com/r/aivideo/comments/1yw0osd/sleeping_family/",
+        "observedAt": "2027-01-01T23:29:00+08:00",
+        "score": 2872,
+        "comments": 66
+      },
+      "cardMeta": {
+        "date": "2026-12-29",
+        "dateBasis": "published",
+        "checkedDate": "2027-01-01",
+        "typeZh": "AI 视频",
+        "typeEn": "AI video",
+        "author": "u/Orichalchem",
+        "metrics": [
+          {
+            "labelZh": "分数",
+            "labelEn": "Score",
+            "value": 2872
+          },
+          {
+            "labelZh": "评论",
+            "labelEn": "Comments",
+            "value": 66
+          }
+        ],
+        "sourceZh": "Reddit 原帖公开 JSON（原生分数）",
+        "sourceEn": "Native Reddit public post JSON",
+        "duration": "0:45",
+        "dimensions": "1280x720"
+      },
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/reddit-20270101-1yw0osd.jpg",
+      "coverCredit": "Official Reddit preview image, saved as JPEG"
+    },
+    {
+      "id": "reddit:1yvz7ob",
+      "titleZh": "《Last Call: A Tsunami Chase》",
+      "titleEn": "Last Call: A Tsunami Chase Made with Kling",
+      "url": "https://www.reddit.com/r/aivideo/comments/1yvz7ob/last_call_a_tsunami_chase_made_with_kling/",
+      "noteZh": "新增 · 待核验。AthleteEducational63 发布的 76 秒宽银幕《Last Call: A Tsunami Chase》，帖文写明 Kling，原生分数 873。官方预览是城市街道上的红衣人物。评论提到这像影片片段。追逐场面未抽帧，工艺审核缺失。",
+      "noteEn": "New · pending verification. A 76-second widescreen post, “Last Call: A Tsunami Chase Made with Kling,” by AthleteEducational63, native score 873. The official preview is a woman in red on a city street. Comments treat it as a movie excerpt. Chase frames were not sampled, so craft review is missing.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-29T06:44:00+08:00",
+      "metricsEvidence": {
+        "source": "Reddit public post JSON via WebFetch (native score)",
+        "url": "https://www.reddit.com/r/aivideo/comments/1yvz7ob/last_call_a_tsunami_chase_made_with_kling/",
+        "observedAt": "2027-01-01T23:29:00+08:00",
+        "score": 873,
+        "comments": 188
+      },
+      "cardMeta": {
+        "date": "2026-12-29",
+        "dateBasis": "published",
+        "checkedDate": "2027-01-01",
+        "typeZh": "AI 视频",
+        "typeEn": "AI video",
+        "author": "u/AthleteEducational63",
+        "metrics": [
+          {
+            "labelZh": "分数",
+            "labelEn": "Score",
+            "value": 873
+          },
+          {
+            "labelZh": "评论",
+            "labelEn": "Comments",
+            "value": 188
+          }
+        ],
+        "sourceZh": "Reddit 原帖公开 JSON（原生分数）",
+        "sourceEn": "Native Reddit public post JSON",
+        "duration": "1:16",
+        "dimensions": "1280x546"
+      },
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/reddit-20270101-1yvz7ob.jpg",
+      "coverCredit": "Official Reddit preview image, saved as JPEG"
     }
   ],
   "filmmakers": [
@@ -20479,6 +20642,180 @@
         "duration": null,
         "dimensions": null
       }
+    },
+    {
+      "id": "filmmaker:kagefumistudio",
+      "titleZh": "KAGEFUMI",
+      "titleEn": "KAGEFUMI",
+      "url": "https://www.instagram.com/kagefumistudio/",
+      "noteZh": "新增 · 待核验（未排名）。窗口内连续发布原创 BRAMWELL 恐怖动画短片，Instagram 公开主页约 7.8 万粉丝。未在电影人名录或待核验电影人中。建议放在底部未排名待核验区。 待核：Follower count is below the directory’s 100,000 reference. Not proposed as a ranked verified addition.",
+      "noteEn": "New · pending verification (unranked). Released original BRAMWELL horror-anime shorts inside the window. Public Instagram profile embed shows 78,110 followers. Not in the filmmaker directory or pending filmmakers. Propose for the bottom unranked pending area. Missing: Follower count is below the directory’s 100,000 reference. Not proposed as a ranked verified addition.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-29T04:13:46+08:00",
+      "cardMeta": {
+        "date": "2026-12-29",
+        "dateBasis": "representative",
+        "checkedDate": "2027-01-01",
+        "typeZh": "待核验电影人",
+        "typeEn": "Pending filmmaker",
+        "author": "KAGEFUMI",
+        "metrics": [],
+        "sourceZh": "Instagram public profile embed followers_count",
+        "sourceEn": "Instagram public profile embed followers_count",
+        "duration": null,
+        "dimensions": null
+      },
+      "evidenceUrls": [
+        "https://www.instagram.com/reel/DhgVSmasJ-c/"
+      ],
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20270101-kagefumistudio.jpg",
+      "coverCredit": "Representative work cover from the 1/1 research package"
+    },
+    {
+      "id": "filmmaker:didi-ok",
+      "titleZh": "Didi OK / Jiaze Li",
+      "titleEn": "Didi OK / Jiaze Li",
+      "url": "https://www.youtube.com/@DiDi_OK_uk",
+      "noteZh": "新增 · 待核验（未排名）。Latent Matinee 记录 2026-12-31 发布的四分钟科幻喜剧《BIKE》，作者 Didi OK / Jiaze Li。YouTube RSS 时间为 2026-12-31 04:07 UTC，即上海 12:07。不在名录。建议底部未排名待核验。 待核：No verified Instagram profile. Follower scale is below 100,000. Craft of the full film was not re-watched here; Latent Matinee describes a 4-minute sci-fi comedy.",
+      "noteEn": "New · pending verification (unranked). Latent Matinee lists the four-minute sci-fi comedy BIKE, released December 31, 2026, by Didi OK / Jiaze Li. Channel RSS time is 2026-12-31 04:07 UTC, 12:07 Shanghai. Not in the directory. Propose bottom unranked pending. Missing: No verified Instagram profile. Follower scale is below 100,000. Craft of the full film was not re-watched here; Latent Matinee describes a 4-minute sci-fi comedy.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-31T12:07:19+08:00",
+      "cardMeta": {
+        "date": "2026-12-31",
+        "dateBasis": "representative",
+        "checkedDate": "2027-01-01",
+        "typeZh": "待核验电影人",
+        "typeEn": "Pending filmmaker",
+        "author": "Didi OK / Jiaze Li",
+        "metrics": [],
+        "sourceZh": "YouTube channel page subscriber text; X profile noted earlier in this research. Instagram handle guesses returned empty ",
+        "sourceEn": "YouTube channel page subscriber text; X profile noted earlier in this research. Instagram handle guesses returned empty shells.",
+        "duration": null,
+        "dimensions": null
+      },
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=etKB8ToOtVU"
+      ],
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20270101-didi-ok.jpg",
+      "coverCredit": "Representative work cover from the 1/1 research package"
+    },
+    {
+      "id": "filmmaker:sssacccade",
+      "titleZh": "sssacccade / Oksana Bakina",
+      "titleEn": "sssacccade / Oksana Bakina",
+      "url": "https://www.instagram.com/sssacccade/",
+      "noteZh": "新增 · 待核验（未排名）。Latent Matinee：Oksana Bakina 的工作室 sssacccade 于 2026-12-31 发布五分钟新年故事《HOME, NOT ALONE》，Higgsfield 付费合作。Instagram @sssacccade 16,407 粉丝。不在名录。建议底部未排名待核验。 待核：16,407 Instagram followers, below 100,000. YouTube views were 7 at check. Full-film review not done.",
+      "noteEn": "New · pending verification (unranked). Latent Matinee: Oksana Bakina’s studio sssacccade released the five-minute New Year’s tale HOME, NOT ALONE on December 31, 2026, a paid Higgsfield partnership. Instagram @sssacccade has 16,407 followers. Not listed. Propose bottom unranked pending. Missing: 16,407 Instagram followers, below 100,000. YouTube views were 7 at check. Full-film review not done.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-31T22:01:48+08:00",
+      "cardMeta": {
+        "date": "2026-12-31",
+        "dateBasis": "representative",
+        "checkedDate": "2027-01-01",
+        "typeZh": "待核验电影人",
+        "typeEn": "Pending filmmaker",
+        "author": "sssacccade / Oksana Bakina",
+        "metrics": [],
+        "sourceZh": "Instagram public profile embed followers_count",
+        "sourceEn": "Instagram public profile embed followers_count",
+        "duration": null,
+        "dimensions": null
+      },
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=fHKUWUud3QQ"
+      ],
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20270101-sssacccade.jpg",
+      "coverCredit": "Representative work cover from the 1/1 research package"
+    },
+    {
+      "id": "filmmaker:allan-ripley",
+      "titleZh": "Allan Ripley / Midnight Monkeys",
+      "titleEn": "Allan Ripley / Midnight Monkeys",
+      "url": "https://www.instagram.com/allanripley/",
+      "noteZh": "新增 · 待核验（未排名）。《LATENT 潜在》十分钟心理科幻动画，YouTube 发布时间 2026-12-29 17:11 PST，即上海 2026-12-30 09:11。频道名 Midnight Monkeys | Allan Ripley 已出现在站内 YouTube 条目，但不在 FILMMAKERS 名录。Instagram @allanripley 仅 263 粉丝。建议底部未排名待核验，不作为已核验新增。 待核：Instagram identity is weak: 263 followers and stale. Not a verified filmmaker profile match beyond the name.",
+      "noteEn": "New · pending verification (unranked). LATENT is a ten-minute psychological sci-fi anime, published 2026-12-29 17:11 PST, 2026-12-30 09:11 Shanghai. The channel name Midnight Monkeys | Allan Ripley already appears on a site YouTube item, but not in the FILMMAKERS directory. Instagram @allanripley has 263 followers. Propose bottom unranked pending, not a verified addition. Missing: Instagram identity is weak: 263 followers and stale. Not a verified filmmaker profile match beyond the name.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-30T09:11:41+08:00",
+      "cardMeta": {
+        "date": "2026-12-30",
+        "dateBasis": "representative",
+        "checkedDate": "2027-01-01",
+        "typeZh": "待核验电影人",
+        "typeEn": "Pending filmmaker",
+        "author": "Allan Ripley / Midnight Monkeys",
+        "metrics": [],
+        "sourceZh": "Instagram public profile embed; profile looks stale (12 posts). YouTube channel about 6.39 thousand subscribers.",
+        "sourceEn": "Instagram public profile embed; profile looks stale (12 posts). YouTube channel about 6.39 thousand subscribers.",
+        "duration": null,
+        "dimensions": null
+      },
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=AYq0jhQBaRM"
+      ],
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20270101-allan-ripley.jpg",
+      "coverCredit": "Representative work cover from the 1/1 research package"
+    },
+    {
+      "id": "filmmaker:shakhnazar-borboev",
+      "titleZh": "Shakhnazar Borboev",
+      "titleEn": "Shakhnazar Borboev",
+      "url": "https://www.youtube.com/watch?v=C9n5c7YO7mU",
+      "noteZh": "新增 · 待核验（未排名）。Higgsfield AI 频道 2026-12-29 发布六分钟科幻恐怖动画《Make a Wish》，Latent Matinee 署导演 Shakhnazar Borboev。发布于上海 2026-12-29 22:21，当时约 36.2 万播放。导演个人账号未核实。建议仅作底部未排名待核验，且不要绑定错误的 Instagram。 待核：Profile/handle and follower count not verified. Do not attach @borboev.",
+      "noteEn": "New · pending verification (unranked). Higgsfield AI published the six-minute sci-fi horror anime Make a Wish on 2026-12-29; Latent Matinee credits director Shakhnazar Borboev. Shanghai time 2026-12-29 22:21; about 361,760 views when checked. The director’s own profile was not verified. Propose bottom unranked pending only, without attaching the unrelated @borboev account. Missing: Profile/handle and follower count not verified. Do not attach @borboev.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2026-12-29T22:21:21+08:00",
+      "cardMeta": {
+        "date": "2026-12-29",
+        "dateBasis": "representative",
+        "checkedDate": "2027-01-01",
+        "typeZh": "待核验电影人",
+        "typeEn": "Pending filmmaker",
+        "author": "Shakhnazar Borboev",
+        "metrics": [],
+        "sourceZh": "Instagram @borboev is a different person (Айбек Борбоев, 223 followers, old posts) and is not treated as this filmmaker.",
+        "sourceEn": "Instagram @borboev is a different person (Айбек Борбоев, 223 followers, old posts) and is not treated as this filmmaker.",
+        "duration": null,
+        "dimensions": null
+      },
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=C9n5c7YO7mU"
+      ],
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20270101-shakhnazar-borboev.jpg",
+      "coverCredit": "Representative work cover from the 1/1 research package"
+    },
+    {
+      "id": "filmmaker:haggar-shoval",
+      "titleZh": "Haggar Shoval",
+      "titleEn": "Haggar Shoval",
+      "url": "https://www.youtube.com/@Haggarshoval",
+      "noteZh": "新增 · 待核验（未排名）。《AVA》七分钟伪纪录片，YouTube 标题为 Flick Festival Version，发布时间 2026-12-31 12:39 PST，即上海 2027-01-01 04:39。Latent Matinee 1 月 1 日建档。不在名录。粉丝很少，建议底部未排名待核验。 待核：Small channel, 8 views at check. Instagram/X profile not verified. Full-film review not done.",
+      "noteEn": "New · pending verification (unranked). AVA is a seven-minute mockumentary; the YouTube title says Flick Festival Version, published 2026-12-31 12:39 PST, 2027-01-01 04:39 Shanghai. Latent Matinee added it on January 1. Not listed. Very small audience; propose bottom unranked pending. Missing: Small channel, 8 views at check. Instagram/X profile not verified. Full-film review not done.",
+      "seenAt": "2027-01-01T15:45:00Z",
+      "validUntil": "2027-01-08T15:45:00Z",
+      "publishedAt": "2027-01-01T04:39:52+08:00",
+      "cardMeta": {
+        "date": "2027-01-01",
+        "dateBasis": "representative",
+        "checkedDate": "2027-01-01",
+        "typeZh": "待核验电影人",
+        "typeEn": "Pending filmmaker",
+        "author": "Haggar Shoval",
+        "metrics": [],
+        "sourceZh": "YouTube channel subscriber text. Instagram guesses returned empty shells.",
+        "sourceEn": "YouTube channel subscriber text. Instagram guesses returned empty shells.",
+        "duration": null,
+        "dimensions": null
+      },
+      "evidenceUrls": [
+        "https://www.youtube.com/watch?v=JNh3b9PxPp4"
+      ],
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/filmmakers-20270101-haggar-shoval.jpg",
+      "coverCredit": "Representative work cover from the 1/1 research package"
     }
   ]
 }
