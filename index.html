@@ -507,7 +507,7 @@
 <footer id="fest-footer"></footer>
 </section>
 
-<script src="data/lane-scan-status.js?v=20270102a"></script>
+<script src="data/lane-scan-status.js?v=20270102b"></script>
 <script>
 /* ===== APPEND ONLY FOREVER: never replace REELS / X_POSTS / REDDIT_POSTS / YT_POSTS / DOUYIN_POSTS / TIKTOK_POSTS / BILIBILI_POSTS / XHS_POSTS wholesale.
    Merge new hits by id (IG shortcode / tweet id / reddit id / youtube video id). Keep older posts.
@@ -23622,7 +23622,7 @@ const tutTileHTML=(r,i)=>`
     <div class="cover">
       ${r.cover?`<img src="${esc(r.cover)}" alt="${esc(r.title||r.id)}" onerror="this.outerHTML='<div class=&quot;placeholder&quot;>No cover</div>'">`:`<div class="placeholder">${esc(r.platform||"")}</div>`}
       <div class="rank">${String(i+1).padStart(2,"0")}</div>
-      <div class="views">${r.platform==="Reddit"?`▲ ${na(r.score)} <small>分</small>`:r.platform==="X"?`▶ ${na(r.views)} <small>曝光</small>`:`▶ ${na(r.views)} <small>播放</small>`}</div>
+      <div class="views">${r.platform==="官方图文 / Guide"?`图文教程 <small>Guide</small>`:r.platform==="Reddit"?`▲ ${na(r.score)} <small>分</small>`:r.platform==="X"?`▶ ${na(r.views)} <small>曝光</small>`:`▶ ${na(r.views)} <small>播放</small>`}</div>
       ${r.batch===TUT_LATEST_BATCH?`<div class="flag">本批新增 · New</div>`:""}
       <div class="play">打开教程 · Open ↗</div>
       <div class="plat">${esc(r.platform||"")}</div>

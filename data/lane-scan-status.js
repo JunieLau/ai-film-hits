@@ -6,7 +6,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、7 条有封面待核",
     "labelEn": "0 verified + 7 illustrated pending + 0 cover-missing leads",
     "detailZh": "仍缺原生热度或独立审片；仅待核。（可看新增距5条差0）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "x": {
     "batch": "2027-01-02",
@@ -14,7 +16,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、5 条有封面待核",
     "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
     "detailZh": "仍缺原生热度或独立审片；仅待核。（可看新增距5条差0）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "reddit": {
     "batch": "2027-01-02",
@@ -22,7 +26,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、0 条有封面待核、4 条封面待补",
     "labelEn": "0 verified + 0 illustrated pending + 4 cover-missing leads",
     "detailZh": "Redlisten weekly snapshots 12 communities available, archive 14 HTTP500. Direct external-preview.redd.it covers returned HTTP403 for five candidates, no retry; one author YouTube same-work still independently recovered. Other four remain HOLD, no native cover. Creator date and complete film review pending. Excluded re-edits/transpositions of existing scenes: Where Is A-A-Ron? and Bad Boys: Star Wars; Touches the Heart repeatedly reposted, premiere unclear; other explicit/recycled clips excluded.（可看新增距5条差5）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 5."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 5.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "youtube": {
     "batch": "2027-01-02",
@@ -30,7 +36,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、0 条有封面待核",
     "labelEn": "0 verified + 0 illustrated pending + 0 cover-missing leads",
     "detailZh": "0 qualifying; candidate watch pages login required, stream formats withheld, independent public official embed returned no player response. No thumbnail used as dimensions. Glu.tv recent additions also included older source uploads; original date check rejected them.（可看新增距5条差5）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 5."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 5.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "douyin": {
     "batch": "2027-01-02",
@@ -38,7 +46,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、5 条有封面待核",
     "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
     "detailZh": "平台原生播放与独立审片未核，第三方点赞不能替代播放。仅待核卡。（可看新增距5条差0）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "douyin_series": {
     "batch": "2027-01-02",
@@ -46,7 +56,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、5 条有封面待核",
     "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
     "detailZh": "制作团队未披露、抖音原生上线和热度及完整独立审片未核；红果数据不作抖音播放，待核。（可看新增距5条差0）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "tiktok": {
     "batch": "2027-01-02",
@@ -54,7 +66,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、5 条有封面待核",
     "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
     "detailZh": "原平台热度及精确首发/审片待核，第三方播放仅两条超过50万，其他低于门槛，均不作已核实爆款。（可看新增距5条差0）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "bilibili": {
     "batch": "2027-01-02",
@@ -62,7 +76,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、5 条有封面待核",
     "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
     "detailZh": "三条原生逐片数据、两条第三方公开快照；全片独立审片待核。（可看新增距5条差0）",
-    "detailEn": "Three native per-video records, two third-party snapshots. Full independent film review pending. Gap to five illustrated: 0."
+    "detailEn": "Three native per-video records, two third-party snapshots. Full independent film review pending. Gap to five illustrated: 0.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "xhs": {
     "batch": "2027-01-02",
@@ -70,7 +86,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、0 条有封面待核",
     "labelEn": "0 verified + 0 illustrated pending + 0 cover-missing leads",
     "detailZh": "Public web search plus AI Card Bao’s Dec27–Jan2 six daily editions. Jan2 two XHS links for same egg-tart girl short-drama (17k and 35k third-party likes), excluded short-drama and duplicate thematic posts. No eligible native verified illustrated films.（可看新增距5条差5）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 5."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 5.",
+    "formalAdded": 0,
+    "formalUrls": []
   },
   "tutorials": {
     "batch": "2027-01-02",
@@ -78,7 +96,11 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 1 条已核、5 条有封面待核",
     "labelEn": "1 verified + 5 illustrated pending + 0 cover-missing leads",
     "detailZh": "1 written official verified + 5 illustrated metadata-verified pending listening/playback, not formal qualification.（可看新增距5条差0）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0.",
+    "formalAdded": 1,
+    "formalUrls": [
+      "https://higgsfield.ai/blog/how-to-master-ai-filmmaking"
+    ]
   },
   "filmmakers": {
     "batch": "2027-01-02",
@@ -86,7 +108,9 @@ const LANE_SCAN_STATUS = Object.freeze({
     "labelZh": "本轮新增 0 条已核、5 条有封面待核",
     "labelEn": "0 verified + 5 illustrated pending + 0 cover-missing leads",
     "detailZh": "All 5 profiles remain pending because no verified native IG follower count and representative IG post stats. All 5 have same-work verified covers and partner/creator sources; no duplicates across archive or pending. Official YT indexed metrics only, no full film reviewed; exact profile links and publication dates included.（可看新增距5条差0）",
-    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0."
+    "detailEn": "New candidates have linked sources; verify outstanding original metrics and review as indicated on each card. Gap to five: 0.",
+    "formalAdded": 0,
+    "formalUrls": []
   }
 });
 
@@ -227,7 +251,6 @@ const LANE_SCAN_STATUS = Object.freeze({
         seen.add(k);
         return true;
       }).sort((a,b) => Date.parse(b.seenAt)-Date.parse(a.seenAt)).slice(0,12);
-      if (!rows.length) continue;
       const heading = lane==="douyin_series"
         ? page.querySelector('.dy-sub[data-sub="series"] .sec-head h2')
         : lane==="douyin" ? page.querySelector('.dy-sub[data-sub="hits"] h1') : page.querySelector("h1");
@@ -235,7 +258,15 @@ const LANE_SCAN_STATUS = Object.freeze({
       jump.type = "button";
       jump.className = "pending-work-jump";
       jump.style.cssText = "cursor:pointer;background:var(--panel);border:1px solid var(--line);color:var(--gold);padding:6px 11px;margin:6px 0;border-radius:8px";
-      if (heading) heading.after(jump);
+      if (heading) {
+        const scan=LANE_SCAN_STATUS[lane];
+        if(scan?.scannedAt){
+          const line=localized(document.createElement("div"),"最近扫描："+formatShanghai(scan.scannedAt)+" · "+scan.labelZh+"。"+scan.detailZh,"Checked: "+formatShanghai(scan.scannedAt)+" · "+scan.labelEn+". "+scan.detailEn);
+          line.className="radar-scan-summary";line.style.cssText="font-size:12px;color:var(--mute);padding:5px 0;line-height:1.6";
+          heading.after(line);line.after(jump);
+        }else heading.after(jump);
+      }
+      if (!rows.length) {jump.hidden=true;continue;}
       const defaultMode = () => sort && typeof getSort === "function" ? getSort(sort) : "new";
       function apply() {
         observer.disconnect();
@@ -248,7 +279,7 @@ const LANE_SCAN_STATUS = Object.freeze({
           const scan=LANE_SCAN_STATUS[lane];
           const isCurrent=r=>scan?.scannedAt&&Date.parse(r.seenAt)===Date.parse(scan.scannedAt);
           const currentIllustrated=illustrated.filter(isCurrent).length,currentMissing=missing.filter(isCurrent).length;
-          const formalNew=[...grid.querySelectorAll("a.tile:not([data-pending-work]) .flag")].filter(el=>el.textContent.includes("本批新增")).length;
+          const formalNew=Number.isInteger(scan?.formalAdded)?scan.formalAdded:[...grid.querySelectorAll("a.tile:not([data-pending-work]) .flag")].filter(el=>el.textContent.includes("本批新增")).length;
           const earlier=fresh.length-currentIllustrated-currentMissing;
           if(currentIllustrated||currentMissing||formalNew) localized(jump,"看本轮新增（"+(formalNew?formalNew+" 条已核，":"")+currentIllustrated+" 条有封面待核"+(currentMissing?"，"+currentMissing+" 条封面待补":"")+(earlier?"；另有 "+earlier+" 条旧待核":"")+"）","This round ("+(formalNew?formalNew+" verified, ":"")+currentIllustrated+" illustrated pending"+(currentMissing?", "+currentMissing+" cover pending":"")+(earlier?"; "+earlier+" prior leads":"")+")");
           else localized(jump,"查看近期待核（"+illustrated.length+" 条有封面"+(missing.length?"，"+missing.length+" 条封面待补":"")+"）","Recent pending ("+illustrated.length+" illustrated"+(missing.length?", "+missing.length+" cover pending":"")+")");
@@ -283,7 +314,8 @@ const LANE_SCAN_STATUS = Object.freeze({
       }
       const observer = new MutationObserver(apply);
       jump.addEventListener("click",()=>{
-        const first=[...grid.querySelectorAll("a.tile:not([data-pending-work]) .flag")].find(el=>el.textContent.includes("本批新增"))?.closest("a")||grid.querySelector("a[data-pending-current]")||grid.querySelector("a[data-pending-work]");
+        const currentFormal=new Set((LANE_SCAN_STATUS[lane]?.formalUrls||[]).map(key));
+        const first=[...grid.querySelectorAll("a.tile:not([data-pending-work])")].find(el=>currentFormal.has(key(el.href)))||grid.querySelector("a[data-pending-current]")||grid.querySelector("a[data-pending-work]");
         (first||grid).scrollIntoView({behavior:"smooth",block:"start"});
       });
       apply();
