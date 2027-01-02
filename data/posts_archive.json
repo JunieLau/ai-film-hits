@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T02:30:41Z",
-  "latestBatch": "2026-12-31",
+  "updatedAt": "2027-01-02T02:58:27Z",
+  "latestBatch": "2027-01-02",
   "note": "Append-only v35b 2026-11-01: Bilibili floor raise (4 soft 52k–203k kept in archive as removed_engagement; +4 craft); Douyin views+covers from jingxuan (18.1M / 10.8M / 7.8M). Prior hits kept. v35c 2026-11-01c: TikTok +3 (7682921175172828423, 7689674827648535839, 7684077290174598418) inaugural widen Sep 8–Nov 1; floors unchanged; covers src/img/tt_*.jpg. v36 2026-11-01d: Douyin subsection 最火AI短剧系列 TOP10 (DataEye Sep deltas + covers); craft DOUYIN_POSTS unchanged; series kept out of craft floor.",
   "instagram": [
     {
@@ -16631,6 +16631,42 @@
       "whyEn": "Korean-language practical case: six-panel doodle, 480p drafts (3:13), six shots with Seedance 2.6 (5:03), Flash fast shots (6:17), CapCut edit (7:51), and tracked cost (9:25). Creator reports about 45 minutes and 7,174 credits; not a universal quote. Paid CapCut collaboration. Based on creator description and chapters; no independent full audio review. Within 72 hours; native video stream 3840×2160, 11:36; 52,664 native watch-page views on Dec 31.",
       "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20261231-8f242d9d569a.jpg",
       "coverVerifiedAt": "2026-12-31T02:30:41Z"
+    },
+    {
+      "id": "higgsfield-master-film-2027",
+      "creator": "Higgsfield",
+      "platform": "官方图文 / Guide",
+      "url": "https://higgsfield.ai/blog/how-to-master-ai-filmmaking",
+      "date": "Dec 28, 2026",
+      "publishedAt": "2026-12-28",
+      "datePrecision": "day",
+      "title": "How to Master AI Filmmaking in 2027: From Script to Final Cut",
+      "titleZh": "Cinema Studio 4.0 六步电影制作",
+      "topicZh": "专业图文工作流",
+      "topicEn": "Professional written workflow",
+      "learnZh": "官方图文实作，以蓝调时刻海滨车站10秒三镜头为例，逐步展示脚本、角色/场景参考、分镜、设置、声音与修复，提供实际原始提示和参数；价格仅为文中示例。",
+      "learnEn": "Official written walkthrough of a 10-second, three-shot seaside station scene, covering script, references, storyboards, camera settings, sound, fixes and actual prompts. Pricing is illustrative at publication.",
+      "tags": [
+        "Professional workflow",
+        "Storyboard",
+        "Camera settings"
+      ],
+      "metricsSrc": "https://higgsfield.ai/blog/how-to-master-ai-filmmaking · 未公布阅读量 / readership undisclosed",
+      "metricsAt": "2027-01-02T02:56:36.521739+00:00",
+      "views": "N/A",
+      "viewsRaw": null,
+      "likes": "N/A",
+      "comments": "N/A",
+      "duration": "图文 / Guide",
+      "level": "pro",
+      "windowType": "7-day-backfill",
+      "cover": "https://junielau.com/ai-film-hits/data/pending-covers/tutorials-20270102-a9458953ade4.jpg",
+      "coverSource": "https://cdn.sanity.io/images/s479xw3z/production/9e6d5da4d856c8d69bf5a7c56e91dfcecfef9e7c-2720x1536.png?w=1000&fm=jpg&q=82",
+      "coverVerifiedAt": "2027-01-02T02:58:27Z",
+      "batch": "2027-01-02",
+      "addedAt": "2027-01-02T02:58:27Z",
+      "flagZh": "本批新增",
+      "flag": "New this update"
     }
   ],
   "removed_tutorials": [
